@@ -1,0 +1,10 @@
+/build/
+/.asset-cache/
+/library/
+/local/
+/node_modules/
+/temp/
+/profiles/
+*.log
+.DS_Store
+/settings/v2/packages/information.json

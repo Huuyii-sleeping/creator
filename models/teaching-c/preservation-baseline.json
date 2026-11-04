@@ -1,0 +1,6 @@
+{
+  "models/teaching-b/spec.json": "7203431f1e02cdd3cb09c0900b7063e0100c8c2777437f91d9fb998cbeb33867",
+  "models/teaching-b/build_teaching_b.py": "0330ea5d887491914fb1a5ca20e7f5236e6148a33c77235ca5e3f77e96cb6265",
+  "models/teaching-b/CampusTeachingBVisual.glb": "074647a2f28511fee1913f03680f1773737cc8bfb8629656182c848000786a43",
+  "models/teaching-a/package/assets/resources/models/CampusTeachingAVisual.glb": "9fdd6062a3c41503f3a11e8d193a7f0f2525abc0d14f9dde5a10e061d1561b19"
+}

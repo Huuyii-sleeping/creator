@@ -1,0 +1,13 @@
+{
+  "name": "campus-teaching-model-previews",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview:b": "python3 teaching-b/package_preview.py",
+    "preview:c": "python3 teaching-c/package_preview.py",
+    "test:a": "node --experimental-strip-types --test teaching-a/package/tests/*.test.mts"
+  },
+  "devDependencies": {
+    "three": "0.180.0"
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4",
+  "files": [],
+  "subMetas": {
+    "742c0": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@742c0",
+      "displayName": "",
+      "id": "742c0",
+      "name": "CanteenEast_0_counter_6.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c4054": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@c4054",
+      "displayName": "",
+      "id": "c4054",
+      "name": "CanteenEast_0_frame_2.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 576
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "886a3": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@886a3",
+      "displayName": "",
+      "id": "886a3",
+      "name": "CanteenEast_0_glass_3.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3b80": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@d3b80",
+      "displayName": "",
+      "id": "d3b80",
+      "name": "CanteenEast_0_leaf_11.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 14784
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3187a": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@3187a",
+      "displayName": "",
+      "id": "3187a",
+      "name": "CanteenEast_0_leaf_13.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 3584
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43de5": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@43de5",
+      "displayName": "",
+      "id": "43de5",
+      "name": "CanteenEast_0_planterGreen_10.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 10752
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3bf87": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@3bf87",
+      "displayName": "",
+      "id": "3bf87",
+      "name": "CanteenEast_0_planterGreen_8.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 14784
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "541f5": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@541f5",
+      "displayName": "",
+      "id": "541f5",
+      "name": "CanteenEast_0_planterGreen_9.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 14784
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4c89": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@b4c89",
+      "displayName": "",
+      "id": "b4c89",
+      "name": "CanteenEast_0_roof_4.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0530c": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@0530c",
+      "displayName": "",
+      "id": "0530c",
+      "name": "CanteenEast_0_seatGreen_12.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 9184
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae4f0": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@ae4f0",
+      "displayName": "",
+      "id": "ae4f0",
+      "name": "CanteenEast_0_tile_0.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5d0e": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@b5d0e",
+      "displayName": "",
+      "id": "b5d0e",
+      "name": "CanteenEast_0_trim_5.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71f0f": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@71f0f",
+      "displayName": "",
+      "id": "71f0f",
+      "name": "CanteenEast_0_wall_1.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 1056
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "31e49": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@31e49",
+      "displayName": "",
+      "id": "31e49",
+      "name": "CanteenEast_0_wood_7.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 3232
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f2cbf": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@f2cbf",
+      "displayName": "",
+      "id": "f2cbf",
+      "name": "CanteenEastGrass.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 4812
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "246da": {
+      "importer": "gltf-mesh",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@246da",
+      "displayName": "",
+      "id": "246da",
+      "name": "CanteenEastPaving.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 1832
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08a06": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@08a06",
+      "displayName": "",
+      "id": "08a06",
+      "name": "CanteenEast_counter.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1113f": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@1113f",
+      "displayName": "",
+      "id": "1113f",
+      "name": "CanteenEast_frame.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48c94": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@48c94",
+      "displayName": "",
+      "id": "48c94",
+      "name": "CanteenEast_glass.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8ca9": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@c8ca9",
+      "displayName": "",
+      "id": "c8ca9",
+      "name": "CanteenEast_leaf.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a1a9": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@0a1a9",
+      "displayName": "",
+      "id": "0a1a9",
+      "name": "CanteenEast_planterGreen.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c77e": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@8c77e",
+      "displayName": "",
+      "id": "8c77e",
+      "name": "CanteenEast_roof.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77f67": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@77f67",
+      "displayName": "",
+      "id": "77f67",
+      "name": "CanteenEast_seatGreen.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf81b": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@bf81b",
+      "displayName": "",
+      "id": "bf81b",
+      "name": "CanteenEast_tile.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd6a4": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@cd6a4",
+      "displayName": "",
+      "id": "cd6a4",
+      "name": "CanteenEast_trim.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "971bb": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@971bb",
+      "displayName": "",
+      "id": "971bb",
+      "name": "CanteenEast_wall.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "454d7": {
+      "importer": "gltf-material",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@454d7",
+      "displayName": "",
+      "id": "454d7",
+      "name": "CanteenEast_wood.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1f73": {
+      "importer": "gltf-scene",
+      "uuid": "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@f1f73",
+      "displayName": "",
+      "id": "f1f73",
+      "name": "CampusCanteenEastVisual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@742c0",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@c4054",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@886a3",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@d3b80",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@3187a",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@43de5",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@3bf87",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@541f5",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@b4c89",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@0530c",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@ae4f0",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@b5d0e",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@71f0f",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@31e49",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@f2cbf",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@246da"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@08a06",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@1113f",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@48c94",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@c8ca9",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@0a1a9",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@8c77e",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@77f67",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@bf81b",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@cd6a4",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@971bb",
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@454d7"
+      ],
+      "scenes": [
+        "a6ef05f3-97e8-411e-8957-8960c5bfa6b4@f1f73"
+      ]
+    }
+  }
+}

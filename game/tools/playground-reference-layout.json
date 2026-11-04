@@ -1,0 +1,2420 @@
+{
+  "version": 30,
+  "status": "layout draft only; no modelling",
+  "axis": "east-west",
+  "lanes": 8,
+  "straightM": 84.39,
+  "kerbRadiusM": 36.5,
+  "laneWidthM": 1.22,
+  "measuredLapM": 400.00121930420875,
+  "ovalOuterLongM": 176.91,
+  "ovalOuterShortM": 92.52,
+  "trackCenter": {
+    "x": -127.755,
+    "z": -21.259999999999998
+  },
+  "trackSouthernEdgeZ": 25.0,
+  "southwestExitZ": 25,
+  "illustrationGapM": 5.0,
+  "confirmed": [
+    "400m standard track",
+    "east-west long axis",
+    "southwest exit leads to southernmost playground side",
+    "northern grandstand split left-middle-right",
+    "approximately 6-7 rows",
+    "roof on middle part only",
+    "v2 overall layout accepted",
+    "left yellow, middle red, right blue",
+    "fixed independent stools on middle terraces only",
+    "external access stairs and internal aisle steps are two separate systems",
+    "red-arrow correction: exterior A ascends south; interior B and terraces ascend north",
+    "normal-sized small steps; terrace rise approximates mid-thigh height for a standing 1.8m male",
+    "v8 approximate height and small-step proportions accepted by user as a working draft",
+    "first row elevated approximately 4-5m above ground with rooms underneath",
+    "three independent room building blocks under left/middle/right stands",
+    "exterior A stairways have intermediate rest landings and arrive at southern lowest row",
+    "silver horizontal-bar railing along southern first-row front edge",
+    "two exterior A and two interior B stairways per section; six of each in total",
+    "middle single-pitch canopy: north high, south low",
+    "middle room building has windows and doors on both north and south",
+    "left/right room buildings have south windows and north doors",
+    "artificial-turf infield with football markings and goals",
+    "eight running lanes",
+    "user requested a longer east-west stand span than v10; red outline is the new visual reference",
+    "west and east end aprons inside the running track are red synthetic sports surfacing, not turf",
+    "shot put is in eastern end apron",
+    "shot put direction is south-to-north",
+    "user delegated circle count and ordinary arrangement",
+    "both the circular athlete throwing position and the separate sand/soil landing area are required",
+    "vertical climbing ladder and horizontal climbing frame at southeastern end of southern perimeter",
+    "two single horizontal bars in southern extension",
+    "exercise equipment occupies extension outside track and football field",
+    "single-bar location clarified: southwest",
+    "school flag-raising area located in user-marked northwest perimeter rectangle outside track",
+    "flag-raising area has an elevated base; user recalls approximately three poles",
+    "flagpoles arranged in a north-south row",
+    "wider open strip between northern grandstands and running track",
+    "long-jump sand pit on left/west of strip; triple-jump sand pit on right/east",
+    "long jump approaches west/left; triple jump approaches east/right",
+    "entire space in front of middle red grandstand stays clear of jump pits and approaches",
+    "user requested a shorter left-side long-jump approach",
+    "both user red rectangles contain complete jump facilities, including sand pit and approach; position and overall extent follow those rectangles",
+    "athletics training platform at user-marked southern perimeter",
+    "long middle flat top, short ramps at both east and west ends",
+    "height around waist level of a 1.8m student",
+    "training platform length follows latest user-marked east-west endpoints; 30m draft was too short",
+    "marked playground ground and surrounds are red synthetic surfacing",
+    "four north entrances: west-hinged wheeled leaf, two tall overhead grilles with open lower doorways, east-hinged wheeled leaf",
+    "inner two doorway openings about 2m high and have no door leaves",
+    "red-marked perimeter uses same mesh fence as basketball court",
+    "yellow-marked southern perimeter uses upright iron rods with pointed tips",
+    "the four existing north gates/open portals are embedded in the mesh fence with adapted widths",
+    "outer gates 1 and 4 and adjoining mesh spans are midway along neighboring stands north/south depth",
+    "red synthetic ground starts at the inside threshold of outer gates 1 and 4",
+    "entire marked southern extension ground uses red synthetic surfacing, including both fitness zones and ground around training platform",
+    "run-up training platform flat top and both ramps use red rubber surfacing",
+    "remove the user-marked outer southern strip and pull its fence inward while keeping equipment and red rubber platform"
+  ],
+  "pending": [
+    "exact connection point along the southern side",
+    "spacing",
+    "stool dimensions and count",
+    "relative section lengths, stair width, clear section gaps and track setback",
+    "exact first-row elevation within recalled 4-5m range",
+    "exact intermediate access landing position and size",
+    "front railing height and openings",
+    "canopy exact height, slope angle, material and supports",
+    "door/window quantity, position, dimensions and appearance",
+    "left/right room buildings: whether north windows exist",
+    "actual football field length and width, goal depth",
+    "exact shot-put circle position",
+    "actual sand landing outline and spacing beyond the throwing circle",
+    "actual equipment dimensions and heights",
+    "extension extent and surfacing",
+    "equipment spacing and paint colors",
+    "flag-raising area: verify recalled three poles, their heights and exact spacing",
+    "flag-raising area: platform dimensions, height and stair configuration",
+    "flag-raising area: actual extent and ground material",
+    "actual stand-to-track gap width",
+    "actual pit footprints and spacing",
+    "surface of surrounding northern strip",
+    "actual runway lengths, surfacing and take-off board counts/offsets",
+    "exact extent of reserved middle-grandstand frontage and gaps at approach starts",
+    "training platform: actual length, width and height",
+    "training platform: actual end-ramp lengths and gradients",
+    "training platform: rubber surface finish details",
+    "playground entrances: overall grille heights",
+    "playground entrances: actual doorway widths and wheeled-leaf dimensions",
+    "playground entrances: exact gate positions and swing direction",
+    "playground entrances: wheel count and infill appearance",
+    "playground fences: actual overall heights",
+    "playground fences: physical paint colors",
+    "playground fences: rod spacing and pole/mesh dimensions"
+  ],
+  "positionalGuide": "southern edge line, not a modelled road or fence",
+  "source": "https://worldathletics.org/about-iaaf/documents/technical-information",
+  "basketballSceneSha256": "f805bad161448724ca0b3d315712950981cf23559c9e29f7d63ab4708c2c1196",
+  "basketballLayout": {
+    "config": {
+      "fullCourtColumns": 2,
+      "fullCourtRows": 3,
+      "fullCourtLengthM": {
+        "value": 28,
+        "source": "prototype",
+        "note": "用于首次试走的标准全场长度，后续按记忆校准。"
+      },
+      "fullCourtWidthM": {
+        "value": 15,
+        "source": "prototype",
+        "note": "用于首次试走的标准全场宽度，后续按记忆校准。"
+      },
+      "horizontalGapM": {
+        "value": 6.6,
+        "source": "confirmed",
+        "note": "用户于2026-10-23授权按大型配重底座适配左右全场间距：两侧底座占地各2.3m，加中央2m净通道，总间距6.6m；非学校实测。"
+      },
+      "rowGapM": {
+        "value": 2,
+        "source": "confirmed",
+        "note": "用户于2026-10-23确认三排相邻场地之间也有约2米空隙，非现场实测。"
+      },
+      "spareSpaceM": {
+        "value": 3,
+        "source": "prototype"
+      },
+      "fenceHeightM": {
+        "value": 4,
+        "source": "prototype"
+      },
+      "fenceThicknessM": {
+        "value": 0.16,
+        "source": "prototype"
+      },
+      "westEntranceWidthM": {
+        "value": 4,
+        "source": "prototype"
+      },
+      "eastGateWidthM": {
+        "value": 6,
+        "source": "prototype"
+      },
+      "cabinetWidthM": {
+        "value": 6,
+        "source": "prototype"
+      },
+      "cabinetDepthM": {
+        "value": 0.9,
+        "source": "prototype"
+      },
+      "cabinetHeightM": {
+        "value": 1.7,
+        "source": "prototype"
+      }
+    },
+    "playingBounds": {
+      "west": -31.3,
+      "east": 31.3,
+      "north": -24.5,
+      "south": 24.5
+    },
+    "outerBounds": {
+      "west": -34.3,
+      "east": 34.3,
+      "north": -27.5,
+      "south": 27.5
+    },
+    "traversableBounds": {
+      "west": -46.3,
+      "east": 46.3,
+      "north": -39.5,
+      "south": 39.5
+    },
+    "courtGaps": [
+      {
+        "west": -3.3000000000000007,
+        "east": 3.299999999999999,
+        "north": -24.5,
+        "south": 24.5
+      },
+      {
+        "west": -31.3,
+        "east": -3.3000000000000007,
+        "north": -9.5,
+        "south": -7.5
+      },
+      {
+        "west": 3.3000000000000007,
+        "east": 31.3,
+        "north": -9.5,
+        "south": -7.5
+      },
+      {
+        "west": -31.3,
+        "east": -3.3000000000000007,
+        "north": 7.5,
+        "south": 9.5
+      },
+      {
+        "west": 3.3000000000000007,
+        "east": 31.3,
+        "north": 7.5,
+        "south": 9.5
+      }
+    ],
+    "fullCourts": [
+      {
+        "id": "court-1-1",
+        "column": 0,
+        "row": 0,
+        "centerX": -17.3,
+        "centerZ": -17,
+        "westX": -31.3,
+        "eastX": -3.3000000000000007,
+        "northZ": -24.5,
+        "southZ": -9.5
+      },
+      {
+        "id": "court-1-2",
+        "column": 1,
+        "row": 0,
+        "centerX": 17.3,
+        "centerZ": -17,
+        "westX": 3.3000000000000007,
+        "eastX": 31.3,
+        "northZ": -24.5,
+        "southZ": -9.5
+      },
+      {
+        "id": "court-2-1",
+        "column": 0,
+        "row": 1,
+        "centerX": -17.3,
+        "centerZ": 0,
+        "westX": -31.3,
+        "eastX": -3.3000000000000007,
+        "northZ": -7.5,
+        "southZ": 7.5
+      },
+      {
+        "id": "court-2-2",
+        "column": 1,
+        "row": 1,
+        "centerX": 17.3,
+        "centerZ": 0,
+        "westX": 3.3000000000000007,
+        "eastX": 31.3,
+        "northZ": -7.5,
+        "southZ": 7.5
+      },
+      {
+        "id": "court-3-1",
+        "column": 0,
+        "row": 2,
+        "centerX": -17.3,
+        "centerZ": 17,
+        "westX": -31.3,
+        "eastX": -3.3000000000000007,
+        "northZ": 9.5,
+        "southZ": 24.5
+      },
+      {
+        "id": "court-3-2",
+        "column": 1,
+        "row": 2,
+        "centerX": 17.3,
+        "centerZ": 17,
+        "westX": 3.3000000000000007,
+        "eastX": 31.3,
+        "northZ": 9.5,
+        "southZ": 24.5
+      }
+    ],
+    "hoops": [
+      {
+        "id": "court-1-1-west-hoop",
+        "courtId": "court-1-1",
+        "x": -30.1,
+        "z": -17,
+        "inwardX": 1
+      },
+      {
+        "id": "court-1-1-east-hoop",
+        "courtId": "court-1-1",
+        "x": -4.500000000000001,
+        "z": -17,
+        "inwardX": -1
+      },
+      {
+        "id": "court-1-2-west-hoop",
+        "courtId": "court-1-2",
+        "x": 4.500000000000001,
+        "z": -17,
+        "inwardX": 1
+      },
+      {
+        "id": "court-1-2-east-hoop",
+        "courtId": "court-1-2",
+        "x": 30.1,
+        "z": -17,
+        "inwardX": -1
+      },
+      {
+        "id": "court-2-1-west-hoop",
+        "courtId": "court-2-1",
+        "x": -30.1,
+        "z": 0,
+        "inwardX": 1
+      },
+      {
+        "id": "court-2-1-east-hoop",
+        "courtId": "court-2-1",
+        "x": -4.500000000000001,
+        "z": 0,
+        "inwardX": -1
+      },
+      {
+        "id": "court-2-2-west-hoop",
+        "courtId": "court-2-2",
+        "x": 4.500000000000001,
+        "z": 0,
+        "inwardX": 1
+      },
+      {
+        "id": "court-2-2-east-hoop",
+        "courtId": "court-2-2",
+        "x": 30.1,
+        "z": 0,
+        "inwardX": -1
+      },
+      {
+        "id": "court-3-1-west-hoop",
+        "courtId": "court-3-1",
+        "x": -30.1,
+        "z": 17,
+        "inwardX": 1
+      },
+      {
+        "id": "court-3-1-east-hoop",
+        "courtId": "court-3-1",
+        "x": -4.500000000000001,
+        "z": 17,
+        "inwardX": -1
+      },
+      {
+        "id": "court-3-2-west-hoop",
+        "courtId": "court-3-2",
+        "x": 4.500000000000001,
+        "z": 17,
+        "inwardX": 1
+      },
+      {
+        "id": "court-3-2-east-hoop",
+        "courtId": "court-3-2",
+        "x": 30.1,
+        "z": 17,
+        "inwardX": -1
+      }
+    ],
+    "hoopSupportSpec": {
+      "sourceUrl": "https://m.bidcenter.com.cn/newsrili-1-83639718.html",
+      "sourceName": "2019-KJYJ-4193, basketball stand technical parameters 1, 2 and 5",
+      "baseLengthM": 2,
+      "baseWidthM": 1,
+      "baseHeightM": 0.43,
+      "armReachM": 1.8,
+      "frameWidthM": 0.15,
+      "braceWidthM": 0.04,
+      "braceDepthM": 0.08,
+      "boardInsetM": 1.2,
+      "postFrontInsetM": 0.3,
+      "centralClearWidthM": 2,
+      "placementSource": "prototype mounting inset; retain a two-metre clear central passage"
+    },
+    "hoopSupports": [
+      {
+        "hoopId": "court-1-1-west-hoop",
+        "postX": -31.900000000000002,
+        "baseX": -32.6,
+        "z": -17,
+        "bounds": {
+          "west": -33.6,
+          "east": -31.6,
+          "north": -17.5,
+          "south": -16.5
+        },
+        "frontX": -31.6,
+        "rearX": -33.6,
+        "groundPlane": "outer-paving"
+      },
+      {
+        "hoopId": "court-1-1-east-hoop",
+        "postX": -2.700000000000001,
+        "baseX": -2.000000000000001,
+        "z": -17,
+        "bounds": {
+          "west": -3.000000000000001,
+          "east": -1.0000000000000009,
+          "north": -17.5,
+          "south": -16.5
+        },
+        "frontX": -3.000000000000001,
+        "rearX": -1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-1-2-west-hoop",
+        "postX": 2.700000000000001,
+        "baseX": 2.000000000000001,
+        "z": -17,
+        "bounds": {
+          "west": 1.0000000000000009,
+          "east": 3.000000000000001,
+          "north": -17.5,
+          "south": -16.5
+        },
+        "frontX": 3.000000000000001,
+        "rearX": 1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-1-2-east-hoop",
+        "postX": 31.900000000000002,
+        "baseX": 32.6,
+        "z": -17,
+        "bounds": {
+          "west": 31.6,
+          "east": 33.6,
+          "north": -17.5,
+          "south": -16.5
+        },
+        "frontX": 31.6,
+        "rearX": 33.6,
+        "groundPlane": "outer-paving"
+      },
+      {
+        "hoopId": "court-2-1-west-hoop",
+        "postX": -31.900000000000002,
+        "baseX": -32.6,
+        "z": 0,
+        "bounds": {
+          "west": -33.6,
+          "east": -31.6,
+          "north": -0.5,
+          "south": 0.5
+        },
+        "frontX": -31.6,
+        "rearX": -33.6,
+        "groundPlane": "outer-paving"
+      },
+      {
+        "hoopId": "court-2-1-east-hoop",
+        "postX": -2.700000000000001,
+        "baseX": -2.000000000000001,
+        "z": 0,
+        "bounds": {
+          "west": -3.000000000000001,
+          "east": -1.0000000000000009,
+          "north": -0.5,
+          "south": 0.5
+        },
+        "frontX": -3.000000000000001,
+        "rearX": -1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-2-2-west-hoop",
+        "postX": 2.700000000000001,
+        "baseX": 2.000000000000001,
+        "z": 0,
+        "bounds": {
+          "west": 1.0000000000000009,
+          "east": 3.000000000000001,
+          "north": -0.5,
+          "south": 0.5
+        },
+        "frontX": 3.000000000000001,
+        "rearX": 1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-2-2-east-hoop",
+        "postX": 31.900000000000002,
+        "baseX": 32.6,
+        "z": 0,
+        "bounds": {
+          "west": 31.6,
+          "east": 33.6,
+          "north": -0.5,
+          "south": 0.5
+        },
+        "frontX": 31.6,
+        "rearX": 33.6,
+        "groundPlane": "outer-paving"
+      },
+      {
+        "hoopId": "court-3-1-west-hoop",
+        "postX": -31.900000000000002,
+        "baseX": -32.6,
+        "z": 17,
+        "bounds": {
+          "west": -33.6,
+          "east": -31.6,
+          "north": 16.5,
+          "south": 17.5
+        },
+        "frontX": -31.6,
+        "rearX": -33.6,
+        "groundPlane": "outer-paving"
+      },
+      {
+        "hoopId": "court-3-1-east-hoop",
+        "postX": -2.700000000000001,
+        "baseX": -2.000000000000001,
+        "z": 17,
+        "bounds": {
+          "west": -3.000000000000001,
+          "east": -1.0000000000000009,
+          "north": 16.5,
+          "south": 17.5
+        },
+        "frontX": -3.000000000000001,
+        "rearX": -1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-3-2-west-hoop",
+        "postX": 2.700000000000001,
+        "baseX": 2.000000000000001,
+        "z": 17,
+        "bounds": {
+          "west": 1.0000000000000009,
+          "east": 3.000000000000001,
+          "north": 16.5,
+          "south": 17.5
+        },
+        "frontX": 3.000000000000001,
+        "rearX": 1.0000000000000009,
+        "groundPlane": "court-gap"
+      },
+      {
+        "hoopId": "court-3-2-east-hoop",
+        "postX": 31.900000000000002,
+        "baseX": 32.6,
+        "z": 17,
+        "bounds": {
+          "west": 31.6,
+          "east": 33.6,
+          "north": 16.5,
+          "south": 17.5
+        },
+        "frontX": 31.6,
+        "rearX": 33.6,
+        "groundPlane": "outer-paving"
+      }
+    ],
+    "fences": [
+      {
+        "id": "north-fence",
+        "side": "north",
+        "axis": "x",
+        "centerX": 0,
+        "centerZ": -27.5,
+        "length": 68.6,
+        "height": 4,
+        "thickness": 0.16
+      },
+      {
+        "id": "south-fence",
+        "side": "south",
+        "axis": "x",
+        "centerX": 0,
+        "centerZ": 27.5,
+        "length": 68.6,
+        "height": 4,
+        "thickness": 0.16
+      },
+      {
+        "id": "west-fence-1",
+        "side": "west",
+        "axis": "z",
+        "centerX": -34.3,
+        "centerZ": -2.25,
+        "length": 50.5,
+        "height": 4,
+        "thickness": 0.16
+      },
+      {
+        "id": "west-fence-2",
+        "side": "west",
+        "axis": "z",
+        "centerX": -34.3,
+        "centerZ": 27.25,
+        "length": 0.5,
+        "height": 4,
+        "thickness": 0.16
+      },
+      {
+        "id": "east-fence-1",
+        "side": "east",
+        "axis": "z",
+        "centerX": 34.3,
+        "centerZ": 3,
+        "length": 49,
+        "height": 4,
+        "thickness": 0.16
+      }
+    ],
+    "entrances": [
+      {
+        "id": "southwest-open-frame",
+        "side": "west",
+        "boundaryCoordinate": -34.3,
+        "center": 25,
+        "width": 4,
+        "min": 23,
+        "max": 27
+      },
+      {
+        "id": "northeast-wheeled-gate",
+        "side": "east",
+        "boundaryCoordinate": 34.3,
+        "center": -24.5,
+        "width": 6,
+        "min": -27.5,
+        "max": -21.5
+      }
+    ],
+    "gateLeaves": [
+      {
+        "id": "northeast-gate-north-leaf",
+        "hingeX": 34.3,
+        "hingeZ": -27.5,
+        "centerX": 35.8,
+        "centerZ": -27.5,
+        "length": 3,
+        "openAngleDeg": 90
+      },
+      {
+        "id": "northeast-gate-south-leaf",
+        "hingeX": 34.3,
+        "hingeZ": -21.5,
+        "centerX": 35.8,
+        "centerZ": -21.5,
+        "length": 3,
+        "openAngleDeg": -90
+      }
+    ],
+    "cabinet": {
+      "x": 29.799999999999997,
+      "z": -26,
+      "width": 6,
+      "depth": 0.9,
+      "height": 1.7
+    },
+    "spawn": {
+      "x": -32.8,
+      "y": 1.05,
+      "z": 25,
+      "yawDeg": 90
+    }
+  },
+  "infield": {
+    "surface": "artificial turf",
+    "footballField": true,
+    "markingsAndGoals": "confirmed by user",
+    "fieldLengthM": 105,
+    "fieldWidthM": 68,
+    "fieldSizeSource": "common working 105x68m proportion, not measured site dimensions",
+    "goals": {
+      "count": 2,
+      "widthM": 7.32,
+      "heightM": 2.44,
+      "depthSymbolM": 2,
+      "depthSource": "plan symbol only, actual goal depth unspecified"
+    },
+    "markingsSource": "https://www.theifab.com/laws/latest/the-field-of-play/",
+    "sourceVerification": "IFAB official page checked for 7.32m/2.44m goals, 16.5m penalty area, 5.5m goal area and 9.15m centre circle",
+    "surfaceScope": "artificial turf limited to the marked football rectangle; other ground in user rectangle is red synthetic except sand areas and structures",
+    "endAprons": {
+      "surface": "red synthetic sports surfacing",
+      "diagramColor": "#d98673",
+      "sides": [
+        "west",
+        "east"
+      ],
+      "clipBoundary": "inside track inner kerb",
+      "centralBoundary": "football pitch end lines",
+      "source": "user annotated the two end regions as red synthetic surfacing",
+      "zoneBounds": [
+        {
+          "side": "west",
+          "westX": -206.45,
+          "eastX": -180.255,
+          "shape": "circular cap clipped by football end-line x coordinate"
+        },
+        {
+          "side": "east",
+          "westX": -75.255,
+          "eastX": -49.06,
+          "shape": "circular cap clipped by football end-line x coordinate"
+        }
+      ]
+    },
+    "shotPut": {
+      "areaSide": "east",
+      "throwDirection": "south-to-north",
+      "circleCount": 1,
+      "circleCountSource": "user delegated circle choice; one circle chosen for the draft",
+      "circles": [
+        {
+          "x": -62.254999999999995,
+          "z": -6.259999999999998,
+          "positionSource": "working placement in southern part of eastern end apron"
+        }
+      ],
+      "circleDiameterM": 2.135,
+      "surroundingSurface": "red synthetic sports surfacing",
+      "stopBoard": {
+        "heightM": 0.1,
+        "lengthM": 1.21,
+        "widthM": 0.112,
+        "finish": "white"
+      },
+      "labelPosition": {
+        "x": -64.255,
+        "z": -1.259999999999998
+      },
+      "dimensionSource": "https://www.cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/athletics-throwing-events",
+      "dimensionStatus": "reference dimensions, chosen location and outline; not site measurements",
+      "renderedAreaShape": "circular standing area plus separate sand landing area",
+      "landingArea": {
+        "role": "shot lands here",
+        "surface": "sand/soil",
+        "shape": "sector",
+        "innerRadiusM": 2.0675,
+        "outerRadiusM": 25,
+        "sectorAngleDeg": 34.92
+      },
+      "sandSectorPresent": true,
+      "sectorAngleDeg": 34.92,
+      "landingSectorLengthM": 25,
+      "landingSectorInnerRadiusM": 2.0675,
+      "landingSurface": "separate sand/soil area",
+      "landingShape": "sector-shaped working outline",
+      "standingArea": {
+        "role": "athlete stands here to put the shot",
+        "shape": "circle",
+        "diameterM": 2.135
+      },
+      "clearGapBeyondCircleM": 1.0,
+      "clearGapSource": "working visual separation; actual spacing unmeasured",
+      "standingLabel": "投掷圈",
+      "standingLabelSize": 18,
+      "landingLabel": "沙土区",
+      "landingLabelSize": 16,
+      "clarificationSource": "user explicitly requires both the circular athlete standing area and the sand landing area"
+    },
+    "surroundingSurface": {
+      "surface": "red synthetic sports surfacing",
+      "source": "user confirmed red material across newly marked ground",
+      "includes": [
+        "north and south inner strips outside the football rectangle",
+        "surrounds outside oval track"
+      ]
+    }
+  },
+  "grandstand": {
+    "side": "north",
+    "facing": "south",
+    "approxRows": [
+      6,
+      7
+    ],
+    "rowsShown": 7,
+    "parts": [
+      {
+        "name": "left",
+        "west": -196.255,
+        "east": -153.92166666666665,
+        "north": -93.02,
+        "south": -82.52,
+        "rowsShown": 7,
+        "roof": false,
+        "color": {
+          "name": "yellow",
+          "fill": "#ffd400",
+          "stairFill": "#ffe52b"
+        },
+        "hasStools": false,
+        "stairs": [
+          {
+            "side": "west",
+            "west": -196.255,
+            "east": -194.755,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          },
+          {
+            "side": "east",
+            "west": -155.42166666666665,
+            "east": -153.92166666666665,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          }
+        ],
+        "externalAccessStairs": [
+          {
+            "side": "west",
+            "west": -197.755,
+            "east": -196.255,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          },
+          {
+            "side": "east",
+            "west": -153.92166666666665,
+            "east": -152.42166666666665,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          }
+        ],
+        "roomBuildingBelow": true,
+        "relativeRowHeightsMNorthToSouth": [
+          4.5,
+          3.75,
+          3.0,
+          2.25,
+          1.5,
+          0.75,
+          0.0
+        ],
+        "absoluteRowHeightsMNorthToSouth": [
+          9.0,
+          8.25,
+          7.5,
+          6.75,
+          6.0,
+          5.25,
+          4.5
+        ],
+        "terraceAscent": "south-to-north",
+        "frontRailing": {
+          "edge": "south edge of first terrace",
+          "finish": "silver metal",
+          "pattern": "horizontal bars",
+          "heightM": null,
+          "gates": "unconfirmed"
+        },
+        "facades": {
+          "south": {
+            "windows": true,
+            "doors": false
+          },
+          "north": {
+            "windows": null,
+            "doors": true
+          }
+        }
+      },
+      {
+        "name": "middle",
+        "west": -148.92166666666665,
+        "east": -106.58833333333331,
+        "north": -93.02,
+        "south": -82.52,
+        "rowsShown": 7,
+        "roof": true,
+        "color": {
+          "name": "red",
+          "fill": "#ff3038",
+          "stairFill": "#ff6268",
+          "stoolFill": "#ff1230",
+          "stoolOutline": "#c91e2c"
+        },
+        "hasStools": true,
+        "stairs": [
+          {
+            "side": "west",
+            "west": -148.92166666666665,
+            "east": -147.42166666666665,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          },
+          {
+            "side": "east",
+            "west": -108.08833333333331,
+            "east": -106.58833333333331,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          }
+        ],
+        "externalAccessStairs": [
+          {
+            "side": "west",
+            "west": -150.42166666666665,
+            "east": -148.92166666666665,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          },
+          {
+            "side": "east",
+            "west": -106.58833333333331,
+            "east": -105.08833333333331,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          }
+        ],
+        "roomBuildingBelow": true,
+        "relativeRowHeightsMNorthToSouth": [
+          4.5,
+          3.75,
+          3.0,
+          2.25,
+          1.5,
+          0.75,
+          0.0
+        ],
+        "absoluteRowHeightsMNorthToSouth": [
+          9.0,
+          8.25,
+          7.5,
+          6.75,
+          6.0,
+          5.25,
+          4.5
+        ],
+        "terraceAscent": "south-to-north",
+        "frontRailing": {
+          "edge": "south edge of first terrace",
+          "finish": "silver metal",
+          "pattern": "horizontal bars",
+          "heightM": null,
+          "gates": "unconfirmed"
+        },
+        "facades": {
+          "south": {
+            "windows": true,
+            "doors": true
+          },
+          "north": {
+            "windows": true,
+            "doors": true
+          }
+        },
+        "canopy": {
+          "shape": "single pitch",
+          "highSide": "north",
+          "lowSide": "south",
+          "heightM": null,
+          "pitchAngleDeg": null,
+          "finish": null,
+          "supportLayout": null
+        }
+      },
+      {
+        "name": "right",
+        "west": -101.58833333333332,
+        "east": -59.25499999999999,
+        "north": -93.02,
+        "south": -82.52,
+        "rowsShown": 7,
+        "roof": false,
+        "color": {
+          "name": "blue",
+          "fill": "#1686ff",
+          "stairFill": "#49a0ff"
+        },
+        "hasStools": false,
+        "stairs": [
+          {
+            "side": "west",
+            "west": -101.58833333333332,
+            "east": -100.08833333333332,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          },
+          {
+            "side": "east",
+            "west": -60.75499999999999,
+            "east": -59.25499999999999,
+            "north": -92.27,
+            "south": -83.27,
+            "ascent": "south-to-north",
+            "northEnd": "high",
+            "southEnd": "low",
+            "stepSymbols": 30,
+            "role": "internal aisle steps",
+            "riserCount": 30,
+            "riserHeightM": 0.15,
+            "treadDepthM": 0.3
+          }
+        ],
+        "externalAccessStairs": [
+          {
+            "side": "west",
+            "west": -103.08833333333332,
+            "east": -101.58833333333332,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          },
+          {
+            "side": "east",
+            "west": -59.25499999999999,
+            "east": -57.75499999999999,
+            "north": -93.02,
+            "south": -82.52,
+            "ascent": "north-to-south",
+            "northEnd": "ground",
+            "southEnd": "first row",
+            "riseM": 4.5,
+            "riserCount": 30,
+            "landingAfterRiser": 15,
+            "landingLengthM": 1.5,
+            "treadDepthM": 0.3,
+            "role": "ground-to-first-row exterior access",
+            "riserHeightM": 0.15,
+            "landingHeightM": 2.25,
+            "topLandingElevationM": 4.5,
+            "topLandingRow": "south lowest first row",
+            "dimensionStatus": "working draft; landing position unmeasured"
+          }
+        ],
+        "roomBuildingBelow": true,
+        "relativeRowHeightsMNorthToSouth": [
+          4.5,
+          3.75,
+          3.0,
+          2.25,
+          1.5,
+          0.75,
+          0.0
+        ],
+        "absoluteRowHeightsMNorthToSouth": [
+          9.0,
+          8.25,
+          7.5,
+          6.75,
+          6.0,
+          5.25,
+          4.5
+        ],
+        "terraceAscent": "south-to-north",
+        "frontRailing": {
+          "edge": "south edge of first terrace",
+          "finish": "silver metal",
+          "pattern": "horizontal bars",
+          "heightM": null,
+          "gates": "unconfirmed"
+        },
+        "facades": {
+          "south": {
+            "windows": true,
+            "doors": false
+          },
+          "north": {
+            "windows": null,
+            "doors": true
+          }
+        }
+      }
+    ],
+    "illustrationDimensions": {
+      "rowsShown": 7,
+      "rowPitchM": 1.5,
+      "totalLengthM": 140.0,
+      "sectionGapM": 2.0,
+      "trackSetbackM": 15.0,
+      "dimensionSource": "diagram-only working proportions; user has not supplied measured footprint",
+      "sectionColors": {
+        "left": {
+          "name": "yellow",
+          "fill": "#ffd400",
+          "stairFill": "#ffe52b"
+        },
+        "middle": {
+          "name": "red",
+          "fill": "#ff3038",
+          "stairFill": "#ff6268",
+          "stoolFill": "#ff1230",
+          "stoolOutline": "#c91e2c"
+        },
+        "right": {
+          "name": "blue",
+          "fill": "#1686ff",
+          "stairFill": "#49a0ff"
+        }
+      },
+      "sideStairs": true,
+      "stairWidthM": 1.5,
+      "stoolSections": [
+        "middle"
+      ],
+      "stoolSymbolsPerRow": 12,
+      "stoolType": "independent fixed stools; symbol count and size are illustrative",
+      "stairsAscent": {
+        "externalAccess": "north-to-south (north low, south high)",
+        "internalAisle": "south-to-north (south low, north high)",
+        "terraces": "south-to-north (south front low, north back high)"
+      },
+      "colorStyle": "bright, vivid, saturated yellow/red/blue; requested by user",
+      "externalAccessStairs": true,
+      "internalAscent": "south-to-north",
+      "internalEndInsetM": 0.75,
+      "internalStepSymbols": 30,
+      "firstRowHeightM": 4.5,
+      "accessRiserCount": 30,
+      "accessLandingAfterRiser": 15,
+      "accessLandingLengthM": 1.5,
+      "accessTreadDepthM": 0.3,
+      "sectionLengthSource": "equal thirds including exterior stairs are drawing proportions, not measured section lengths",
+      "totalLengthSource": "user requested a longer span for appearance; approximately follows the screenshot red outline, not a measured site length",
+      "canopyShape": "single pitch",
+      "canopyHighSide": "north",
+      "canopyLowSide": "south",
+      "trackSetbackSource": "user described a substantially wider strip; 15m is a draft spacing choice, not measured"
+    },
+    "dimensionStatus": "draft footprint recalculated for accepted 1.50m row pitch and raised-first-row estimate",
+    "stairsAscent": {
+      "externalAccess": "north-to-south (north low, south high)",
+      "internalAisle": "south-to-north (south low, north high)",
+      "terraces": "south-to-north (south front low, north back high)"
+    },
+    "stoolType": "independent stools fixed directly to each terrace row",
+    "stoolSymbolCountSource": "illustrative, not actual seat count",
+    "heightProposal": {
+      "referencePersonHeightM": 1.8,
+      "terraceRiserHeightM": 0.75,
+      "terraceHeightSource": "user described the middle-of-thigh position of a standing 1.8m male; 0.75m is an approximate interpretation",
+      "smallStairRiserHeightM": 0.15,
+      "smallStairTreadDepthM": 0.3,
+      "smallStairDimensionSource": "working sketch dimensions of 0.15m rise and 0.30m tread, not measured or a verified code citation",
+      "risersPerTerraceTransition": 5,
+      "proposedRowPitchM": 1.5,
+      "interRowRiseTotalM": 4.5,
+      "internalAisleRiserCount": 30,
+      "firstRowGroundClearanceM": 4.5,
+      "absoluteTopRowHeightM": 9.0,
+      "dimensionStatus": "user accepted approximate working proportions; not measured site dimensions",
+      "firstRowHeightRangeM": [
+        4,
+        5
+      ],
+      "firstRowHeightSource": "user recalled about 4-5m; 4.5m used for draft"
+    },
+    "buildingBelow": {
+      "blocks": 3,
+      "arrangement": "one independent room building under each section",
+      "facadesBySection": {
+        "left": {
+          "south": {
+            "windows": true,
+            "doors": false
+          },
+          "north": {
+            "windows": null,
+            "doors": true
+          }
+        },
+        "middle": {
+          "south": {
+            "windows": true,
+            "doors": true
+          },
+          "north": {
+            "windows": true,
+            "doors": true
+          }
+        },
+        "right": {
+          "south": {
+            "windows": true,
+            "doors": false
+          },
+          "north": {
+            "windows": null,
+            "doors": true
+          }
+        }
+      },
+      "openingCountSizeAndPositions": "unconfirmed; facade symbols do not choose actual quantities or locations"
+    },
+    "frontRailing": {
+      "edge": "south edge of first terrace",
+      "finish": "silver metal",
+      "pattern": "horizontal bars",
+      "heightM": null,
+      "gates": "unconfirmed"
+    },
+    "accessStairTopLanding": "south first/lowest row; continue north through independent internal B stairs",
+    "accessLandingProposal": {
+      "present": true,
+      "heightM": 2.25,
+      "depthM": 1.5,
+      "afterRiser": 15,
+      "source": "mid-route landing presence confirmed; exact position and size are provisional"
+    },
+    "stairSystemsRelation": "separate: exterior A to raised first row, interior B to higher rows",
+    "canopy": {
+      "shape": "single pitch",
+      "highSide": "north",
+      "lowSide": "south",
+      "heightM": null,
+      "pitchAngleDeg": null,
+      "finish": null,
+      "supportLayout": null
+    },
+    "spanRevision": {
+      "previousTotalM": 84.39,
+      "newTotalM": 140.0,
+      "direction": "east-west, symmetric about the existing centre",
+      "reason": "user requested longer stands, matching the red outline for appearance"
+    },
+    "setbackRevision": {
+      "previousM": 5.0,
+      "newDraftM": 15.0,
+      "reason": "user described more space between stands and track",
+      "dimensionStatus": "provisional drawing proportion"
+    }
+  },
+  "revisionScope": "trim southern extension depth and align fence/zone outlines; draft only",
+  "fitness": {
+    "side": "south",
+    "outsideTrack": true,
+    "zones": [
+      {
+        "id": "southeast-extension",
+        "label": "东南外延区",
+        "locationSource": "user: southeastern end of the southern perimeter",
+        "illustrationBoundsM": {
+          "west": -75,
+          "east": -44,
+          "north": 25.0,
+          "south": 34.619451379894045
+        },
+        "equipment": [
+          {
+            "id": "vertical-climbing-ladder",
+            "type": "vertical-ladder",
+            "planLabel": "①",
+            "planSymbolBoundsM": {
+              "west": -70,
+              "east": -66,
+              "north": 31.0,
+              "south": 31.8
+            },
+            "actualDimensionsM": null,
+            "actualColor": null,
+            "dimensionStatus": "plan symbol only; not surveyed equipment dimensions"
+          },
+          {
+            "id": "horizontal-climbing-frame",
+            "type": "horizontal-ladder",
+            "planLabel": "②",
+            "planSymbolBoundsM": {
+              "west": -59,
+              "east": -49,
+              "north": 31.0,
+              "south": 33.0
+            },
+            "actualDimensionsM": null,
+            "actualColor": null,
+            "dimensionStatus": "plan symbol only; not surveyed equipment dimensions"
+          }
+        ],
+        "groundSurface": "red synthetic sports surfacing"
+      },
+      {
+        "id": "southwest-extension",
+        "label": "西南外延区",
+        "illustrationBoundsM": {
+          "west": -212,
+          "east": -188,
+          "north": 25.0,
+          "south": 34.619451379894045
+        },
+        "locationSource": "user clarification: southwest end of southern perimeter",
+        "equipment": [
+          {
+            "id": "single-bar-1",
+            "type": "single-horizontal-bar",
+            "planLabel": "③",
+            "planSymbolBoundsM": {
+              "west": -207,
+              "east": -203,
+              "north": 31.0,
+              "south": 31.8
+            },
+            "actualDimensionsM": null,
+            "actualColor": null,
+            "dimensionStatus": "plan symbol only; not surveyed equipment dimensions"
+          },
+          {
+            "id": "single-bar-2",
+            "type": "single-horizontal-bar",
+            "planLabel": "③",
+            "planSymbolBoundsM": {
+              "west": -197,
+              "east": -193,
+              "north": 31.0,
+              "south": 31.8
+            },
+            "actualDimensionsM": null,
+            "actualColor": null,
+            "dimensionStatus": "plan symbol only; not surveyed equipment dimensions"
+          }
+        ],
+        "groundSurface": "red synthetic sports surfacing"
+      }
+    ],
+    "extensionBoundsStatus": "southern drawing boundary trimmed to user-marked frame edge; equipment positions retained",
+    "surface": "red synthetic sports surfacing",
+    "equipmentAppearanceSource": "schematic interpretation of user-described equipment types",
+    "confirmedCounts": {
+      "singleHorizontalBar": 2
+    },
+    "climbingEquipmentSymbolCounts": {
+      "verticalLadder": 1,
+      "horizontalLadder": 1
+    },
+    "climbingQuantitySource": "one symbol of each recalled type; exact number unmeasured",
+    "barsLocation": "southwest",
+    "barsLocationUserWording": "最南边的最北边",
+    "barsLocationClarification": "user confirmed southwest (lower left of north-up plan)",
+    "unplacedEquipment": [],
+    "pending": [
+      "actual equipment dimensions and heights",
+      "extension extent and surfacing",
+      "equipment spacing and paint colors"
+    ],
+    "barsPlanCaption": "③ 两个单杠：西南侧外延空间。",
+    "barsDetailCaption": "西南侧外延空间",
+    "surfaceSourceImage": "codex-clipboard-6a0cbf1c-4d3b-46a0-bc4d-5ca6d6d0945f.png"
+  },
+  "flagRaising": {
+    "location": "northwest perimeter outside running track",
+    "purpose": "school flag raising",
+    "label": "升旗区",
+    "locationSource": "user red rectangle in codex-clipboard-55cb8b30-f28f-4f77-8516-b2bddac9a2cc.png",
+    "illustrationBoundsM": {
+      "west": -222.5,
+      "east": -208.5,
+      "north": -70.8,
+      "south": -50.2
+    },
+    "boundsStatus": "approximate placement from marked screenshot; actual outline and dimensions unknown",
+    "outlineMeaning": "location marker only; not a physical fence or platform boundary",
+    "flagpoleCount": 3,
+    "flagpoleCountStatus": "user recollection: approximately three",
+    "flagpoleHeightM": null,
+    "raisedPlatform": true,
+    "platformSource": "user answered yes to an elevated base/platform or steps",
+    "platformHeightM": null,
+    "platformPlanSymbolBoundsM": {
+      "west": -221.7,
+      "east": -209.3,
+      "north": -62.8,
+      "south": -53.2
+    },
+    "flagpoleArrangement": "north-south",
+    "flagpoleArrangementSource": "user explicitly corrected the poles to a north-south row",
+    "flagpolePlanSymbolPoints": [
+      {
+        "x": -215.5,
+        "z": -61.3
+      },
+      {
+        "x": -215.5,
+        "z": -58
+      },
+      {
+        "x": -215.5,
+        "z": -54.7
+      }
+    ],
+    "symbolStatus": "north-south arrangement confirmed; platform outline, exact positions and spacing are illustrative",
+    "stairs": null,
+    "surface": null,
+    "pending": [
+      "verify recalled three poles, their heights and exact spacing",
+      "platform dimensions, height and stair configuration",
+      "actual extent and ground material"
+    ]
+  },
+  "jumping": {
+    "location": "between northern grandstands and running track",
+    "locationSource": "user red rectangle in codex-clipboard-87a9489f-b84c-4e1f-b6ea-781b3df418af.png",
+    "stripBoundsM": {
+      "west": -216.20999999999998,
+      "east": -39.3,
+      "north": -82.52,
+      "south": -67.52
+    },
+    "trackSetbackM": 15.0,
+    "setbackStatus": "wider spacing confirmed; 15m is a provisional drawing choice",
+    "referencePitLengthM": 8.0,
+    "referencePitWidthM": 2.75,
+    "dimensionSource": "https://www.cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/athletics---jumping-events",
+    "dimensionStatus": "complete facility placement and extent follow user rectangles; component measurements remain unconfirmed",
+    "surface": "sand in each pit; surrounding strip surface unconfirmed",
+    "pits": [
+      {
+        "type": "long-jump",
+        "label": "跳远沙坑",
+        "side": "west",
+        "illustrationBoundsM": {
+          "west": -197.27029534837052,
+          "east": -189.27029534837052,
+          "north": -77.61388086348256,
+          "south": -74.86388086348256
+        },
+        "placementSource": "whole facility placed in user red rectangle; pit at west end for long jump, east end for triple jump",
+        "axisStatus": "east-west axis agrees with user-confirmed approach direction",
+        "surface": "sand",
+        "approachDirection": "east-to-west",
+        "dimensionStatus": "8m by 2.75m retained as pit reference symbol, not school measurements"
+      },
+      {
+        "type": "triple-jump",
+        "label": "三级跳沙坑",
+        "side": "east",
+        "illustrationBoundsM": {
+          "west": -65.5408674406199,
+          "east": -57.540867440619905,
+          "north": -78.42061220788554,
+          "south": -75.67061220788554
+        },
+        "placementSource": "whole facility placed in user red rectangle; pit at west end for long jump, east end for triple jump",
+        "axisStatus": "east-west axis agrees with user-confirmed approach direction",
+        "surface": "sand",
+        "approachDirection": "west-to-east",
+        "dimensionStatus": "8m by 2.75m retained as pit reference symbol, not school measurements"
+      }
+    ],
+    "runwayDirection": {
+      "long-jump": "east-to-west",
+      "triple-jump": "west-to-east"
+    },
+    "runways": [
+      {
+        "type": "long-jump",
+        "label": "向西（左）助跑",
+        "direction": "east-to-west",
+        "centerZ": -76.23888086348256,
+        "illustrationBoundsM": {
+          "west": -189.27029534837052,
+          "east": -175.6182858265728,
+          "north": -76.84888086348256,
+          "south": -75.62888086348256
+        },
+        "runUpLengthM": null,
+        "illustrationApproachLengthM": 13.652009521797737,
+        "widthM": 1.22,
+        "dimensionStatus": "approach symbol fills the remainder of user-marked footprint; actual measured run-up and take-off point unknown",
+        "dimensionSource": "user-confirmed screenshot rectangle for extent; reference width retained",
+        "actualSurface": null,
+        "surfaceSymbolStatus": "red color is a diagram symbol; actual material unconfirmed",
+        "startPoint": {
+          "x": -175.6182858265728,
+          "z": -76.23888086348256
+        },
+        "pitEntryPoint": {
+          "x": -189.27029534837052,
+          "z": -76.23888086348256
+        },
+        "directionArrow": {
+          "startX": -177.6182858265728,
+          "endX": -187.27029534837052
+        },
+        "takeOffBoard": null,
+        "takeOffBoardStatus": "previous provisional board offsets superseded by marked footprint; actual board positions unconfirmed"
+      },
+      {
+        "type": "triple-jump",
+        "label": "向东（右）助跑",
+        "direction": "west-to-east",
+        "centerZ": -77.04561220788554,
+        "illustrationBoundsM": {
+          "west": -93.44823726869441,
+          "east": -65.5408674406199,
+          "north": -77.65561220788554,
+          "south": -76.43561220788554
+        },
+        "runUpLengthM": null,
+        "illustrationApproachLengthM": 27.907369828074508,
+        "widthM": 1.22,
+        "dimensionStatus": "approach symbol fills the remainder of user-marked footprint; actual measured run-up and take-off point unknown",
+        "dimensionSource": "user-confirmed screenshot rectangle for extent; reference width retained",
+        "actualSurface": null,
+        "surfaceSymbolStatus": "red color is a diagram symbol; actual material unconfirmed",
+        "startPoint": {
+          "x": -93.44823726869441,
+          "z": -77.04561220788554
+        },
+        "pitEntryPoint": {
+          "x": -65.5408674406199,
+          "z": -77.04561220788554
+        },
+        "directionArrow": {
+          "startX": -91.44823726869441,
+          "endX": -67.5408674406199
+        },
+        "takeOffBoard": null,
+        "takeOffBoardStatus": "previous provisional board offsets superseded by marked footprint; actual board positions unconfirmed"
+      }
+    ],
+    "runwayStatus": "approaches fit marked footprints and retain confirmed directions; take-off boards omitted pending actual positions",
+    "pending": [
+      "actual stand-to-track gap width",
+      "actual pit footprints and spacing",
+      "surface of surrounding northern strip",
+      "actual runway lengths, surfacing and take-off board counts/offsets",
+      "exact extent of reserved middle-grandstand frontage and gaps at approach starts"
+    ],
+    "runwayDirectionSource": "user: left pit approached to the left, right pit approached to the right",
+    "centralClearArea": {
+      "illustrationBoundsM": {
+        "west": -150.42166666666665,
+        "east": -105.08833333333331,
+        "north": -82.52,
+        "south": -67.52
+      },
+      "purpose": "keep middle red grandstand frontage unobstructed",
+      "source": "user red rectangle in codex-clipboard-c551cdb3-f58c-49bc-a3e5-bf37f2865b6a.png",
+      "boundsStatus": "draft zone aligned with middle section and its exterior side stairs; not surveyed",
+      "outlineMeaning": "drawing annotation only; no new fence, marking or ground material",
+      "excludedFacilities": [
+        "sand pits",
+        "jump runways",
+        "take-off boards"
+      ],
+      "setbackSource": "gaps derived from current draft start points; not measured",
+      "runwaySetbacksM": {
+        "long-jump": 25.196619159906135,
+        "triple-jump": 11.640096064638897
+      }
+    },
+    "stripHorizontalExtentSource": "drawing envelope covers northern side including space outside the bends",
+    "footprintSource": {
+      "sourceImage": "codex-clipboard-83faa250-a6e0-4a01-a5ba-bfc755f3953f.png",
+      "sourceImageSizePx": [
+        3456,
+        2168
+      ],
+      "displayedPlanRectPx": [
+        146,
+        144,
+        3310,
+        2056
+      ],
+      "sourcePlanVersion": 21,
+      "sourcePlanSizePx": [
+        2400,
+        1450
+      ],
+      "redRectanglesPx": {
+        "long-jump": [
+          972,
+          582,
+          1133,
+          645
+        ],
+        "triple-jump": [
+          1744,
+          584,
+          2011,
+          631
+        ]
+      },
+      "method": "affine screenshot-to-plan registration against saved oval outline",
+      "status": "relative position and footprint from user annotation, not surveyed measurements"
+    },
+    "footprintScope": "user confirmed each rectangle includes its entire pit plus approach",
+    "facilityFootprints": [
+      {
+        "type": "long-jump",
+        "label": "跳远 · 向西",
+        "illustrationBoundsM": {
+          "west": -197.27029534837052,
+          "east": -175.6182858265728,
+          "north": -80.47422042159822,
+          "south": -72.0035413053669
+        },
+        "scope": "entire sand pit plus approach",
+        "outlineMeaning": "footprint annotation only, not a physical fence or paving edge"
+      },
+      {
+        "type": "triple-jump",
+        "label": "三级跳 · 向东",
+        "illustrationBoundsM": {
+          "west": -93.44823726869441,
+          "east": -57.540867440619905,
+          "north": -80.2053099734639,
+          "south": -73.8859144423072
+        },
+        "scope": "entire sand pit plus approach",
+        "outlineMeaning": "footprint annotation only, not a physical fence or paving edge"
+      }
+    ]
+  },
+  "trainingPlatform": {
+    "purpose": "athletics students practise run-up over ramp-flat-ramp training platform",
+    "side": "south perimeter outside running track",
+    "axis": "east-west",
+    "illustrationBoundsM": {
+      "west": -166.40558139449524,
+      "east": -88.40558139449523,
+      "north": 26.955704120317698,
+      "south": 29.955704120317698
+    },
+    "locationSource": "user length correction in codex-clipboard-08d6fbf7-109f-4c72-9eb5-f36b13298414.png",
+    "referenceBoxBoundsM": {
+      "west": -166.33885317437375,
+      "east": -88.4723096146167,
+      "north": 26.283227487729874,
+      "south": 30.989160330080594
+    },
+    "locationMapping": {
+      "sourceImageSizePx": [
+        3456,
+        2168
+      ],
+      "displayedPlanRectPx": [
+        146,
+        144,
+        3310,
+        2056
+      ],
+      "redRectPx": [
+        1202,
+        1376,
+        1781,
+        1411
+      ],
+      "sourcePlanVersion": 23,
+      "method": "affine screenshot-to-plan registration against saved running-track SVG"
+    },
+    "shape": "long raised flat top with short ramps at both east and west ends",
+    "shapeSource": "user explicitly selected long middle flat top and shorter end ramps",
+    "lengthM": 78.0,
+    "widthM": 3.0,
+    "heightM": 1.0,
+    "flatLengthM": 68.0,
+    "rampLengthM": 5.0,
+    "referencePersonHeightM": 1.8,
+    "heightSource": "user described waist height of a 1.8m student; 1.0m is an approximate drawing interpretation",
+    "dimensionStatus": "length estimated from user-marked endpoints; width, height and end-ramp dimensions remain provisional",
+    "material": "rubber sports surfacing",
+    "actualColor": "red",
+    "sections": [
+      {
+        "type": "west-ramp",
+        "west": -166.40558139449524,
+        "east": -161.40558139449524,
+        "westHeightM": 0,
+        "eastHeightM": 1.0
+      },
+      {
+        "type": "flat",
+        "west": -161.40558139449524,
+        "east": -93.40558139449523,
+        "westHeightM": 1.0,
+        "eastHeightM": 1.0
+      },
+      {
+        "type": "east-ramp",
+        "west": -93.40558139449523,
+        "east": -88.40558139449523,
+        "westHeightM": 1.0,
+        "eastHeightM": 0
+      }
+    ],
+    "profileLocalPointsM": [
+      [
+        0,
+        0
+      ],
+      [
+        5.0,
+        1.0
+      ],
+      [
+        73.0,
+        1.0
+      ],
+      [
+        78.0,
+        0
+      ]
+    ],
+    "pending": [
+      "actual length, width and height",
+      "actual end-ramp lengths and gradients",
+      "rubber surface finish details"
+    ],
+    "lengthRevision": {
+      "previousDraftM": 30.0,
+      "annotatedSpanM": 77.86654355975705,
+      "newDraftM": 78.0,
+      "source": "user says current red frame marks actual length; previous 30m was too short",
+      "status": "image-proportion estimate rounded to nearest metre, not site measurement"
+    },
+    "referenceBoxScope": "east-west endpoints determine current length; width and north-south placement retained",
+    "profileDetailSubtitle": "中间平顶和东西两端坡道均为红色橡胶；长度、宽度和高度沿用当前草图。",
+    "profileDetailNote": "总长按红框比例估计；其他尺寸仍为草图选择，尚未进行场景建模。",
+    "diagramColor": "#d98673",
+    "outlineColor": "#9d5647",
+    "materialSource": "user explicitly confirmed the run-up training platform is also red rubber",
+    "surfaceScope": "middle flat top and both east/west ramps",
+    "profileDetailPendingNote": "实际尺寸、坡度和橡胶表面细节待核对。"
+  },
+  "playgroundGround": {
+    "surface": "red synthetic sports surfacing",
+    "diagramColor": "#d98673",
+    "illustrationBoundsM": {
+      "west": -223.62926346186342,
+      "east": -32.52674463903995,
+      "north": -81.54986221413553,
+      "south": 25.34204091925973
+    },
+    "sourceImage": "codex-clipboard-0f792c8b-0217-4f8a-a887-00685f0055bf.png",
+    "sourceRectPx": [
+      776,
+      574,
+      2197,
+      1369
+    ],
+    "scope": "base ground in the marked rectangle, including track surrounds and ground outside football turf",
+    "excludedSurfaces": [
+      "artificial turf football rectangle",
+      "sand landing areas",
+      "raised structures",
+      "existing basketball footprint"
+    ],
+    "boundaryStatus": "user-marked drawing region, not surveyed perimeter or new fence",
+    "entranceAprons": [
+      {
+        "id": "entry-1-red-synthetic-apron",
+        "entranceNumber": 1,
+        "surface": "red synthetic sports surfacing",
+        "illustrationBoundsM": {
+          "west": -225.19492104806918,
+          "east": -197.755,
+          "north": -87.77,
+          "south": -81.54986221413553
+        },
+        "labelAnchor": {
+          "x": -211.4749605240346,
+          "z": -85.57
+        },
+        "sourceImage": "codex-clipboard-71b82fcd-b5b1-41d8-9c8e-d41d9c81f6de.png",
+        "source": "user: immediately inside the two outer gates is rubber/synthetic sports ground",
+        "extentStatus": "draft connection between entrance fence span and previously confirmed red ground"
+      },
+      {
+        "id": "entry-4-red-synthetic-apron",
+        "entranceNumber": 4,
+        "surface": "red synthetic sports surfacing",
+        "illustrationBoundsM": {
+          "west": -57.75499999999999,
+          "east": -34.3,
+          "north": -87.77,
+          "south": -81.54986221413553
+        },
+        "labelAnchor": {
+          "x": -46.02749999999999,
+          "z": -85.57
+        },
+        "sourceImage": "codex-clipboard-71b82fcd-b5b1-41d8-9c8e-d41d9c81f6de.png",
+        "source": "user: immediately inside the two outer gates is rubber/synthetic sports ground",
+        "extentStatus": "draft connection between entrance fence span and previously confirmed red ground"
+      }
+    ],
+    "entranceGroundSource": "user confirmed rubber ground immediately after entering outer gates 1/4",
+    "southernExtension": {
+      "id": "southern-extension-red-synthetic-ground",
+      "surface": "red synthetic sports surfacing",
+      "diagramColor": "#d98673",
+      "illustrationBoundsM": {
+        "west": -225.19492104806918,
+        "east": -34.3,
+        "north": 25.0,
+        "south": 34.619451379894045
+      },
+      "sourceImage": "codex-clipboard-6a0cbf1c-4d3b-46a0-bc4d-5ca6d6d0945f.png",
+      "source": "user circled the full southern strip including fitness zones and ground around the training platform",
+      "extentStatus": "aligned to existing track southern edge and southern fence; drawing proportions, not measured",
+      "scope": "ground surface only; equipment and raised training platform retain their own materials",
+      "trimRevision": {
+        "sourceImage": "codex-clipboard-c0e95e5f-4c42-4f83-8a2c-290e1f4c22d5.png",
+        "referencePlanVersion": 28,
+        "sourceImageSizePx": [
+          3456,
+          2168
+        ],
+        "sourceCanvasBoundsPx": [
+          146,
+          144,
+          3310,
+          2056
+        ],
+        "redFrameBoundsPx": [
+          739,
+          1438,
+          2264,
+          1510
+        ],
+        "method": "register screenshot against v28 track SVG; trim to the top edge of marked frame",
+        "previousSouthZ": 41.71115943545569,
+        "newSouthZ": 34.619451379894045,
+        "removedDepthM": 7.0917080555616465,
+        "remainingDepthM": 9.619451379894045,
+        "dimensionStatus": "user-marked drawing proportion, not surveyed site width"
+      }
+    }
+  },
+  "playgroundEntrances": {
+    "side": "north",
+    "order": "west-to-east",
+    "items": [
+      {
+        "number": 1,
+        "type": "wheeled-pivot-gate",
+        "planAnchor": {
+          "x": -211.66014018583857,
+          "z": -87.77
+        },
+        "tagZ": -93.27,
+        "markerBoundsM": {
+          "west": -227.9327684599847,
+          "east": -195.38751191169246,
+          "north": -96.87775775779221,
+          "south": -79.12966818092659
+        },
+        "planWidthM": 6.0,
+        "planWidthStatus": "fits available fence span; 6m outer gate symbol / existing stand-gap inner opening, neither surveyed",
+        "actualWidthM": null,
+        "totalHeightM": null,
+        "hasDoorLeaf": true,
+        "hingeSide": "west",
+        "bottomWheels": true,
+        "wheelCount": null,
+        "movement": "rotates around side hinge with wheels rolling on ground",
+        "openingHeightM": null,
+        "openingHeightStatus": "unconfirmed",
+        "lowerDoorwayOpen": false,
+        "upperGrillePresent": false,
+        "previousPlanAnchor": {
+          "x": -211.66014018583857,
+          "z": -93.66886469336012
+        },
+        "embeddedInFence": true,
+        "fenceType": "basketball-mesh",
+        "fenceLineZ": -87.77,
+        "availableFenceSpanM": {
+          "west": -225.19492104806918,
+          "east": -197.755
+        },
+        "openingBoundsM": {
+          "west": -214.66014018583857,
+          "east": -208.66014018583857,
+          "z": -87.77
+        },
+        "fenceTerminationsAtOpeningEdges": true,
+        "placementSource": "user circled outer gates 1 and 4: at middle of stand depth rather than its northern edge",
+        "longitudinalPosition": "midpoint of neighboring stand north/south extent",
+        "insideGroundSurface": "red synthetic sports surfacing immediately south of threshold"
+      },
+      {
+        "number": 2,
+        "type": "overhead-grille-open-portal",
+        "planAnchor": {
+          "x": -151.42166666666665,
+          "z": -93.66886469336012
+        },
+        "tagZ": -98.52,
+        "markerBoundsM": {
+          "west": -155.84905974145312,
+          "east": -146.97308068282797,
+          "north": -100.6425040316728,
+          "south": -76.44056369958331
+        },
+        "planWidthM": 2.0,
+        "planWidthStatus": "fits available fence span; 6m outer gate symbol / existing stand-gap inner opening, neither surveyed",
+        "actualWidthM": null,
+        "totalHeightM": null,
+        "hasDoorLeaf": false,
+        "hingeSide": null,
+        "bottomWheels": null,
+        "wheelCount": null,
+        "movement": "fixed upper grille; unobstructed lower doorway",
+        "openingHeightM": 2.0,
+        "openingHeightStatus": "user recalled approximately 2m",
+        "lowerDoorwayOpen": true,
+        "upperGrillePresent": true,
+        "previousPlanAnchor": {
+          "x": -151.42166666666665,
+          "z": -88.54153386562805
+        },
+        "embeddedInFence": true,
+        "fenceType": "basketball-mesh",
+        "fenceLineZ": -93.66886469336012,
+        "availableFenceSpanM": {
+          "west": -152.42166666666665,
+          "east": -150.42166666666665
+        },
+        "openingBoundsM": {
+          "west": -152.42166666666665,
+          "east": -150.42166666666665,
+          "z": -93.66886469336012
+        },
+        "fenceTerminationsAtOpeningEdges": true
+      },
+      {
+        "number": 3,
+        "type": "overhead-grille-open-portal",
+        "planAnchor": {
+          "x": -104.08833333333331,
+          "z": -93.66886469336012
+        },
+        "tagZ": -98.52,
+        "markerBoundsM": {
+          "west": -108.77947382450154,
+          "east": -99.63452570349378,
+          "north": -100.6425040316728,
+          "south": -73.48254877010571
+        },
+        "planWidthM": 1.9999999999999858,
+        "planWidthStatus": "fits available fence span; 6m outer gate symbol / existing stand-gap inner opening, neither surveyed",
+        "actualWidthM": null,
+        "totalHeightM": null,
+        "hasDoorLeaf": false,
+        "hingeSide": null,
+        "bottomWheels": null,
+        "wheelCount": null,
+        "movement": "fixed upper grille; unobstructed lower doorway",
+        "openingHeightM": 2.0,
+        "openingHeightStatus": "user recalled approximately 2m",
+        "lowerDoorwayOpen": true,
+        "upperGrillePresent": true,
+        "previousPlanAnchor": {
+          "x": -104.08833333333331,
+          "z": -87.06252640088925
+        },
+        "embeddedInFence": true,
+        "fenceType": "basketball-mesh",
+        "fenceLineZ": -93.66886469336012,
+        "availableFenceSpanM": {
+          "west": -105.08833333333331,
+          "east": -103.08833333333332
+        },
+        "openingBoundsM": {
+          "west": -105.08833333333331,
+          "east": -103.08833333333331,
+          "z": -93.66886469336012
+        },
+        "fenceTerminationsAtOpeningEdges": true
+      },
+      {
+        "number": 4,
+        "type": "wheeled-pivot-gate",
+        "planAnchor": {
+          "x": -43.823445259108325,
+          "z": -87.77
+        },
+        "tagZ": -93.27,
+        "markerBoundsM": {
+          "west": -60.09607353325444,
+          "east": -27.55081698496221,
+          "north": -98.22230999846386,
+          "south": -76.97838459585196
+        },
+        "planWidthM": 6.0,
+        "planWidthStatus": "fits available fence span; 6m outer gate symbol / existing stand-gap inner opening, neither surveyed",
+        "actualWidthM": null,
+        "totalHeightM": null,
+        "hasDoorLeaf": true,
+        "hingeSide": "east",
+        "bottomWheels": true,
+        "wheelCount": null,
+        "movement": "rotates around side hinge with wheels rolling on ground",
+        "openingHeightM": null,
+        "openingHeightStatus": "unconfirmed",
+        "lowerDoorwayOpen": false,
+        "upperGrillePresent": false,
+        "previousPlanAnchor": {
+          "x": -43.823445259108325,
+          "z": -93.66886469336012
+        },
+        "embeddedInFence": true,
+        "fenceType": "basketball-mesh",
+        "fenceLineZ": -87.77,
+        "availableFenceSpanM": {
+          "west": -57.75499999999999,
+          "east": -34.3
+        },
+        "openingBoundsM": {
+          "west": -46.823445259108325,
+          "east": -40.823445259108325,
+          "z": -87.77
+        },
+        "fenceTerminationsAtOpeningEdges": true,
+        "placementSource": "user circled outer gates 1 and 4: at middle of stand depth rather than its northern edge",
+        "longitudinalPosition": "midpoint of neighboring stand north/south extent",
+        "insideGroundSurface": "red synthetic sports surfacing immediately south of threshold"
+      }
+    ],
+    "sourceImage": "codex-clipboard-04ae9120-0685-4a8f-9ead-d93f0478224b.png",
+    "sourceRectsPx": [
+      [
+        744,
+        460,
+        986,
+        592
+      ],
+      [
+        1280,
+        432,
+        1346,
+        612
+      ],
+      [
+        1630,
+        432,
+        1698,
+        634
+      ],
+      [
+        1992,
+        450,
+        2234,
+        608
+      ]
+    ],
+    "positionStatus": "outer gates 1/4 at adjacent stand-depth midpoints; inner portals 2/3 retain v26 positions",
+    "openingHeightSource": "user explicitly clarified about 2m refers to height",
+    "pending": [
+      "overall grille heights",
+      "actual doorway widths and wheeled-leaf dimensions",
+      "exact gate positions and swing direction",
+      "wheel count and infill appearance"
+    ],
+    "integrationSource": "user: the previously described gates are embedded in the red-marked fence; adapt widths",
+    "planSubtitle": "1、4 两端门位于看台南北纵深中间  /  进门即红色塑胶  /  2、3 门洞保持原位",
+    "latestPositionSourceImage": "codex-clipboard-71b82fcd-b5b1-41d8-9c8e-d41d9c81f6de.png"
+  },
+  "playgroundFencing": {
+    "sourceImage": "codex-clipboard-e8179b5e-0c6f-4559-8f4a-72e5ddf8cc0e.png",
+    "sourceImageSizePx": [
+      3456,
+      2168
+    ],
+    "sourceCanvasBoundsPx": [
+      172,
+      96,
+      3283,
+      1975
+    ],
+    "sourceMarkersPx": {
+      "west-mesh": [
+        [
+          780,
+          430
+        ],
+        [
+          780,
+          1421
+        ]
+      ],
+      "northwest-mesh": [
+        [
+          780,
+          430
+        ],
+        [
+          983,
+          430
+        ]
+      ],
+      "northeast-mesh": [
+        [
+          1996,
+          430
+        ],
+        [
+          2192,
+          430
+        ]
+      ],
+      "east-mesh": [
+        [
+          2192,
+          430
+        ],
+        [
+          2192,
+          910
+        ]
+      ],
+      "south-pickets": [
+        [
+          804,
+          1421
+        ],
+        [
+          2172,
+          1418
+        ]
+      ]
+    },
+    "mappedMarkerPointsM": {
+      "west-mesh": [
+        {
+          "x": -225.19492104806918,
+          "z": -93.66886469336012
+        },
+        {
+          "x": -225.19492104806918,
+          "z": 41.91638433307391
+        }
+      ],
+      "northwest-mesh": [
+        {
+          "x": -225.19492104806918,
+          "z": -93.66886469336012
+        },
+        {
+          "x": -197.42946347561139,
+          "z": -93.66886469336012
+        }
+      ],
+      "northeast-mesh": [
+        {
+          "x": -58.87572691945496,
+          "z": -93.66886469336012
+        },
+        {
+          "x": -32.06769891846122,
+          "z": -93.66886469336012
+        }
+      ],
+      "east-mesh": [
+        {
+          "x": -32.06769891846122,
+          "z": -93.66886469336012
+        },
+        {
+          "x": -32.06769891846122,
+          "z": -27.996897455531325
+        }
+      ],
+      "south-pickets": [
+        {
+          "x": -221.9123053744781,
+          "z": 41.91638433307391
+        },
+        {
+          "x": -34.803211979787136,
+          "z": 41.505934537837476
+        }
+      ]
+    },
+    "markerColorsArePhysicalColors": false,
+    "types": {
+      "basketball-mesh": {
+        "construction": "same post-and-mesh structure as existing basketball court",
+        "diagramColor": "#5e9d87",
+        "heightReferenceM": 4,
+        "heightSource": "unchanged basketball manifest reference, not surveyed school height",
+        "actualHeightM": null,
+        "physicalPaintColor": null,
+        "userMarkerColor": "red"
+      },
+      "pointed-vertical-pickets": {
+        "construction": "upright iron rods with pointed tops",
+        "diagramColor": "#536a82",
+        "actualHeightM": null,
+        "physicalPaintColor": null,
+        "userMarkerColor": "yellow",
+        "topShape": "pointed",
+        "topShapeSource": "user explicitly confirmed pointed tips"
+      }
+    },
+    "sections": [
+      {
+        "id": "north-entry-1-west-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -225.19492104806918,
+          "z": -87.77
+        },
+        "end": {
+          "x": -214.66014018583857,
+          "z": -87.77
+        }
+      },
+      {
+        "id": "north-entry-1-east-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -208.66014018583857,
+          "z": -87.77
+        },
+        "end": {
+          "x": -197.755,
+          "z": -87.77
+        }
+      },
+      {
+        "id": "north-entry-4-west-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -57.75499999999999,
+          "z": -87.77
+        },
+        "end": {
+          "x": -46.823445259108325,
+          "z": -87.77
+        }
+      },
+      {
+        "id": "north-entry-4-east-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -40.823445259108325,
+          "z": -87.77
+        },
+        "end": {
+          "x": -34.3,
+          "z": -87.77
+        }
+      },
+      {
+        "id": "playground-west-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -225.19492104806918,
+          "z": -87.77
+        },
+        "end": {
+          "x": -225.19492104806918,
+          "z": 34.619451379894045
+        }
+      },
+      {
+        "id": "playground-east-mesh",
+        "type": "basketball-mesh",
+        "start": {
+          "x": -34.3,
+          "z": -87.77
+        },
+        "end": {
+          "x": -34.3,
+          "z": -27.5
+        }
+      },
+      {
+        "id": "playground-south-pickets",
+        "type": "pointed-vertical-pickets",
+        "start": {
+          "x": -225.19492104806918,
+          "z": 34.619451379894045
+        },
+        "end": {
+          "x": -34.3,
+          "z": 34.619451379894045
+        }
+      }
+    ],
+    "southernBoundaryZ": 34.619451379894045,
+    "westLabelAnchor": {
+      "x": -223.69492104806918,
+      "z": -90.77
+    },
+    "northRouting": "outer mesh spans and gates 1/4 at stand-depth midpoints; inner portals unchanged; no fence across stand backs",
+    "alignmentAdjustments": [
+      "east mesh snapped to existing basketball west/north corner for clean join",
+      "south picket line made horizontal and joined to west mesh without an invented opening",
+      "all four entrances moved onto common northern fence line; inner openings retain existing stand-gap widths",
+      "v27 supersedes the common north line: outer gates and adjacent fence spans moved south to stand-depth midpoints",
+      "v30 southern picket fence and west mesh endpoint moved north to remove the marked outer strip"
+    ],
+    "sharedBasketballBoundary": "existing west mesh used from basketball north corner toward SW entrance; not duplicated",
+    "southEastAccess": "no added east fence south of basketball; SW entrance A and southern extension remain connected",
+    "dimensionStatus": "marker registration and drawing alignment only, not surveyed perimeter",
+    "pending": [
+      "actual overall heights",
+      "physical paint colors",
+      "rod spacing and pole/mesh dimensions"
+    ]
+  }
+}

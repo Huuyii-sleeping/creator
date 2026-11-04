@@ -1,0 +1,15 @@
+{
+  "package": "three",
+  "version": "0.180.0",
+  "url": "https://registry.npmjs.org/three/-/three-0.180.0.tgz",
+  "tarballSha256": "ad66d724565ee29a2467277fa84daa5ed0211d6b8d446e9ef29f6bae0cd14144",
+  "license": "MIT",
+  "files": [
+    "build/three.core.js",
+    "build/three.module.js",
+    "examples/jsm/controls/OrbitControls.js",
+    "examples/jsm/loaders/GLTFLoader.js",
+    "examples/jsm/utils/BufferGeometryUtils.js",
+    "LICENSE"
+  ]
+}

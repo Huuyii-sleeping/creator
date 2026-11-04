@@ -1,0 +1,16 @@
+{
+  "source": "User-approved local campus plan; original generated boiler-room and garden geometry, 2026-11-04",
+  "glbBytes": 5858396,
+  "sha256": "37bdc855b7d764261c763e3f23f1bee140ed73fd57013aeaa66f7f8156b38d1b",
+  "batches": 16,
+  "triangles": 79788,
+  "maxBatchVertices": 31680,
+  "layoutSha256": "0f5382f0cd5596f10f571a195d08da5eb288b94cc6e12fb18989805306646071",
+  "estimates": [
+    "12x19m boiler-room footprint",
+    "single flat-roof storey",
+    "12m road width",
+    "12x21m garden",
+    "plant species and exterior materials"
+  ]
+}

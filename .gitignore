@@ -1,0 +1,26 @@
+# Local previews, render evidence, and editor caches
+output/
+**/preview-project/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Editable generated Blender projects stay local; generators and exported models are versioned.
+*.blend
+*.blend1
+*.blend2
+**/preview.html
+**/mesh-export.json
+**/model.json
+**/qa-*.json
+**/browser-*.mjs
+
+models/teaching-*/*-check*.json
+models/teaching-*/plan.png
+models/teaching-*/plan.svg
+models/teaching-*/*.png

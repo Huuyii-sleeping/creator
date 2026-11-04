@@ -1,0 +1,18 @@
+{
+  "extends": "../../game/tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "../../game/temp/declarations/cc.custom-macro",
+      "../../game/temp/declarations/jsb",
+      "../../game/temp/declarations/cc",
+      "../../game/temp/declarations/cc.env"
+    ],
+    "rootDirs": [
+      "../../game/assets/scripts",
+      "package/assets/scripts"
+    ]
+  },
+  "include": [
+    "package/assets/scripts/**/*.ts"
+  ]
+}

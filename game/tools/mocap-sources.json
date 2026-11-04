@@ -1,0 +1,24 @@
+{
+  "cmu_revision": "09a07f54f3bbb58797325f009282d0b2048a2871",
+  "rokoko_revision": "b031e5a001b3d87e62359d18159c4e4ab479c732",
+  "motions": [
+    {
+      "file": "16_15.bvh",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/016/16_15.bvh",
+      "bytes": 354103,
+      "sha256": "7459cd4be169477b4e2c629075a9cde9436e37a87cdf4e774574400f4ec942d8"
+    },
+    {
+      "file": "16_35.bvh",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/016/16_35.bvh",
+      "bytes": 125846,
+      "sha256": "d20d54a9ccebd7aaf4aa6c4d7662c4905d47009401895de216a914edecf287be"
+    },
+    {
+      "file": "111_28.bvh",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/09a07f54f3bbb58797325f009282d0b2048a2871/data/111/111_28.bvh",
+      "bytes": 1457989,
+      "sha256": "b44410be23d5895756b97960e0e40e78365f71a00ca4400edec6ea806d1a085d"
+    }
+  ]
+}

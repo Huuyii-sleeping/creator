@@ -1,0 +1,3158 @@
+{
+  "asset": "CampusTeachingBVisual",
+  "status": "standalone draft",
+  "spec": {
+    "assetName": "CampusTeachingBVisual",
+    "floors": 4,
+    "outerApothemM": 32,
+    "courtyardApothemM": 20,
+    "floorHeightM": 3.6,
+    "groundStepM": 0.15,
+    "slabM": 0.18,
+    "wallM": 0.18,
+    "corridorWidthM": 3,
+    "roomWidthM": 8.6,
+    "roomDepthM": 8.4,
+    "passageWidthM": 4.6,
+    "courtyardDoorWidthM": 2.2,
+    "courtyardDoorHeightM": 2.7,
+    "roomDoorWidthM": 1.1,
+    "roomDoorHeightM": 2.35,
+    "grandStairWidthM": 10,
+    "grandStairRunM": 10.92,
+    "grandStairRisers": 26,
+    "grandStairLandingM": 2.4,
+    "innerStairCentralWidthM": 3.6,
+    "innerStairSideWidthM": 2.3,
+    "innerStairSideCenterXM": 3.4,
+    "innerStairRisersPerHalf": 12,
+    "innerStairTreadM": 0.45,
+    "innerStairLandingM": 1.8,
+    "railingHeightM": 1.1,
+    "planterOuterRadiusM": 4.8,
+    "planterSeatWidthM": 0.65,
+    "planterSeatHeightM": 0.45,
+    "colors": {
+      "wall": "#d4bd79",
+      "inside": "#eeeade",
+      "slab": "#e4e0d3",
+      "floor": "#c7c8c0",
+      "yard": "#c4c5bc",
+      "frame": "#647577",
+      "glass": "#a9c8cd",
+      "door": "#dcc270",
+      "metal": "#8c9897",
+      "seat": "#e5e5d9",
+      "soil": "#76634d",
+      "leaf": "#648656",
+      "leafLight": "#88a369",
+      "stairStone": "#dedbd0"
+    },
+    "confirmed": [
+      "教学 B 楼位于圆形教学 A 楼右侧；独立建模，暂不接入校园地图",
+      "约四层，近似八边形，中央开敞空间",
+      "庭院只有西南侧一处进入通口",
+      "长方形教室沿各边环形排布",
+      "庭院中央低绿色花池，边缘可坐",
+      "楼外南侧宽大直梯通往二楼玻璃门",
+      "庭院南侧内部楼梯占用一部分院子：中间上半层，左右折返到上一层",
+      "庭院各边上一阶台阶，经门先到楼内走廊，再进入各教室",
+      "用户同意初版使用浅黄色外墙、大玻璃窗、平顶、圆形低花池",
+      "庭院南侧内部楼梯从地面至屋顶完整围合；楼梯与各层走廊相接的上楼口敞开，不设置墙、门或门框",
+      "楼外南侧大楼梯下端向左右外展，中间有平台，两侧为实心高台并种植绿色植物，取消金属栏杆"
+    ],
+    "estimates": [
+      "所有米制尺寸、楼梯级数、门窗分格、栏杆形制",
+      "规则八边形、教室数量和转角连接空间",
+      "二至四层沿用首层环形走廊；内楼梯各层重复",
+      "南侧整边作为入口大厅及楼梯连接空间",
+      "教室内部仅制作空间、门窗与墙面，内装待补充",
+      "外展楼梯下端18米、中间14米、上端10米；两跑各13级，中间平台2.8米，侧花台宽1.35米、相对踏步高1.1米"
+    ],
+    "stairEnclosureWallM": 0.2,
+    "stairEnclosureSideClearanceM": 0.3,
+    "stairEnclosureFrontClearanceM": 0.2,
+    "grandStairBottomWidthM": 18,
+    "grandStairMiddleWidthM": 14,
+    "grandStairMiddleLandingM": 2.8,
+    "grandStairSideBedWidthM": 1.35,
+    "grandStairSideBedHeightM": 1.1
+  },
+  "glbBytes": 4030060,
+  "sha256": "074647a2f28511fee1913f03680f1773737cc8bfb8629656182c848000786a43",
+  "meshBatches": [
+    {
+      "name": "Courtyard_yard",
+      "vertices": 24,
+      "triangles": 40
+    },
+    {
+      "name": "Floor_01_floor",
+      "vertices": 242,
+      "triangles": 432
+    },
+    {
+      "name": "Floor_01_wall",
+      "vertices": 512,
+      "triangles": 768
+    },
+    {
+      "name": "Floor_01_glass",
+      "vertices": 272,
+      "triangles": 408
+    },
+    {
+      "name": "Floor_01_frame",
+      "vertices": 2432,
+      "triangles": 3648
+    },
+    {
+      "name": "Floor_01_slab",
+      "vertices": 632,
+      "triangles": 948
+    },
+    {
+      "name": "Door_Courtyard_0_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_0_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_0_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_0_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_0_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_0_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Floor_01_inside",
+      "vertices": 1304,
+      "triangles": 1956
+    },
+    {
+      "name": "Door_Classroom_101_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_101_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_101_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_102_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_102_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_102_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_1_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_1_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_1_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_1_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_1_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_1_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_103_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_103_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_103_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_104_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_104_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_104_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_2_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_2_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_2_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_2_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_2_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_2_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_105_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_105_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_105_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_106_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_106_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_106_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_3_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_3_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_3_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_3_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_3_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_3_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_107_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_107_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_107_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_108_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_108_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_108_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_111_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_111_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_111_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_112_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_112_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_112_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthwestCorridor_-1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Courtyard_floor",
+      "vertices": 64,
+      "triangles": 96
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthwestCorridor_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_6_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_6_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_6_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_6_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_6_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_6_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_113_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_113_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_113_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_114_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_114_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_114_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_7_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_7_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_7_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_7_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Courtyard_7_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_Courtyard_7_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_115_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_115_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_115_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_116_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_116_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_116_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Floor_02_floor",
+      "vertices": 226,
+      "triangles": 408
+    },
+    {
+      "name": "Floor_02_wall",
+      "vertices": 464,
+      "triangles": 696
+    },
+    {
+      "name": "Floor_02_glass",
+      "vertices": 312,
+      "triangles": 468
+    },
+    {
+      "name": "Floor_02_frame",
+      "vertices": 2616,
+      "triangles": 3924
+    },
+    {
+      "name": "Floor_02_slab",
+      "vertices": 680,
+      "triangles": 1020
+    },
+    {
+      "name": "Floor_02_inside",
+      "vertices": 1312,
+      "triangles": 1968
+    },
+    {
+      "name": "Door_Classroom_201_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_201_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_201_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_202_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_202_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_202_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_203_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_203_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_203_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_204_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_204_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_204_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_205_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_205_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_205_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_206_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_206_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_206_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_207_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_207_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_207_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_208_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_208_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_208_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_1_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_2_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_3_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_1_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_2_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_2_frame",
+      "vertices": 40,
+      "triangles": 60
+    },
+    {
+      "name": "Door_SouthUpperGlass_4_2_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_211_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_211_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_211_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_212_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_212_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_212_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_213_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_213_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_213_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_214_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_214_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_214_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_215_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_215_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_215_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_216_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_216_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_216_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Floor_03_floor",
+      "vertices": 226,
+      "triangles": 408
+    },
+    {
+      "name": "Floor_03_wall",
+      "vertices": 496,
+      "triangles": 744
+    },
+    {
+      "name": "Floor_03_glass",
+      "vertices": 328,
+      "triangles": 492
+    },
+    {
+      "name": "Floor_03_frame",
+      "vertices": 2632,
+      "triangles": 3948
+    },
+    {
+      "name": "Floor_03_slab",
+      "vertices": 696,
+      "triangles": 1044
+    },
+    {
+      "name": "Floor_03_inside",
+      "vertices": 1312,
+      "triangles": 1968
+    },
+    {
+      "name": "Door_Classroom_301_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_301_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_301_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_302_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_302_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_302_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_303_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_303_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_303_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_304_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_304_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_304_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_305_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_305_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_305_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_306_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_306_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_306_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_307_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_307_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_307_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_308_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_308_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_308_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_311_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_311_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_311_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_312_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_312_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_312_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_313_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_313_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_313_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_314_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_314_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_314_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_315_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_315_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_315_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_316_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_316_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_316_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Floor_04_floor",
+      "vertices": 64,
+      "triangles": 96
+    },
+    {
+      "name": "Floor_04_wall",
+      "vertices": 496,
+      "triangles": 744
+    },
+    {
+      "name": "Floor_04_glass",
+      "vertices": 328,
+      "triangles": 492
+    },
+    {
+      "name": "Floor_04_frame",
+      "vertices": 2632,
+      "triangles": 3948
+    },
+    {
+      "name": "Floor_04_slab",
+      "vertices": 400,
+      "triangles": 600
+    },
+    {
+      "name": "Floor_04_inside",
+      "vertices": 1312,
+      "triangles": 1968
+    },
+    {
+      "name": "Door_Classroom_401_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_401_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_401_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_402_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_402_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_402_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_403_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_403_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_403_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_404_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_404_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_404_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_405_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_405_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_405_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_406_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_406_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_406_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_407_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_407_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_407_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_408_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_408_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_408_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_411_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_411_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_411_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_412_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_412_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_412_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_413_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_413_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_413_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_414_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_414_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_414_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_415_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_415_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_415_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_416_1_door",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "Door_Classroom_416_1_glass",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Door_Classroom_416_1_metal",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Floor_01_metal",
+      "vertices": 3372,
+      "triangles": 5644
+    },
+    {
+      "name": "Floor_02_metal",
+      "vertices": 3652,
+      "triangles": 6116
+    },
+    {
+      "name": "Floor_03_metal",
+      "vertices": 3652,
+      "triangles": 6116
+    },
+    {
+      "name": "Floor_04_metal",
+      "vertices": 280,
+      "triangles": 472
+    },
+    {
+      "name": "Courtyard_seat",
+      "vertices": 768,
+      "triangles": 1152
+    },
+    {
+      "name": "Courtyard_soil",
+      "vertices": 192,
+      "triangles": 380
+    },
+    {
+      "name": "Courtyard_leaf",
+      "vertices": 1554,
+      "triangles": 2664
+    },
+    {
+      "name": "Courtyard_leafLight",
+      "vertices": 686,
+      "triangles": 1176
+    },
+    {
+      "name": "StairEnclosure_01_inside",
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "name": "StairEnclosure_02_inside",
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "name": "StairEnclosure_03_inside",
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "name": "StairEnclosure_04_inside",
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "name": "StairRoof_slab",
+      "vertices": 32,
+      "triangles": 48
+    },
+    {
+      "name": "StairRoof_inside",
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "name": "Roof_slab",
+      "vertices": 200,
+      "triangles": 300
+    },
+    {
+      "name": "Roof_wall",
+      "vertices": 64,
+      "triangles": 96
+    },
+    {
+      "name": "Roof_inside",
+      "vertices": 72,
+      "triangles": 108
+    },
+    {
+      "name": "SouthGrandStair_stairStone",
+      "vertices": 288,
+      "triangles": 432
+    },
+    {
+      "name": "SouthGrandStair_slab",
+      "vertices": 464,
+      "triangles": 696
+    },
+    {
+      "name": "SouthGrandStair_soil",
+      "vertices": 64,
+      "triangles": 96
+    },
+    {
+      "name": "SouthGrandStair_leaf",
+      "vertices": 3250,
+      "triangles": 6000
+    },
+    {
+      "name": "SouthGrandStair_leafLight",
+      "vertices": 1430,
+      "triangles": 2640
+    }
+  ],
+  "meshTriangles": 73596,
+  "rooms": [
+    {
+      "name": "101",
+      "floor": 0,
+      "side": 0,
+      "centerM": [
+        -4.499999999999998,
+        0.15,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "102",
+      "floor": 0,
+      "side": 0,
+      "centerM": [
+        4.500000000000002,
+        0.15,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "103",
+      "floor": 0,
+      "side": 1,
+      "centerM": [
+        16.34830878103298,
+        0.15,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "104",
+      "floor": 0,
+      "side": 1,
+      "centerM": [
+        22.71226981171191,
+        0.15,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "105",
+      "floor": 0,
+      "side": 2,
+      "centerM": [
+        27.62,
+        0.15,
+        -4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "106",
+      "floor": 0,
+      "side": 2,
+      "centerM": [
+        27.62,
+        0.15,
+        4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "107",
+      "floor": 0,
+      "side": 3,
+      "centerM": [
+        22.71226981171191,
+        0.15,
+        16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "108",
+      "floor": 0,
+      "side": 3,
+      "centerM": [
+        16.34830878103298,
+        0.15,
+        22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "111",
+      "floor": 0,
+      "side": 5,
+      "centerM": [
+        -15.358359287371812,
+        0.15,
+        23.702219305373074
+      ],
+      "nominalWidthM": 7.0,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "112",
+      "floor": 0,
+      "side": 5,
+      "centerM": [
+        -23.70221930537307,
+        0.15,
+        15.358359287371815
+      ],
+      "nominalWidthM": 7.0,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "113",
+      "floor": 0,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        0.15,
+        4.5000000000000036
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "114",
+      "floor": 0,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        0.15,
+        -4.4999999999999964
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "115",
+      "floor": 0,
+      "side": 7,
+      "centerM": [
+        -22.712269811711913,
+        0.15,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "116",
+      "floor": 0,
+      "side": 7,
+      "centerM": [
+        -16.348308781032983,
+        0.15,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "201",
+      "floor": 1,
+      "side": 0,
+      "centerM": [
+        -4.499999999999998,
+        3.75,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "202",
+      "floor": 1,
+      "side": 0,
+      "centerM": [
+        4.500000000000002,
+        3.75,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "203",
+      "floor": 1,
+      "side": 1,
+      "centerM": [
+        16.34830878103298,
+        3.75,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "204",
+      "floor": 1,
+      "side": 1,
+      "centerM": [
+        22.71226981171191,
+        3.75,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "205",
+      "floor": 1,
+      "side": 2,
+      "centerM": [
+        27.62,
+        3.75,
+        -4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "206",
+      "floor": 1,
+      "side": 2,
+      "centerM": [
+        27.62,
+        3.75,
+        4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "207",
+      "floor": 1,
+      "side": 3,
+      "centerM": [
+        22.71226981171191,
+        3.75,
+        16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "208",
+      "floor": 1,
+      "side": 3,
+      "centerM": [
+        16.34830878103298,
+        3.75,
+        22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "211",
+      "floor": 1,
+      "side": 5,
+      "centerM": [
+        -16.348308781032976,
+        3.75,
+        22.71226981171191
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "212",
+      "floor": 1,
+      "side": 5,
+      "centerM": [
+        -22.712269811711906,
+        3.75,
+        16.34830878103298
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "213",
+      "floor": 1,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        3.75,
+        4.5000000000000036
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "214",
+      "floor": 1,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        3.75,
+        -4.4999999999999964
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "215",
+      "floor": 1,
+      "side": 7,
+      "centerM": [
+        -22.712269811711913,
+        3.75,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "216",
+      "floor": 1,
+      "side": 7,
+      "centerM": [
+        -16.348308781032983,
+        3.75,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "301",
+      "floor": 2,
+      "side": 0,
+      "centerM": [
+        -4.499999999999998,
+        7.3500000000000005,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "302",
+      "floor": 2,
+      "side": 0,
+      "centerM": [
+        4.500000000000002,
+        7.3500000000000005,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "303",
+      "floor": 2,
+      "side": 1,
+      "centerM": [
+        16.34830878103298,
+        7.3500000000000005,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "304",
+      "floor": 2,
+      "side": 1,
+      "centerM": [
+        22.71226981171191,
+        7.3500000000000005,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "305",
+      "floor": 2,
+      "side": 2,
+      "centerM": [
+        27.62,
+        7.3500000000000005,
+        -4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "306",
+      "floor": 2,
+      "side": 2,
+      "centerM": [
+        27.62,
+        7.3500000000000005,
+        4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "307",
+      "floor": 2,
+      "side": 3,
+      "centerM": [
+        22.71226981171191,
+        7.3500000000000005,
+        16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "308",
+      "floor": 2,
+      "side": 3,
+      "centerM": [
+        16.34830878103298,
+        7.3500000000000005,
+        22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "311",
+      "floor": 2,
+      "side": 5,
+      "centerM": [
+        -16.348308781032976,
+        7.3500000000000005,
+        22.71226981171191
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "312",
+      "floor": 2,
+      "side": 5,
+      "centerM": [
+        -22.712269811711906,
+        7.3500000000000005,
+        16.34830878103298
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "313",
+      "floor": 2,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        7.3500000000000005,
+        4.5000000000000036
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "314",
+      "floor": 2,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        7.3500000000000005,
+        -4.4999999999999964
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "315",
+      "floor": 2,
+      "side": 7,
+      "centerM": [
+        -22.712269811711913,
+        7.3500000000000005,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "316",
+      "floor": 2,
+      "side": 7,
+      "centerM": [
+        -16.348308781032983,
+        7.3500000000000005,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "401",
+      "floor": 3,
+      "side": 0,
+      "centerM": [
+        -4.499999999999998,
+        10.950000000000001,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "402",
+      "floor": 3,
+      "side": 0,
+      "centerM": [
+        4.500000000000002,
+        10.950000000000001,
+        -27.62
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "403",
+      "floor": 3,
+      "side": 1,
+      "centerM": [
+        16.34830878103298,
+        10.950000000000001,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "404",
+      "floor": 3,
+      "side": 1,
+      "centerM": [
+        22.71226981171191,
+        10.950000000000001,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "405",
+      "floor": 3,
+      "side": 2,
+      "centerM": [
+        27.62,
+        10.950000000000001,
+        -4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "406",
+      "floor": 3,
+      "side": 2,
+      "centerM": [
+        27.62,
+        10.950000000000001,
+        4.5
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "407",
+      "floor": 3,
+      "side": 3,
+      "centerM": [
+        22.71226981171191,
+        10.950000000000001,
+        16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "408",
+      "floor": 3,
+      "side": 3,
+      "centerM": [
+        16.34830878103298,
+        10.950000000000001,
+        22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "411",
+      "floor": 3,
+      "side": 5,
+      "centerM": [
+        -16.348308781032976,
+        10.950000000000001,
+        22.71226981171191
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "412",
+      "floor": 3,
+      "side": 5,
+      "centerM": [
+        -22.712269811711906,
+        10.950000000000001,
+        16.34830878103298
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "413",
+      "floor": 3,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        10.950000000000001,
+        4.5000000000000036
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "414",
+      "floor": 3,
+      "side": 6,
+      "centerM": [
+        -27.62,
+        10.950000000000001,
+        -4.4999999999999964
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "415",
+      "floor": 3,
+      "side": 7,
+      "centerM": [
+        -22.712269811711913,
+        10.950000000000001,
+        -16.348308781032976
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    },
+    {
+      "name": "416",
+      "floor": 3,
+      "side": 7,
+      "centerM": [
+        -16.348308781032983,
+        10.950000000000001,
+        -22.712269811711906
+      ],
+      "nominalWidthM": 8.6,
+      "nominalDepthM": 8.4,
+      "shape": "rectangle"
+    }
+  ],
+  "doors": [
+    {
+      "node": "Door_Courtyard_0_1_1",
+      "floor": 0,
+      "name": "Courtyard_0_1",
+      "positionM": [
+        -1.0999999999999988,
+        0.15,
+        -19.985
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_0_1_2",
+      "floor": 0,
+      "name": "Courtyard_0_1",
+      "positionM": [
+        1.1000000000000014,
+        0.15,
+        -19.985
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_101_1",
+      "floor": 0,
+      "name": "Classroom_101",
+      "positionM": [
+        -5.049999999999998,
+        0.15,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_102_1",
+      "floor": 0,
+      "name": "Classroom_102",
+      "positionM": [
+        3.9500000000000015,
+        0.15,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_1_1_1",
+      "floor": 0,
+      "name": "Courtyard_1_1",
+      "positionM": [
+        13.35371156270795,
+        0.15,
+        -14.909346481318353
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_1_1_2",
+      "floor": 0,
+      "name": "Courtyard_1_1",
+      "positionM": [
+        14.909346481318355,
+        0.15,
+        -13.353711562707948
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_103_1",
+      "floor": 0,
+      "name": "Classroom_103",
+      "positionM": [
+        12.98106628902264,
+        0.15,
+        -20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_104_1",
+      "floor": 0,
+      "name": "Classroom_104",
+      "positionM": [
+        19.34502731970157,
+        0.15,
+        -13.75888374832784
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_2_1_1",
+      "floor": 0,
+      "name": "Courtyard_2_1",
+      "positionM": [
+        19.985,
+        0.15,
+        -1.1
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_2_1_2",
+      "floor": 0,
+      "name": "Courtyard_2_1",
+      "positionM": [
+        19.985,
+        0.15,
+        1.1
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_105_1",
+      "floor": 0,
+      "name": "Classroom_105",
+      "positionM": [
+        23.408,
+        0.15,
+        -5.05
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_106_1",
+      "floor": 0,
+      "name": "Classroom_106",
+      "positionM": [
+        23.408,
+        0.15,
+        3.95
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_3_1_1",
+      "floor": 0,
+      "name": "Courtyard_3_1",
+      "positionM": [
+        14.909346481318355,
+        0.15,
+        13.353711562707948
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_3_1_2",
+      "floor": 0,
+      "name": "Courtyard_3_1",
+      "positionM": [
+        13.35371156270795,
+        0.15,
+        14.909346481318353
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_107_1",
+      "floor": 0,
+      "name": "Classroom_107",
+      "positionM": [
+        20.12284477900677,
+        0.15,
+        12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_108_1",
+      "floor": 0,
+      "name": "Classroom_108",
+      "positionM": [
+        13.758883748327843,
+        0.15,
+        19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_111_1",
+      "floor": 0,
+      "name": "Classroom_111",
+      "positionM": [
+        -11.99111679536147,
+        0.15,
+        21.112794272667937
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_112_1",
+      "floor": 0,
+      "name": "Classroom_112",
+      "positionM": [
+        -20.334976813362733,
+        0.15,
+        12.768934254666677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthwestCorridor_-1_1",
+      "floor": 0,
+      "name": "SouthwestCorridor_-1",
+      "positionM": [
+        -12.773884002134977,
+        0.15,
+        16.005361992157503
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthwestCorridor_-1_2",
+      "floor": 0,
+      "name": "SouthwestCorridor_-1",
+      "positionM": [
+        -14.612361633220003,
+        0.15,
+        17.843839623242527
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_SouthwestCorridor_1_1",
+      "floor": 0,
+      "name": "SouthwestCorridor_1",
+      "positionM": [
+        -17.843839623242523,
+        0.15,
+        14.612361633220006
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthwestCorridor_1_2",
+      "floor": 0,
+      "name": "SouthwestCorridor_1",
+      "positionM": [
+        -16.0053619921575,
+        0.15,
+        12.773884002134983
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Courtyard_6_1_1",
+      "floor": 0,
+      "name": "Courtyard_6_1",
+      "positionM": [
+        -19.985,
+        0.15,
+        1.1000000000000025
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_6_1_2",
+      "floor": 0,
+      "name": "Courtyard_6_1",
+      "positionM": [
+        -19.985,
+        0.15,
+        -1.0999999999999976
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_113_1",
+      "floor": 0,
+      "name": "Classroom_113",
+      "positionM": [
+        -23.408,
+        0.15,
+        5.0500000000000025
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_114_1",
+      "floor": 0,
+      "name": "Classroom_114",
+      "positionM": [
+        -23.408,
+        0.15,
+        -3.9499999999999975
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_7_1_1",
+      "floor": 0,
+      "name": "Courtyard_7_1",
+      "positionM": [
+        -14.909346481318357,
+        0.15,
+        -13.353711562707948
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Courtyard_7_1_2",
+      "floor": 0,
+      "name": "Courtyard_7_1",
+      "positionM": [
+        -13.353711562707952,
+        0.15,
+        -14.909346481318353
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_115_1",
+      "floor": 0,
+      "name": "Classroom_115",
+      "positionM": [
+        -20.122844779006773,
+        0.15,
+        -12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_116_1",
+      "floor": 0,
+      "name": "Classroom_116",
+      "positionM": [
+        -13.758883748327847,
+        0.15,
+        -19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_201_1",
+      "floor": 1,
+      "name": "Classroom_201",
+      "positionM": [
+        -5.049999999999998,
+        3.75,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_202_1",
+      "floor": 1,
+      "name": "Classroom_202",
+      "positionM": [
+        3.9500000000000015,
+        3.75,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_203_1",
+      "floor": 1,
+      "name": "Classroom_203",
+      "positionM": [
+        12.98106628902264,
+        3.75,
+        -20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_204_1",
+      "floor": 1,
+      "name": "Classroom_204",
+      "positionM": [
+        19.34502731970157,
+        3.75,
+        -13.75888374832784
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_205_1",
+      "floor": 1,
+      "name": "Classroom_205",
+      "positionM": [
+        23.408,
+        3.75,
+        -5.05
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_206_1",
+      "floor": 1,
+      "name": "Classroom_206",
+      "positionM": [
+        23.408,
+        3.75,
+        3.95
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_207_1",
+      "floor": 1,
+      "name": "Classroom_207",
+      "positionM": [
+        20.12284477900677,
+        3.75,
+        12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_208_1",
+      "floor": 1,
+      "name": "Classroom_208",
+      "positionM": [
+        13.758883748327843,
+        3.75,
+        19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthUpperGlass_1_1",
+      "floor": 1,
+      "name": "SouthUpperGlass_1",
+      "positionM": [
+        4.000000000000002,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthUpperGlass_1_2",
+      "floor": 1,
+      "name": "SouthUpperGlass_1",
+      "positionM": [
+        2.0000000000000018,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_SouthUpperGlass_2_1",
+      "floor": 1,
+      "name": "SouthUpperGlass_2",
+      "positionM": [
+        2.0000000000000018,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthUpperGlass_2_2",
+      "floor": 1,
+      "name": "SouthUpperGlass_2",
+      "positionM": [
+        1.9603533637351256e-15,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_SouthUpperGlass_3_1",
+      "floor": 1,
+      "name": "SouthUpperGlass_3",
+      "positionM": [
+        1.9603533637351256e-15,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthUpperGlass_3_2",
+      "floor": 1,
+      "name": "SouthUpperGlass_3",
+      "positionM": [
+        -1.999999999999998,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_SouthUpperGlass_4_1",
+      "floor": 1,
+      "name": "SouthUpperGlass_4",
+      "positionM": [
+        -1.999999999999998,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_SouthUpperGlass_4_2",
+      "floor": 1,
+      "name": "SouthUpperGlass_4",
+      "positionM": [
+        -3.9999999999999982,
+        3.75,
+        32.015
+      ],
+      "openAngleDeg": 95
+    },
+    {
+      "node": "Door_Classroom_211_1",
+      "floor": 1,
+      "name": "Classroom_211",
+      "positionM": [
+        -12.981066289022637,
+        3.75,
+        20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_212_1",
+      "floor": 1,
+      "name": "Classroom_212",
+      "positionM": [
+        -19.345027319701565,
+        3.75,
+        13.758883748327843
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_213_1",
+      "floor": 1,
+      "name": "Classroom_213",
+      "positionM": [
+        -23.408,
+        3.75,
+        5.0500000000000025
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_214_1",
+      "floor": 1,
+      "name": "Classroom_214",
+      "positionM": [
+        -23.408,
+        3.75,
+        -3.9499999999999975
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_215_1",
+      "floor": 1,
+      "name": "Classroom_215",
+      "positionM": [
+        -20.122844779006773,
+        3.75,
+        -12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_216_1",
+      "floor": 1,
+      "name": "Classroom_216",
+      "positionM": [
+        -13.758883748327847,
+        3.75,
+        -19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_301_1",
+      "floor": 2,
+      "name": "Classroom_301",
+      "positionM": [
+        -5.049999999999998,
+        7.3500000000000005,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_302_1",
+      "floor": 2,
+      "name": "Classroom_302",
+      "positionM": [
+        3.9500000000000015,
+        7.3500000000000005,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_303_1",
+      "floor": 2,
+      "name": "Classroom_303",
+      "positionM": [
+        12.98106628902264,
+        7.3500000000000005,
+        -20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_304_1",
+      "floor": 2,
+      "name": "Classroom_304",
+      "positionM": [
+        19.34502731970157,
+        7.3500000000000005,
+        -13.75888374832784
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_305_1",
+      "floor": 2,
+      "name": "Classroom_305",
+      "positionM": [
+        23.408,
+        7.3500000000000005,
+        -5.05
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_306_1",
+      "floor": 2,
+      "name": "Classroom_306",
+      "positionM": [
+        23.408,
+        7.3500000000000005,
+        3.95
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_307_1",
+      "floor": 2,
+      "name": "Classroom_307",
+      "positionM": [
+        20.12284477900677,
+        7.3500000000000005,
+        12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_308_1",
+      "floor": 2,
+      "name": "Classroom_308",
+      "positionM": [
+        13.758883748327843,
+        7.3500000000000005,
+        19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_311_1",
+      "floor": 2,
+      "name": "Classroom_311",
+      "positionM": [
+        -12.981066289022637,
+        7.3500000000000005,
+        20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_312_1",
+      "floor": 2,
+      "name": "Classroom_312",
+      "positionM": [
+        -19.345027319701565,
+        7.3500000000000005,
+        13.758883748327843
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_313_1",
+      "floor": 2,
+      "name": "Classroom_313",
+      "positionM": [
+        -23.408,
+        7.3500000000000005,
+        5.0500000000000025
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_314_1",
+      "floor": 2,
+      "name": "Classroom_314",
+      "positionM": [
+        -23.408,
+        7.3500000000000005,
+        -3.9499999999999975
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_315_1",
+      "floor": 2,
+      "name": "Classroom_315",
+      "positionM": [
+        -20.122844779006773,
+        7.3500000000000005,
+        -12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_316_1",
+      "floor": 2,
+      "name": "Classroom_316",
+      "positionM": [
+        -13.758883748327847,
+        7.3500000000000005,
+        -19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_401_1",
+      "floor": 3,
+      "name": "Classroom_401",
+      "positionM": [
+        -5.049999999999998,
+        10.950000000000001,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_402_1",
+      "floor": 3,
+      "name": "Classroom_402",
+      "positionM": [
+        3.9500000000000015,
+        10.950000000000001,
+        -23.408
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_403_1",
+      "floor": 3,
+      "name": "Classroom_403",
+      "positionM": [
+        12.98106628902264,
+        10.950000000000001,
+        -20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_404_1",
+      "floor": 3,
+      "name": "Classroom_404",
+      "positionM": [
+        19.34502731970157,
+        10.950000000000001,
+        -13.75888374832784
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_405_1",
+      "floor": 3,
+      "name": "Classroom_405",
+      "positionM": [
+        23.408,
+        10.950000000000001,
+        -5.05
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_406_1",
+      "floor": 3,
+      "name": "Classroom_406",
+      "positionM": [
+        23.408,
+        10.950000000000001,
+        3.95
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_407_1",
+      "floor": 3,
+      "name": "Classroom_407",
+      "positionM": [
+        20.12284477900677,
+        10.950000000000001,
+        12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_408_1",
+      "floor": 3,
+      "name": "Classroom_408",
+      "positionM": [
+        13.758883748327843,
+        10.950000000000001,
+        19.345027319701565
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_411_1",
+      "floor": 3,
+      "name": "Classroom_411",
+      "positionM": [
+        -12.981066289022637,
+        10.950000000000001,
+        20.12284477900677
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_412_1",
+      "floor": 3,
+      "name": "Classroom_412",
+      "positionM": [
+        -19.345027319701565,
+        10.950000000000001,
+        13.758883748327843
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_413_1",
+      "floor": 3,
+      "name": "Classroom_413",
+      "positionM": [
+        -23.408,
+        10.950000000000001,
+        5.0500000000000025
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_414_1",
+      "floor": 3,
+      "name": "Classroom_414",
+      "positionM": [
+        -23.408,
+        10.950000000000001,
+        -3.9499999999999975
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_415_1",
+      "floor": 3,
+      "name": "Classroom_415",
+      "positionM": [
+        -20.122844779006773,
+        10.950000000000001,
+        -12.981066289022637
+      ],
+      "openAngleDeg": -95
+    },
+    {
+      "node": "Door_Classroom_416_1",
+      "floor": 3,
+      "name": "Classroom_416",
+      "positionM": [
+        -13.758883748327847,
+        10.950000000000001,
+        -19.345027319701565
+      ],
+      "openAngleDeg": -95
+    }
+  ],
+  "grandStair": {
+    "footZ": 48.12,
+    "middleSouthZ": 42.66,
+    "middleNorthZ": 39.86,
+    "topLandingSouthZ": 34.4,
+    "buildingFaceZ": 32,
+    "lowerHeightM": 1.875,
+    "topHeightM": 3.75,
+    "bottomWidthM": 18,
+    "middleWidthM": 14,
+    "topWidthM": 10,
+    "stepsPerFlight": 13,
+    "runPerFlightM": 5.46,
+    "middleLandingDepthM": 2.8,
+    "sideBedWidthM": 1.35,
+    "sideBedHeightM": 1.1
+  },
+  "coordinateConvention": "metres; GLTF Y up, X east, Z south; origin courtyard ground centre",
+  "integration": "no writes to game/, no map references or runtime physics",
+  "materials": "original solid PBR materials; original procedural geometry; no external images"
+}

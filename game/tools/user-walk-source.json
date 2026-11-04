@@ -1,0 +1,12 @@
+{
+  "file": ".asset-cache/mocap/user/Walking-second.fbx",
+  "filename": "Walking (1).fbx",
+  "sha256": "8ef8378a7ee6ff477207a31bea4a7321369f38a58a9556855afdae22607ede43",
+  "bytes": 1839568,
+  "source": "User-supplied second FBX Walking (1).fbx; embedded Mixamo animation",
+  "frames": [
+    1,
+    32
+  ],
+  "fps": 30
+}

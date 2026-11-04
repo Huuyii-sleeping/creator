@@ -1,0 +1,731 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4",
+  "files": [],
+  "subMetas": {
+    "50743": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@50743",
+      "displayName": "",
+      "id": "50743",
+      "name": "UnnamedTexture-5.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@4e1fe"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55164": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@55164",
+      "displayName": "",
+      "id": "55164",
+      "name": "RoundPlanterBedCoreMesh.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71785": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@71785",
+      "displayName": "",
+      "id": "71785",
+      "name": "RoundPlanter_bamboo.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00300": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@00300",
+      "displayName": "",
+      "id": "00300",
+      "name": "RoundGrassSurface.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 158
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f24e8": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@f24e8",
+      "displayName": "",
+      "id": "f24e8",
+      "name": "RoundGrassBladesMesh.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 10089
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d40a2": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@d40a2",
+      "displayName": "",
+      "id": "d40a2",
+      "name": "RoundBambooStemsMesh.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 66348
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "351e2": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@351e2",
+      "displayName": "",
+      "id": "351e2",
+      "name": "RoundBambooNodeBandsMesh.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 34560
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac042": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@ac042",
+      "displayName": "",
+      "id": "ac042",
+      "name": "RoundBambooLeaves_leafMesh.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 77306
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5054": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@c5054",
+      "displayName": "",
+      "id": "c5054",
+      "name": "RoundBambooLeaves_leafLightMesh.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 12900
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ded61": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@ded61",
+      "displayName": "",
+      "id": "ded61",
+      "name": "RoundBambooSoil.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 256
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3641": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@b3641",
+      "displayName": "",
+      "id": "b3641",
+      "name": "RoundPondBasinFloorMesh.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 1080
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4f20": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@a4f20",
+      "displayName": "",
+      "id": "a4f20",
+      "name": "RoundWhiteWallTileMesh.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 11340
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2f6d1": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@2f6d1",
+      "displayName": "",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bcc46": {
+      "importer": "gltf-mesh",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@bcc46",
+      "displayName": "",
+      "id": "bcc46",
+      "name": "RoundPondWater.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 126
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "14d57": {
+      "importer": "gltf-embeded-image",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@14d57",
+      "displayName": "",
+      "id": "14d57",
+      "name": "NeutralPaving_NormalGL.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "4e1fe": {
+      "importer": "gltf-embeded-image",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@4e1fe",
+      "displayName": "",
+      "id": "4e1fe",
+      "name": "NeutralPaving_Color.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "f34d5": {
+      "importer": "gltf-embeded-image",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@f34d5",
+      "displayName": "",
+      "id": "f34d5",
+      "name": "CalmWater_NormalGL.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@14d57"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@4e1fe"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@14d57"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b633": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9b633",
+      "displayName": "",
+      "id": "9b633",
+      "name": "UnnamedTexture-3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@4e1fe"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b782": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9b782",
+      "displayName": "",
+      "id": "9b782",
+      "name": "UnnamedTexture-4.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@14d57"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "99ea5": {
+      "importer": "texture",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@99ea5",
+      "displayName": "",
+      "id": "99ea5",
+      "name": "UnnamedTexture-6.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@f34d5"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08443": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@08443",
+      "displayName": "",
+      "id": "08443",
+      "name": "RoundPlanter_grass.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07013": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@07013",
+      "displayName": "",
+      "id": "07013",
+      "name": "RoundPlanter_grassLight.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8495": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@c8495",
+      "displayName": "",
+      "id": "c8495",
+      "name": "RoundPlanter_bambooNode.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9723f": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9723f",
+      "displayName": "",
+      "id": "9723f",
+      "name": "RoundPlanter_leaf.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c251": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@1c251",
+      "displayName": "",
+      "id": "1c251",
+      "name": "RoundPlanter_leafLight.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58fe9": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@58fe9",
+      "displayName": "",
+      "id": "58fe9",
+      "name": "RoundPlanter_mortar.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc375": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@fc375",
+      "displayName": "",
+      "id": "fc375",
+      "name": "RoundPlanter_soil.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5bcc2": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@5bcc2",
+      "displayName": "",
+      "id": "5bcc2",
+      "name": "RoundPlanter_stone.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7c95": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@d7c95",
+      "displayName": "",
+      "id": "d7c95",
+      "name": "RoundPlanter_tile.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e033": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@3e033",
+      "displayName": "",
+      "id": "3e033",
+      "name": "RoundPlanter_concrete.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a64b": {
+      "importer": "gltf-material",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@0a64b",
+      "displayName": "",
+      "id": "0a64b",
+      "name": "RoundPlanter_water.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1370d": {
+      "importer": "gltf-scene",
+      "uuid": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@1370d",
+      "displayName": "",
+      "id": "1370d",
+      "name": "CampusRoundPlanterVisual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "NeutralPaving_NormalGL",
+        "uri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@14d57"
+      },
+      {
+        "name": "NeutralPaving_Color",
+        "uri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@4e1fe"
+      },
+      {
+        "name": "CalmWater_NormalGL",
+        "uri": "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@f34d5"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@00300",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@f24e8",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@d40a2",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@351e2",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@ac042",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@c5054",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@55164",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@ded61",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@b3641",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@a4f20",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@2f6d1",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@bcc46"
+      ],
+      "skeletons": [],
+      "textures": [
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@3effa",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@221a5",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@0089c",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9b633",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9b782",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@50743",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@99ea5"
+      ],
+      "materials": [
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@08443",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@07013",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@71785",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@c8495",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@9723f",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@1c251",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@58fe9",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@fc375",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@5bcc2",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@d7c95",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@3e033",
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@0a64b"
+      ],
+      "scenes": [
+        "7c58b9ab-428a-4a6f-a131-da4bd72d17a4@1370d"
+      ]
+    }
+  }
+}

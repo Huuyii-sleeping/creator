@@ -1,0 +1,24 @@
+{
+  "provenance": "Original GLB SHA checked; all 4,499,262 indexed corners compared within 2e-6m after axis/height normalization; UVs and PNGs exact. FBX source hashes checked against recorded motion references. No source asset copied into this fixture.",
+  "sourceSha256": "aa04c5226e939038a977ad7f625a8fddcd5ea79da8a76aae93eb200f55e375ec",
+  "scale": 1.5980510664177296,
+  "axisMapping": [
+    "x",
+    "-z",
+    "y"
+  ],
+  "textureSha256": [
+    "4c7146aa34884cdef0b170e365db7e41a0fce16540d70b0076d5340800c921f3",
+    "6580a99a6a597a35b036f34d92013bbc403d172d443a0c38a92beb1a2b8c3690",
+    "a543e4ad3f50c533f0cc395c22e3736c1901d47b76b0c23f7e4bc392f9d8950c"
+  ],
+  "geometry": {
+    "corners": 4499262,
+    "positionSha256": "2314c07ba8e239e33d8b78dec9d13d3cc3f4882c41b4a19ce72752ca75a4e165",
+    "uvSha256": "0cac386f4e6efdb568c77ecc694275ccba1a7558a71d3dc063eec89733df4ce8"
+  },
+  "motionSources": {
+    "Walk": "8ef8378a7ee6ff477207a31bea4a7321369f38a58a9556855afdae22607ede43",
+    "Run": "927e015849b333fc5a3678e5b9dd2f587759f1ce7b957510d2dde50f2c744da1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/yomotsu/camera-controls",
+  "commit": "c51601107e266097edf6a9caa57bfa9eaa77427c",
+  "sourceFile": "src/utils/math-utils.ts",
+  "license": "MIT",
+  "copyright": "2017 @yomotsu",
+  "localAdaptation": "assets/scripts/player/CameraSpring.ts",
+  "sourceSha256": "d0c3d9d9fa5e9c4b6b7df6cc611bd29b28b04a52e94bd252c738a5fa5d4b0535",
+  "adaptations": [
+    "Typed velocity reference",
+    "Zero-delta guard",
+    "Scalar spring reused for orbit and pivot axes",
+    "Cocos sphere sweep replaces Three.js near-plane ray collision tests",
+    "Yaw speed cap 65 deg/s during continuous forward steering; up to 360 deg/s for U-turns",
+    "Positive mouse X maps to positive world heading; framebuffer delta normalized to screen pixels",
+    "Pause-resume arms a new drag after stale input clearing",
+    "Bullet sweep contact point is converted to the camera sphere centre using its surface normal"
+  ],
+  "documentation": [
+    "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineThirdPersonFollow.html",
+    "https://genshin.hoyoverse.com/en/news/detail/103951"
+  ],
+  "genshinScope": "Official documentation confirms camera-distance and axis-reset settings; no proprietary source was obtained."
+}

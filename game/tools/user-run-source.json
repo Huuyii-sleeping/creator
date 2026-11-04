@@ -1,0 +1,9 @@
+{
+  "file": ".asset-cache/mocap/user/Running.fbx",
+  "filename": "Running.fbx",
+  "sha256": "927e015849b333fc5a3678e5b9dd2f587759f1ce7b957510d2dde50f2c744da1",
+  "bytes": 1806096,
+  "source": "User-supplied Running.fbx; embedded Mixamo animation",
+  "frames": [1, 22],
+  "fps": 30
+}

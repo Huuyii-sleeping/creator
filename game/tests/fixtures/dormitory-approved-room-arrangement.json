@@ -1,0 +1,151 @@
+{
+  "source": "User-approved dormitory washroom fixtures drawing, 2026-10-30; arrangement copied without changes.",
+  "approvedFloorArrangement": {
+    "leftWingNumbers": [
+      101,
+      113
+    ],
+    "rightWingNumbers": [
+      114,
+      127
+    ],
+    "doorsOnBothCorridorSides": true,
+    "firstFloorRooms": [
+      {
+        "number": 101,
+        "row": "front",
+        "bay": 7
+      },
+      {
+        "number": 102,
+        "row": "front",
+        "bay": 6
+      },
+      {
+        "number": 103,
+        "row": "front",
+        "bay": 5
+      },
+      {
+        "number": 104,
+        "row": "front",
+        "bay": 4
+      },
+      {
+        "number": 105,
+        "row": "front",
+        "bay": 1
+      },
+      {
+        "number": 106,
+        "row": "front",
+        "bay": 0
+      },
+      {
+        "number": 107,
+        "row": "rear",
+        "bay": 0
+      },
+      {
+        "number": 108,
+        "row": "rear",
+        "bay": 1
+      },
+      {
+        "number": 109,
+        "row": "rear",
+        "bay": 2
+      },
+      {
+        "number": 110,
+        "row": "rear",
+        "bay": 3
+      },
+      {
+        "number": 111,
+        "row": "rear",
+        "bay": 4
+      },
+      {
+        "number": 112,
+        "row": "rear",
+        "bay": 5
+      },
+      {
+        "number": 113,
+        "row": "rear",
+        "bay": 6
+      },
+      {
+        "number": 114,
+        "row": "front",
+        "bay": 11
+      },
+      {
+        "number": 115,
+        "row": "front",
+        "bay": 12
+      },
+      {
+        "number": 116,
+        "row": "front",
+        "bay": 13
+      },
+      {
+        "number": 117,
+        "row": "front",
+        "bay": 14
+      },
+      {
+        "number": 118,
+        "row": "front",
+        "bay": 17
+      },
+      {
+        "number": 119,
+        "row": "front",
+        "bay": 18
+      },
+      {
+        "number": 120,
+        "row": "rear",
+        "bay": 18
+      },
+      {
+        "number": 121,
+        "row": "rear",
+        "bay": 17
+      },
+      {
+        "number": 122,
+        "row": "rear",
+        "bay": 16
+      },
+      {
+        "number": 123,
+        "row": "rear",
+        "bay": 15
+      },
+      {
+        "number": 124,
+        "row": "rear",
+        "bay": 14
+      },
+      {
+        "number": 125,
+        "row": "rear",
+        "bay": 13
+      },
+      {
+        "number": 126,
+        "row": "rear",
+        "bay": 12
+      },
+      {
+        "number": 127,
+        "row": "rear",
+        "bay": 11
+      }
+    ]
+  }
+}

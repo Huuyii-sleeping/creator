@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>教学 C 楼 · 独立模型预览</title>
+  <style>
+    :root{color-scheme:light dark;--bg:light-dark(#eeeee7,#1e2325);--fg:light-dark(#29424a,#e1e9e7);--muted:light-dark(#5e706e,#aebdba);--surface:light-dark(#fafbf6,#2c3334);--line:light-dark(#c9d0c9,#465353);--active:light-dark(#355b57,#b4cfbf);--activefg:light-dark(#fff,#1e3027)}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,sans-serif}main{max-width:1400px;margin:auto;padding:22px}h1{font-size:23px;font-weight:600;margin:0 0 4px}p{margin:0 0 14px;color:var(--muted)}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}button,select{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:7px 12px;cursor:pointer;min-height:38px}button:focus-visible,select:focus-visible{outline:2px solid var(--active);outline-offset:2px}button[aria-pressed=true]{background:var(--active);color:var(--activefg);border-color:var(--active)}button:disabled,select:disabled{opacity:.5;cursor:wait}.spacer{flex:1}label{display:flex;align-items:center;gap:7px}.viewport{position:relative;width:100%;height:clamp(370px,70vh,790px);overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--surface);touch-action:none}canvas{display:block;width:100%;height:100%}.status{padding-top:9px;color:var(--muted)}.foot{padding-top:8px;font-size:12px;color:var(--muted)}@media(max-width:500px){main{padding:12px}.controls{gap:6px}button,select{min-height:44px;padding:8px 10px}.spacer{display:none}h1{font-size:20px}.viewport{height:440px}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>教学 C 楼 · 独立模型预览</h1>
+  <p>四层 · 两端半圆与中间长方形 · 连续露天庭院 · 三组楼梯</p>
+  <div class="controls" aria-label="观察视角">
+    <button type="button" data-view="exterior" aria-pressed="true" disabled>整体外观</button>
+    <button type="button" data-view="courtyard" aria-pressed="false" disabled>露天庭院</button>
+    <button type="button" data-view="stairs" aria-pressed="false" disabled>楼梯剖视</button>
+    <button type="button" data-view="ground" aria-pressed="false" disabled>一层布局</button>
+    <button type="button" data-view="rear" aria-pressed="false" disabled>后门楼梯</button>
+    <button type="button" data-view="entrance" aria-pressed="false" disabled>一楼正门</button>
+  </div>
+  <div class="controls" aria-label="模型显示">
+    <label>楼层 <select id="floor" disabled><option value="all">完整四层</option><option value="1">只看一层</option><option value="2">剖到二层</option><option value="3">剖到三层</option><option value="4">四层去屋顶</option></select></label>
+    <label><input type="checkbox" id="roof" checked disabled>显示屋顶</label>
+    <label><input type="checkbox" id="stair-walls" checked disabled>显示楼梯外墙</label>
+    <span class="spacer"></span>
+    <button type="button" id="doors" aria-pressed="false" disabled>打开全部门</button>
+  </div>
+  <div class="viewport" id="viewport" aria-label="可旋转的教学 C 楼三维模型"></div>
+  <div class="status" id="status" role="status">正在加载模型…</div>
+  <div class="foot">拖动旋转，滚轮缩放，右键拖动平移；点击单扇门可开关。尺寸及教室数量为初版估值。</div>
+</main>
+<script type="application/json" id="library-data">__LIBRARIES__</script>
+<script type="application/json" id="model-data">__MODEL__</script>
+<script type="module">
+const status=document.getElementById('status');
+const errors=[];
+window.addEventListener('error',event=>errors.push(event.message));
+window.addEventListener('unhandledrejection',event=>errors.push(String(event.reason)));
+try {
+  const library=JSON.parse(document.getElementById('library-data').textContent);
+  const urls=[];
+  function moduleURL(source){const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));urls.push(url);return url;}
+  const core=moduleURL(library['three.core.js']);
+  const three=moduleURL(library['three.module.js'].replaceAll('./three.core.js',core));
+  const utils=moduleURL(library['BufferGeometryUtils.js'].replaceAll("from 'three'",`from '${three}'`));
+  const control=moduleURL(library['OrbitControls.js'].replaceAll("from 'three'",`from '${three}'`));
+  const loader=moduleURL(library['GLTFLoader.js'].replaceAll("from 'three'",`from '${three}'`).replaceAll('../utils/BufferGeometryUtils.js',utils));
+  const [THREE,{OrbitControls},{GLTFLoader}]=await Promise.all([import(three),import(control),import(loader)]);
+  const scene=new THREE.Scene();
+  const viewport=document.getElementById('viewport');
+  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,preserveDrawingBuffer:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure=1.15;
+  renderer.shadowMap.enabled=true;
+  renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  viewport.appendChild(renderer.domElement);
+  const camera=new THREE.PerspectiveCamera(42,1,.1,600);
+  const controls=new OrbitControls(camera,renderer.domElement);
+  controls.enableDamping=true;
+  controls.dampingFactor=.10;
+  controls.minDistance=4;
+  controls.maxDistance=400;
+  controls.maxPolarAngle=Math.PI*.48;
+  const hemisphere=new THREE.HemisphereLight(0xe9f4fc,0x8e9386,2.2);
+  scene.add(hemisphere);
+  const sun=new THREE.DirectionalLight(0xfff5e6,3.0);
+  sun.position.set(-48,95,65);
+  sun.castShadow=true;
+  sun.shadow.mapSize.set(2048,2048);
+  sun.shadow.camera.left=-90;sun.shadow.camera.right=90;
+  sun.shadow.camera.top=90;sun.shadow.camera.bottom=-90;
+  sun.shadow.camera.near=1;sun.shadow.camera.far=240;
+  sun.shadow.normalBias=.035;
+  scene.add(sun);
+  const ground=new THREE.Mesh(new THREE.PlaneGeometry(330,330),new THREE.MeshStandardMaterial({color:0xc8cec4,roughness:1}));
+  ground.rotation.x=-Math.PI/2;ground.position.y=-.17;ground.receiveShadow=true;scene.add(ground);
+  const binary=atob(JSON.parse(document.getElementById('model-data').textContent));
+  const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
+  const gltf=await new GLTFLoader().parseAsync(bytes.buffer,'');
+  const model=gltf.scene;
+  scene.add(model);
+  const doors=[],floors=[],enclosures=[];
+  const root=model.getObjectByName('CampusTeachingCVisual');
+  root.traverse(o=>{
+    if(o.userData.kind==='door'){doors.push(o);o.userData.isOpen=false;}
+    if(o.userData.kind==='floor')floors.push(o);
+    if(o.userData.kind==='stairEnclosure')enclosures.push(o);
+    if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}
+  });
+  const roof=root.getObjectByName('Roof');
+
+  function doorTo(node,open){node.userData.isOpen=open;node.rotation.y=THREE.MathUtils.degToRad(open?node.userData.openAngleDeg:0);}
+  function refreshDoors(){const count=doors.filter(d=>d.userData.isOpen).length;document.getElementById('doors').textContent=count===doors.length?'关闭全部门':'打开全部门';document.getElementById('doors').setAttribute('aria-pressed',String(count===doors.length));status.textContent=`模型已就绪 · ${count} 扇门已打开${document.getElementById('stair-walls').checked?'':' · 楼梯剖视'}`;}
+  function showEnclosure(show){enclosures.forEach(e=>e.visible=show);document.getElementById('stair-walls').checked=show;}
+  function showFloors(value){
+    const max=value==='all'?4:Number(value);
+    floors.forEach(f=>f.visible=f.userData.floor<max);
+    roof.visible=value==='all'&&document.getElementById('roof').checked;
+
+    document.getElementById('floor').value=value;
+    document.getElementById('roof').disabled=value!=='all';
+  }
+  const views={
+    exterior:{position:[88,75,103],target:[0,4,0],floor:'all'},
+    courtyard:{position:[42,74,-96],target:[0,3,0],floor:'all'},
+    stairs:{position:[-13,12,-7],target:[0,5.4,8],floor:'all'},
+    ground:{position:[0,170,.001],target:[0,0,0],floor:'1'},
+    rear:{position:[-68,33,-39],target:[-52,4,-18],floor:'2'},
+    entrance:{position:[17,12,51],target:[0,1.5,19],floor:'all'}
+  };
+  let fitScale=1;
+  const aspectFit=()=>Math.max(1,1.55/camera.aspect);
+  function view(name){
+    const v=views[name];
+    document.getElementById('roof').checked=name!=='stairs';
+    showEnclosure(name!=='stairs');showFloors(v.floor);
+    controls.target.fromArray(v.target);
+    const offset=new THREE.Vector3().fromArray(v.position).sub(controls.target);
+    fitScale=aspectFit();offset.multiplyScalar(fitScale);
+    controls.maxDistance=400*fitScale;
+    camera.position.copy(controls.target).add(offset);controls.update();
+    document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===name)));
+    refreshDoors();
+  }
+  for(const button of document.querySelectorAll('[data-view]'))button.addEventListener('click',()=>view(button.dataset.view));
+  document.getElementById('floor').addEventListener('change',event=>{showFloors(event.target.value);document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed','false'));});
+  document.getElementById('roof').addEventListener('change',()=>showFloors(document.getElementById('floor').value));
+  document.getElementById('stair-walls').addEventListener('change',event=>{showEnclosure(event.target.checked);refreshDoors();});
+  document.getElementById('doors').addEventListener('click',()=>{const open=doors.some(d=>!d.userData.isOpen);doors.forEach(d=>doorTo(d,open));refreshDoors();});
+  const raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();
+  let down=null;
+  renderer.domElement.addEventListener('pointerdown',event=>{down=[event.clientX,event.clientY]});
+  renderer.domElement.addEventListener('pointerup',event=>{
+    if(!down||Math.hypot(event.clientX-down[0],event.clientY-down[1])>6){down=null;return;}down=null;
+    const bounds=renderer.domElement.getBoundingClientRect();
+    pointer.set((event.clientX-bounds.left)/bounds.width*2-1,1-(event.clientY-bounds.top)/bounds.height*2);
+    raycaster.setFromCamera(pointer,camera);
+    model.updateMatrixWorld(true);
+    const hits=raycaster.intersectObject(model,true).filter(h=>{let o=h.object;while(o){if(!o.visible)return false;o=o.parent;}return true;});
+    if(!hits.length)return;
+    let node=hits[0].object;
+    while(node&&node.userData.kind!=='door')node=node.parent;
+    if(node){doorTo(node,!node.userData.isOpen);refreshDoors();}
+  });
+  function resize(){
+    const w=viewport.clientWidth,h=viewport.clientHeight;
+    if(w<=0||h<=0)return;
+    renderer.setSize(w,h,false);camera.aspect=w/h;
+    const nextFit=aspectFit();
+    camera.position.sub(controls.target).multiplyScalar(nextFit/fitScale).add(controls.target);
+    fitScale=nextFit;controls.maxDistance=400*fitScale;
+    // Extend clipping when narrow portrait framing needs more distance.
+    camera.far=Math.max(600,controls.maxDistance+200);
+    camera.updateProjectionMatrix();controls.update();
+  }
+  new ResizeObserver(resize).observe(viewport);resize();
+  function theme(){const dark=matchMedia('(prefers-color-scheme: dark)').matches;scene.background=new THREE.Color(dark?0x293233:0xeef0e8);}
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme);theme();
+  for(const e of document.querySelectorAll('button,select,input'))e.disabled=false;
+  view('exterior');refreshDoors();
+  function animate(){requestAnimationFrame(animate);controls.update();renderer.render(scene,camera);}animate();
+  window.previewReady=true;
+  window.previewQA={model,doors,floors,enclosures,roof,camera,controls,renderer,errors,view,doorTo,showFloors,showEnclosure,THREE};
+} catch(error){status.textContent='预览加载失败：'+error.message;errors.push(String(error));console.error(error);}
+</script>
+</body>
+</html>

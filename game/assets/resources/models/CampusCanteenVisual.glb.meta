@@ -1,0 +1,1478 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3",
+  "files": [],
+  "subMetas": {
+    "13311": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@13311",
+      "displayName": "",
+      "id": "13311",
+      "name": "Canteen_-1_glass_4.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 528
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13382": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@13382",
+      "displayName": "",
+      "id": "13382",
+      "name": "Canteen_1_stainless_12.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 20000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "15087": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@15087",
+      "displayName": "",
+      "id": "15087",
+      "name": "Canteen_glass.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40393": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@40393",
+      "displayName": "",
+      "id": "40393",
+      "name": "Canteen_0_seatGreen_17.mesh",
+      "userData": {
+        "gltfIndex": 24,
+        "triangleCount": 10176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46058": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@46058",
+      "displayName": "",
+      "id": "46058",
+      "name": "Canteen_seatYellow.material",
+      "userData": {
+        "gltfIndex": 18
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52649": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@52649",
+      "displayName": "",
+      "id": "52649",
+      "name": "Canteen_1_seatRed_21.mesh",
+      "userData": {
+        "gltfIndex": 44,
+        "triangleCount": 8576
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "66324": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@66324",
+      "displayName": "",
+      "id": "66324",
+      "name": "Canteen_0_glass_28.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72564": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@72564",
+      "displayName": "",
+      "id": "72564",
+      "name": "Canteen_-1_tile_10.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 1488
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86918": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@86918",
+      "displayName": "",
+      "id": "86918",
+      "name": "Canteen_0_counter_27.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 480
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "90047": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@90047",
+      "displayName": "",
+      "id": "90047",
+      "name": "Canteen_0_frame_29.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 4872
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0417b": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@0417b",
+      "displayName": "",
+      "id": "0417b",
+      "name": "Canteen_-1_frame_5.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "133d1": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@133d1",
+      "displayName": "",
+      "id": "133d1",
+      "name": "Canteen_-1_inside_7.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 228
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2bce": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b2bce",
+      "displayName": "",
+      "id": "b2bce",
+      "name": "Canteen_-1_roof_2.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 672
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8747a": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8747a",
+      "displayName": "",
+      "id": "8747a",
+      "name": "Canteen_-1_stainless_11.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 20000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "58dbc": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@58dbc",
+      "displayName": "",
+      "id": "58dbc",
+      "name": "Canteen_-1_stainless_13.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 19936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "220ed": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@220ed",
+      "displayName": "",
+      "id": "220ed",
+      "name": "Canteen_-1_trim_6.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b62b9": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b62b9",
+      "displayName": "",
+      "id": "b62b9",
+      "name": "Canteen_-1_wall_3.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 1896
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d29bb": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@d29bb",
+      "displayName": "",
+      "id": "d29bb",
+      "name": "Canteen_0_bowl_33.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 2288
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91fb3": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@91fb3",
+      "displayName": "",
+      "id": "91fb3",
+      "name": "Canteen_0_food_35.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 2752
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e39e": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@7e39e",
+      "displayName": "",
+      "id": "7e39e",
+      "name": "Canteen_0_inside_8.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0f7d": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@c0f7d",
+      "displayName": "",
+      "id": "c0f7d",
+      "name": "Canteen_0_leaf_34.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 22976
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfc69": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@bfc69",
+      "displayName": "",
+      "id": "bfc69",
+      "name": "Canteen_0_leaf_48.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 23296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78af8": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@78af8",
+      "displayName": "",
+      "id": "78af8",
+      "name": "Canteen_0_leaf_49.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 23296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32c13": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@32c13",
+      "displayName": "",
+      "id": "32c13",
+      "name": "Canteen_0_leaf_50.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 23296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "096d3": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@096d3",
+      "displayName": "",
+      "id": "096d3",
+      "name": "Canteen_0_leaf_51.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 15456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c24ad": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@c24ad",
+      "displayName": "",
+      "id": "c24ad",
+      "name": "Canteen_0_light_42.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04f10": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@04f10",
+      "displayName": "",
+      "id": "04f10",
+      "name": "Canteen_0_planterGreen_46.mesh",
+      "userData": {
+        "gltfIndex": 21,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "59cc0": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@59cc0",
+      "displayName": "",
+      "id": "59cc0",
+      "name": "Canteen_0_rice_36.mesh",
+      "userData": {
+        "gltfIndex": 22,
+        "triangleCount": 512
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8eef9": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8eef9",
+      "displayName": "",
+      "id": "8eef9",
+      "name": "Canteen_0_seatBlue_16.mesh",
+      "userData": {
+        "gltfIndex": 23,
+        "triangleCount": 15884
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a31a": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9a31a",
+      "displayName": "",
+      "id": "9a31a",
+      "name": "Canteen_0_seatRed_18.mesh",
+      "userData": {
+        "gltfIndex": 25,
+        "triangleCount": 16168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b626": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9b626",
+      "displayName": "",
+      "id": "9b626",
+      "name": "Canteen_0_seatYellow_19.mesh",
+      "userData": {
+        "gltfIndex": 26,
+        "triangleCount": 10176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78a15": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@78a15",
+      "displayName": "",
+      "id": "78a15",
+      "name": "Canteen_0_soil_47.mesh",
+      "userData": {
+        "gltfIndex": 27,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "781e3": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@781e3",
+      "displayName": "",
+      "id": "781e3",
+      "name": "Canteen_0_stainless_15.mesh",
+      "userData": {
+        "gltfIndex": 28,
+        "triangleCount": 20084
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63d88": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@63d88",
+      "displayName": "",
+      "id": "63d88",
+      "name": "Canteen_0_stainless_20.mesh",
+      "userData": {
+        "gltfIndex": 29,
+        "triangleCount": 20084
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9cb7d": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9cb7d",
+      "displayName": "",
+      "id": "9cb7d",
+      "name": "Canteen_0_stainless_26.mesh",
+      "userData": {
+        "gltfIndex": 30,
+        "triangleCount": 13348
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b87e": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@5b87e",
+      "displayName": "",
+      "id": "5b87e",
+      "name": "Canteen_0_tile_0.mesh",
+      "userData": {
+        "gltfIndex": 31,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76e28": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@76e28",
+      "displayName": "",
+      "id": "76e28",
+      "name": "Canteen_0_wood_41.mesh",
+      "userData": {
+        "gltfIndex": 32,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8a27": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@f8a27",
+      "displayName": "",
+      "id": "f8a27",
+      "name": "Canteen_1_bowl_37.mesh",
+      "userData": {
+        "gltfIndex": 33,
+        "triangleCount": 5104
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6853": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a6853",
+      "displayName": "",
+      "id": "a6853",
+      "name": "Canteen_1_counter_30.mesh",
+      "userData": {
+        "gltfIndex": 34,
+        "triangleCount": 936
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "370f7": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@370f7",
+      "displayName": "",
+      "id": "370f7",
+      "name": "Canteen_1_food_39.mesh",
+      "userData": {
+        "gltfIndex": 35,
+        "triangleCount": 1216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fb38e": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fb38e",
+      "displayName": "",
+      "id": "fb38e",
+      "name": "Canteen_1_frame_32.mesh",
+      "userData": {
+        "gltfIndex": 36,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d1a2": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@6d1a2",
+      "displayName": "",
+      "id": "6d1a2",
+      "name": "Canteen_1_glass_31.mesh",
+      "userData": {
+        "gltfIndex": 37,
+        "triangleCount": 228
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79c8c": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@79c8c",
+      "displayName": "",
+      "id": "79c8c",
+      "name": "Canteen_1_inside_9.mesh",
+      "userData": {
+        "gltfIndex": 38,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "66b14": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@66b14",
+      "displayName": "",
+      "id": "66b14",
+      "name": "Canteen_1_leaf_38.mesh",
+      "userData": {
+        "gltfIndex": 39,
+        "triangleCount": 2432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f3c30": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@f3c30",
+      "displayName": "",
+      "id": "f3c30",
+      "name": "Canteen_1_light_45.mesh",
+      "userData": {
+        "gltfIndex": 40,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "606f1": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@606f1",
+      "displayName": "",
+      "id": "606f1",
+      "name": "Canteen_1_rice_40.mesh",
+      "userData": {
+        "gltfIndex": 41,
+        "triangleCount": 1216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "902ab": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@902ab",
+      "displayName": "",
+      "id": "902ab",
+      "name": "Canteen_1_seatBlue_23.mesh",
+      "userData": {
+        "gltfIndex": 42,
+        "triangleCount": 8704
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e086": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@5e086",
+      "displayName": "",
+      "id": "5e086",
+      "name": "Canteen_1_seatGreen_24.mesh",
+      "userData": {
+        "gltfIndex": 43,
+        "triangleCount": 8640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9955b": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9955b",
+      "displayName": "",
+      "id": "9955b",
+      "name": "Canteen_1_seatYellow_22.mesh",
+      "userData": {
+        "gltfIndex": 45,
+        "triangleCount": 8640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0124": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@e0124",
+      "displayName": "",
+      "id": "e0124",
+      "name": "Canteen_1_stainless_14.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 20084
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bd3fc": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@bd3fc",
+      "displayName": "",
+      "id": "bd3fc",
+      "name": "Canteen_1_stainless_25.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 20216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "131ab": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@131ab",
+      "displayName": "",
+      "id": "131ab",
+      "name": "Canteen_1_stainless_43.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 616
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "708b8": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@708b8",
+      "displayName": "",
+      "id": "708b8",
+      "name": "Canteen_1_tile_1.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 564
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c149": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8c149",
+      "displayName": "",
+      "id": "8c149",
+      "name": "Canteen_1_wood_44.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 144
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "39b8c": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@39b8c",
+      "displayName": "",
+      "id": "39b8c",
+      "name": "小食堂.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 952
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7a02b": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@7a02b",
+      "displayName": "",
+      "id": "7a02b",
+      "name": "热水.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 964
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30b8b": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@30b8b",
+      "displayName": "",
+      "id": "30b8b",
+      "name": "老师食堂.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 1332
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f937": {
+      "importer": "gltf-mesh",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@3f937",
+      "displayName": "",
+      "id": "3f937",
+      "name": "食堂.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 724
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8771": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b8771",
+      "displayName": "",
+      "id": "b8771",
+      "name": "Canteen_frame.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8383c": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8383c",
+      "displayName": "",
+      "id": "8383c",
+      "name": "Canteen_inside.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d5c1": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@6d5c1",
+      "displayName": "",
+      "id": "6d5c1",
+      "name": "Canteen_roof.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e3b79": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@e3b79",
+      "displayName": "",
+      "id": "e3b79",
+      "name": "Canteen_stainless.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df327": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@df327",
+      "displayName": "",
+      "id": "df327",
+      "name": "Canteen_tile.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30e79": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@30e79",
+      "displayName": "",
+      "id": "30e79",
+      "name": "Canteen_trim.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff98e": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@ff98e",
+      "displayName": "",
+      "id": "ff98e",
+      "name": "Canteen_wall.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aebb8": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@aebb8",
+      "displayName": "",
+      "id": "aebb8",
+      "name": "Canteen_bowl.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5483": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b5483",
+      "displayName": "",
+      "id": "b5483",
+      "name": "Canteen_counter.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8f933": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8f933",
+      "displayName": "",
+      "id": "8f933",
+      "name": "Canteen_food.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9a448": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9a448",
+      "displayName": "",
+      "id": "9a448",
+      "name": "Canteen_leaf.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3ae38": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@3ae38",
+      "displayName": "",
+      "id": "3ae38",
+      "name": "Canteen_light.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e2c3": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@1e2c3",
+      "displayName": "",
+      "id": "1e2c3",
+      "name": "Canteen_planterGreen.material",
+      "userData": {
+        "gltfIndex": 13
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc4d0": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fc4d0",
+      "displayName": "",
+      "id": "fc4d0",
+      "name": "Canteen_rice.material",
+      "userData": {
+        "gltfIndex": 14
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7ea1": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a7ea1",
+      "displayName": "",
+      "id": "a7ea1",
+      "name": "Canteen_seatBlue.material",
+      "userData": {
+        "gltfIndex": 15
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "660f1": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@660f1",
+      "displayName": "",
+      "id": "660f1",
+      "name": "Canteen_seatGreen.material",
+      "userData": {
+        "gltfIndex": 16
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fcb00": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fcb00",
+      "displayName": "",
+      "id": "fcb00",
+      "name": "Canteen_seatRed.material",
+      "userData": {
+        "gltfIndex": 17
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "586e5": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@586e5",
+      "displayName": "",
+      "id": "586e5",
+      "name": "Canteen_soil.material",
+      "userData": {
+        "gltfIndex": 19
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5fe3": {
+      "importer": "gltf-material",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a5fe3",
+      "displayName": "",
+      "id": "a5fe3",
+      "name": "Canteen_wood.material",
+      "userData": {
+        "gltfIndex": 20
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "be341": {
+      "importer": "gltf-scene",
+      "uuid": "6ac4822d-50a0-42ad-96e8-bcf8065512f3@be341",
+      "displayName": "",
+      "id": "be341",
+      "name": "CampusCanteenVisual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@0417b",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@13311",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@133d1",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b2bce",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8747a",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@58dbc",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@72564",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@220ed",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b62b9",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@d29bb",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@86918",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@91fb3",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@90047",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@66324",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@7e39e",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@c0f7d",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@bfc69",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@78af8",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@32c13",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@096d3",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@c24ad",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@04f10",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@59cc0",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8eef9",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@40393",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9a31a",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9b626",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@78a15",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@781e3",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@63d88",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9cb7d",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@5b87e",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@76e28",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@f8a27",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a6853",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@370f7",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fb38e",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@6d1a2",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@79c8c",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@66b14",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@f3c30",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@606f1",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@902ab",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@5e086",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@52649",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9955b",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@13382",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@e0124",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@bd3fc",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@131ab",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@708b8",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8c149",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@39b8c",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@7a02b",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@30b8b",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@3f937"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b8771",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@15087",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8383c",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@6d5c1",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@e3b79",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@df327",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@30e79",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@ff98e",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@aebb8",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@b5483",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@8f933",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@9a448",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@3ae38",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@1e2c3",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fc4d0",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a7ea1",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@660f1",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@fcb00",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@46058",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@586e5",
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@a5fe3"
+      ],
+      "scenes": [
+        "6ac4822d-50a0-42ad-96e8-bcf8065512f3@be341"
+      ]
+    }
+  }
+}
