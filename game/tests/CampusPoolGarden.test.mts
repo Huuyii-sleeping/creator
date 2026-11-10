@@ -12,6 +12,7 @@ const {ROUND_PLANTER_LAYOUT:round} = await import("../assets/scripts/world/Campu
 const {createCourtLayout} = await import("../assets/scripts/world/CourtLayout.ts");
 const {createMapDestinations, isWithinMapWorld} = await import("../assets/scripts/world/CampusMapModel.ts");
 const {PLAYGROUND_LAYOUT} = await import("../assets/scripts/world/PlaygroundLayout.ts");
+const {CAMPUS_MAP_REFERENCE} = await import("../assets/scripts/world/CampusMapReference.ts");
 
 test("courtyard matches approved footprint and leaves the old six-metre car lane intact", () => {
   assert.equal(s.radiusM,20); assert.equal(s.waterDropM,.6); assert.equal(s.railingHeightM,1.1);
@@ -60,6 +61,21 @@ test("both corridor sides use centred sheets with small side gaps and clear midd
       assert.ok((right-sheetRight)/(right-left)<.11);
     }
   }
+});
+test("west corridor ends at the playground fence while the gate bypass stays open", () => {
+  const boundary = CAMPUS_MAP_REFERENCE.entrances.find(e => e.number === 4)!.z;
+  assert.equal(l.corridor.structureNorth, boundary);
+  const structure = boxes.filter(b => /^PoolGardenCorridor(Roof|Post|Sheet)-west/.test(b.name));
+  for (const b of structure) assert.ok(b.position[2] - b.size[2] / 2 >= boundary - 1e-8, `${b.name} protrudes past fence`);
+  const roof = structure.find(b => b.name.includes("Roof"))!;
+  assert.ok(Math.abs(roof.position[2] - roof.size[2] / 2 - boundary) < 1e-8);
+  for (const side of [-1, 1]) {
+    const front = structure.find(b => b.name === `PoolGardenCorridorPost-west-0-${side}`)!;
+    assert.ok(Math.abs(front.position[2] - front.size[2] / 2 - boundary) < 1e-8);
+  }
+  // Keep the original approach around the six-metre open gate and the pond doorway.
+  assert.equal(l.corridor.north, -94.6);
+  assert.equal(l.corridorDoors[1].z, -62.55);
 });
 test("both pond doorways connect through dry paths with standing-capsule clearance",()=>{
   assert.equal(l.corridorDoors.length,2);

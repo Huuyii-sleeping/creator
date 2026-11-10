@@ -15,7 +15,7 @@
 | `game/assets/resources/models/CampusEntranceVisual.glb` | 17.58 | `96010d98b359ffdeb21fb2f03a6c2603dc28daf420074aae80e6ea61a28c047a` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusMainAvenueVisual.glb` | 10.96 | `19264d2c917e5f446963612dae09ccc844ad1119facec774b70d43ff983b5f6f` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusPlaygroundVisual.glb` | 9.09 | `f717094ba6bc00c3428205fc30af07c5d5d54ca89b372f3873079fce952674ad` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
-| `game/assets/resources/models/CampusPoolGardenVisual.glb` | 12.53 | `ac0708609df25a5f4b05a2bea0dceda1499ee9ec6000d48fcde528e65d0b9f09` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
+| `game/assets/resources/models/CampusPoolGardenVisual.glb` | 12.40 | `2c223885dc65374e96c87b773765b2fb29256ba4756291a818c222f5889cca24` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusRoundPlanterVisual.glb` | 14.56 | `a398964e0d17f71b398840779a24c5577188ed922bbd47ef82bf49a83f4d5760` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/UserCharacter.glb` | 89.08 | `0785a20557d5b45f93112b3a20fac8ee2713d0cb0e664a1019cdc1bb778ea6e6` | 用户提供的主角网格与3张贴图；用户提供的Walk/Run动作和CMU待机数据，经原创骨骼绑定及重定向。项目角色；上游上传授权需确认。 |
 | `models/teaching-a/package/assets/resources/models/CampusTeachingAVisual.glb` | 29.03 | `9fdd6062a3c41503f3a11e8d193a7f0f2525abc0d14f9dde5a10e061d1561b19` | 本会话按用户确认图稿生成的原创教学楼几何；A楼嵌入Noto Sans SC/OFL字形，B/C使用Blender内置字形。独立基础模型。 |

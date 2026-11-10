@@ -1,6 +1,7 @@
 import {createCourtLayout, type Bounds2D} from "./CourtLayout";
 import {ROUND_PLANTER_LAYOUT} from "./CampusRoundPlanterLayout";
 import {annulusMesh, type RoundMesh} from "./CampusRoundPlanterLayout";
+import {CAMPUS_MAP_REFERENCE} from "./CampusMapReference";
 
 // Approved draft, 2026-10-29. Unmeasured construction sizes remain estimates.
 export const POOL_GARDEN_SPEC = {
@@ -23,8 +24,9 @@ const site: Bounds2D = {west: court.outerBounds.west, east: ROUND_PLANTER_LAYOUT
   north: -93.02, south: court.outerBounds.north};
 const center = {x: (site.west + site.east) / 2, z: (site.north + site.south) / 2};
 const corridor = {x: site.west + s.corridorWidthM / 2, z: site.south - s.corridorWidthM / 2,
-  // The existing six-metre gate leaf opens north to Z=-93.77.
-  east: site.east - s.corridorWidthM / 2, north: -94.6};
+  // Keep the paved approach around the open gate; the structure stops at its fence line.
+  east: site.east - s.corridorWidthM / 2, north: -94.6,
+  structureNorth: CAMPUS_MAP_REFERENCE.entrances.find(e => e.number === 4)!.z};
 const pergola = {west: -24, east: 24, north: site.north + .5, south: site.north + 5.5};
 const westDoorZ = (corridor.north + corridor.z - s.corridorWidthM / 2) / 2;
 const ringAccessRadiusM = s.radiusM + s.copingWidthM + s.pathWidthM / 2;
@@ -121,24 +123,31 @@ for (let i = 0; i < s.railingPosts; i++) {
 // The panels are centred in each bay. Only small gaps remain beside the posts.
 function corridorLeg(name: string, axis: "x" | "z", start: number, end: number, fixed: number): void {
   const length = end - start, bays = Math.ceil(length / s.corridorBayM), pitch = length / bays;
+  const posts = Array.from({length: bays + 1}, (_, i) => start + i * pitch);
+  if (name === "west") {
+    const frontPost = corridor.structureNorth + s.postWidthM / 2;
+    posts.splice(0, posts.findIndex(at => at > frontPost), frontPost);
+  }
+  const roofStart = posts[0], roofLength = end - roofStart;
   const innerSide = axis === "x" ? -1 : 1;
   const door = corridorDoors.find(d => d.id === name)!;
   const doorMin = door.along - s.corridorDoorWidthM / 2, doorMax = door.along + s.corridorDoorWidthM / 2;
-  const size: [number, number, number] = axis === "x" ? [length + .14, .1, s.corridorWidthM + .2] : [s.corridorWidthM + .2, .1, length + .14];
-  box(`PoolGardenCorridorRoof-${name}`, axis === "x" ? [(start + end) / 2, s.canopyHeightM + .05, fixed] : [fixed, s.canopyHeightM + .05, (start + end) / 2], size, "iron");
-  for (let i = 0; i <= bays; i++) for (const side of [-1, 1]) {
+  const size: [number, number, number] = axis === "x" ? [roofLength + .14, .1, s.corridorWidthM + .2] : [s.corridorWidthM + .2, .1, roofLength + .14];
+  box(`PoolGardenCorridorRoof-${name}`, axis === "x" ? [(roofStart + end) / 2, s.canopyHeightM + .05, fixed] : [fixed, s.canopyHeightM + .05, (roofStart + end) / 2], size, "iron");
+  for (let i = 0; i < posts.length; i++) for (const side of [-1, 1]) {
     // The adjoining west-leg posts support this corner; keep its mouth clear.
     if (name === "south" && i === 0 && side === -1) continue;
-    const along = start + i * pitch, across = fixed + side * (s.corridorWidthM / 2 - s.postWidthM / 2);
+    const along = posts[i], across = fixed + side * (s.corridorWidthM / 2 - s.postWidthM / 2);
     if (side === innerSide && along > doorMin - s.postWidthM && along < doorMax + s.postWidthM) continue;
     box(`PoolGardenCorridorPost-${name}-${i}-${side}`, axis === "x" ? [along, s.canopyHeightM / 2, across] : [across, s.canopyHeightM / 2, along],
       [s.postWidthM, s.canopyHeightM, s.postWidthM], "ironDark");
   }
   // Both sides have centred sheets. Only the garden side has a middle doorway.
-  for (const side of [-1, 1]) for (let i = 0; i < bays; i++) {
-    const along = start + (i + .5) * pitch, across = fixed + side * (s.corridorWidthM / 2 - .07);
-    let sheetMin = along - pitch * s.sheetFraction / 2;
-    const sheetMax = along + pitch * s.sheetFraction / 2;
+  for (const side of [-1, 1]) for (let i = 0; i < posts.length - 1; i++) {
+    const bayWidth = posts[i + 1] - posts[i];
+    const along = (posts[i] + posts[i + 1]) / 2, across = fixed + side * (s.corridorWidthM / 2 - .07);
+    let sheetMin = along - bayWidth * s.sheetFraction / 2;
+    const sheetMax = along + bayWidth * s.sheetFraction / 2;
     // Leave the inside of the southwest L-turn open to the adjoining leg.
     if (name === "south" && side === innerSide) sheetMin = Math.max(sheetMin, start + s.corridorWidthM / 2);
     const ranges = side !== innerSide ? [[sheetMin, sheetMax]]

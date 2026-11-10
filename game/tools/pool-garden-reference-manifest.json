@@ -62,7 +62,8 @@
         "x": -32.8,
         "z": -29,
         "east": 32.177999999663164,
-        "north": -94.6
+        "north": -94.6,
+        "structureNorth": -87.77
       },
       "pergola": {
         "west": -24,
@@ -4050,7 +4051,7 @@
           -30.43
         ],
         "size": [
-          1.9400117646880481,
+          1.9400117646880517,
           2.2,
           0.045
         ],
@@ -4106,7 +4107,7 @@
           -30.43
         ],
         "size": [
-          3.0577882352782666,
+          3.057788235278265,
           2.2,
           0.045
         ],
@@ -4115,7 +4116,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-5-0",
         "position": [
-          -11.777705882461916,
+          -11.777705882461918,
           1.1,
           -30.43
         ],
@@ -4129,7 +4130,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-6-0",
         "position": [
-          -7.955470588364083,
+          -7.955470588364085,
           1.1,
           -30.43
         ],
@@ -4143,7 +4144,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-7-0",
         "position": [
-          -4.13323529426625,
+          -4.133235294266251,
           1.1,
           -30.43
         ],
@@ -4157,12 +4158,12 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-9-1",
         "position": [
-          3.511235293929417,
+          3.5112352939294134,
           1.1,
           -30.43
         ],
         "size": [
-          3.0577882352782666,
+          3.0577882352782635,
           2.2,
           0.045
         ],
@@ -4176,7 +4177,7 @@
           -30.43
         ],
         "size": [
-          3.0577882352782666,
+          3.05778823527827,
           2.2,
           0.045
         ],
@@ -4185,12 +4186,12 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-11-1",
         "position": [
-          11.155705882125083,
+          11.15570588212508,
           1.1,
           -30.43
         ],
         "size": [
-          3.0577882352782666,
+          3.057788235278263,
           2.2,
           0.045
         ],
@@ -4204,7 +4205,7 @@
           -30.43
         ],
         "size": [
-          3.0577882352782666,
+          3.0577882352782684,
           2.2,
           0.045
         ],
@@ -4213,7 +4214,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-13-1",
         "position": [
-          18.800176470320743,
+          18.800176470320746,
           1.1,
           -30.43
         ],
@@ -4241,7 +4242,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-15-1",
         "position": [
-          26.44464705851641,
+          26.444647058516413,
           1.1,
           -30.43
         ],
@@ -4255,7 +4256,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-inner-16-1",
         "position": [
-          30.266882352614246,
+          30.266882352614243,
           1.1,
           -30.43
         ],
@@ -4274,7 +4275,7 @@
           -27.57
         ],
         "size": [
-          3.057788235278263,
+          3.0577882352782666,
           2.2,
           0.045
         ],
@@ -4330,7 +4331,7 @@
           -27.57
         ],
         "size": [
-          3.0577882352782666,
+          3.057788235278265,
           2.2,
           0.045
         ],
@@ -4339,7 +4340,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-5-0",
         "position": [
-          -11.777705882461916,
+          -11.777705882461918,
           1.1,
           -27.57
         ],
@@ -4353,7 +4354,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-6-0",
         "position": [
-          -7.955470588364083,
+          -7.955470588364085,
           1.1,
           -27.57
         ],
@@ -4367,7 +4368,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-7-0",
         "position": [
-          -4.13323529426625,
+          -4.133235294266251,
           1.1,
           -27.57
         ],
@@ -4381,7 +4382,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-8-0",
         "position": [
-          -0.3110000001684199,
+          -0.3110000001684181,
           1.1,
           -27.57
         ],
@@ -4395,12 +4396,12 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-9-0",
         "position": [
-          3.511235293929417,
+          3.5112352939294134,
           1.1,
           -27.57
         ],
         "size": [
-          3.0577882352782666,
+          3.0577882352782635,
           2.2,
           0.045
         ],
@@ -4414,7 +4415,7 @@
           -27.57
         ],
         "size": [
-          3.0577882352782666,
+          3.05778823527827,
           2.2,
           0.045
         ],
@@ -4423,12 +4424,12 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-11-0",
         "position": [
-          11.155705882125083,
+          11.15570588212508,
           1.1,
           -27.57
         ],
         "size": [
-          3.0577882352782666,
+          3.057788235278263,
           2.2,
           0.045
         ],
@@ -4442,7 +4443,7 @@
           -27.57
         ],
         "size": [
-          3.0577882352782666,
+          3.0577882352782684,
           2.2,
           0.045
         ],
@@ -4451,7 +4452,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-13-0",
         "position": [
-          18.800176470320743,
+          18.800176470320746,
           1.1,
           -27.57
         ],
@@ -4479,7 +4480,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-15-0",
         "position": [
-          26.44464705851641,
+          26.444647058516413,
           1.1,
           -27.57
         ],
@@ -4493,7 +4494,7 @@
       {
         "name": "PoolGardenCorridorSheet-south-outer-16-0",
         "position": [
-          30.266882352614246,
+          30.266882352614243,
           1.1,
           -27.57
         ],
@@ -4551,12 +4552,12 @@
         "position": [
           -32.8,
           2.8499999999999996,
-          -62.55
+          -59.1
         ],
         "size": [
           3.2,
           0.1,
-          64.24
+          57.34
         ],
         "material": "iron"
       },
@@ -4565,7 +4566,7 @@
         "position": [
           -34.23,
           1.4,
-          -94.6
+          -87.7
         ],
         "size": [
           0.14,
@@ -4579,7 +4580,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -94.6
+          -87.7
         ],
         "size": [
           0.14,
@@ -4593,7 +4594,7 @@
         "position": [
           -34.23,
           1.4,
-          -90.82941176470588
+          -87.05882352941175
         ],
         "size": [
           0.14,
@@ -4607,7 +4608,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -90.82941176470588
+          -87.05882352941175
         ],
         "size": [
           0.14,
@@ -4621,7 +4622,7 @@
         "position": [
           -34.23,
           1.4,
-          -87.05882352941175
+          -83.28823529411764
         ],
         "size": [
           0.14,
@@ -4635,7 +4636,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -87.05882352941175
+          -83.28823529411764
         ],
         "size": [
           0.14,
@@ -4649,7 +4650,7 @@
         "position": [
           -34.23,
           1.4,
-          -83.28823529411764
+          -79.51764705882353
         ],
         "size": [
           0.14,
@@ -4663,7 +4664,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -83.28823529411764
+          -79.51764705882353
         ],
         "size": [
           0.14,
@@ -4677,7 +4678,7 @@
         "position": [
           -34.23,
           1.4,
-          -79.51764705882353
+          -75.74705882352941
         ],
         "size": [
           0.14,
@@ -4691,7 +4692,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -79.51764705882353
+          -75.74705882352941
         ],
         "size": [
           0.14,
@@ -4705,7 +4706,7 @@
         "position": [
           -34.23,
           1.4,
-          -75.74705882352941
+          -71.97647058823529
         ],
         "size": [
           0.14,
@@ -4719,7 +4720,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -75.74705882352941
+          -71.97647058823529
         ],
         "size": [
           0.14,
@@ -4733,7 +4734,7 @@
         "position": [
           -34.23,
           1.4,
-          -71.97647058823529
+          -68.20588235294117
         ],
         "size": [
           0.14,
@@ -4747,7 +4748,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -71.97647058823529
+          -68.20588235294117
         ],
         "size": [
           0.14,
@@ -4761,7 +4762,7 @@
         "position": [
           -34.23,
           1.4,
-          -68.20588235294117
+          -64.43529411764706
         ],
         "size": [
           0.14,
@@ -4775,7 +4776,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -68.20588235294117
+          -64.43529411764706
         ],
         "size": [
           0.14,
@@ -4789,7 +4790,7 @@
         "position": [
           -34.23,
           1.4,
-          -64.43529411764706
+          -60.66470588235294
         ],
         "size": [
           0.14,
@@ -4803,7 +4804,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -64.43529411764706
+          -60.66470588235294
         ],
         "size": [
           0.14,
@@ -4817,7 +4818,7 @@
         "position": [
           -34.23,
           1.4,
-          -60.66470588235294
+          -56.89411764705882
         ],
         "size": [
           0.14,
@@ -4831,7 +4832,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -60.66470588235294
+          -56.89411764705882
         ],
         "size": [
           0.14,
@@ -4845,7 +4846,7 @@
         "position": [
           -34.23,
           1.4,
-          -56.89411764705882
+          -53.12352941176471
         ],
         "size": [
           0.14,
@@ -4859,7 +4860,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -56.89411764705882
+          -53.12352941176471
         ],
         "size": [
           0.14,
@@ -4873,7 +4874,7 @@
         "position": [
           -34.23,
           1.4,
-          -53.12352941176471
+          -49.35294117647059
         ],
         "size": [
           0.14,
@@ -4887,7 +4888,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -53.12352941176471
+          -49.35294117647059
         ],
         "size": [
           0.14,
@@ -4901,7 +4902,7 @@
         "position": [
           -34.23,
           1.4,
-          -49.35294117647059
+          -45.582352941176474
         ],
         "size": [
           0.14,
@@ -4915,7 +4916,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -49.35294117647059
+          -45.582352941176474
         ],
         "size": [
           0.14,
@@ -4929,7 +4930,7 @@
         "position": [
           -34.23,
           1.4,
-          -45.582352941176474
+          -41.811764705882354
         ],
         "size": [
           0.14,
@@ -4943,7 +4944,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -45.582352941176474
+          -41.811764705882354
         ],
         "size": [
           0.14,
@@ -4957,7 +4958,7 @@
         "position": [
           -34.23,
           1.4,
-          -41.811764705882354
+          -38.04117647058824
         ],
         "size": [
           0.14,
@@ -4971,7 +4972,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -41.811764705882354
+          -38.04117647058824
         ],
         "size": [
           0.14,
@@ -4985,7 +4986,7 @@
         "position": [
           -34.23,
           1.4,
-          -38.04117647058824
+          -34.27058823529412
         ],
         "size": [
           0.14,
@@ -4999,7 +5000,7 @@
         "position": [
           -31.369999999999997,
           1.4,
-          -38.04117647058824
+          -34.27058823529412
         ],
         "size": [
           0.14,
@@ -5013,34 +5014,6 @@
         "position": [
           -34.23,
           1.4,
-          -34.27058823529412
-        ],
-        "size": [
-          0.14,
-          2.8,
-          0.14
-        ],
-        "material": "ironDark"
-      },
-      {
-        "name": "PoolGardenCorridorPost-west-16-1",
-        "position": [
-          -31.369999999999997,
-          1.4,
-          -34.27058823529412
-        ],
-        "size": [
-          0.14,
-          2.8,
-          0.14
-        ],
-        "material": "ironDark"
-      },
-      {
-        "name": "PoolGardenCorridorPost-west-17--1",
-        "position": [
-          -34.23,
-          1.4,
           -30.5
         ],
         "size": [
@@ -5051,7 +5024,7 @@
         "material": "ironDark"
       },
       {
-        "name": "PoolGardenCorridorPost-west-17-1",
+        "name": "PoolGardenCorridorPost-west-16-1",
         "position": [
           -31.369999999999997,
           1.4,
@@ -5069,12 +5042,12 @@
         "position": [
           -34.23,
           1.1,
-          -92.71470588235293
+          -87.37941176470588
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          0.5129411764706049
         ],
         "material": "iron"
       },
@@ -5083,12 +5056,12 @@
         "position": [
           -34.23,
           1.1,
-          -88.94411764705882
+          -85.17352941176469
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
@@ -5097,12 +5070,12 @@
         "position": [
           -34.23,
           1.1,
-          -85.1735294117647
+          -81.40294117647059
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
@@ -5111,31 +5084,17 @@
         "position": [
           -34.23,
           1.1,
-          -81.40294117647059
-        ],
-        "size": [
-          0.045,
-          2.2,
-          3.0164705882353076
-        ],
-        "material": "iron"
-      },
-      {
-        "name": "PoolGardenCorridorSheet-west-outer-4-0",
-        "position": [
-          -34.23,
-          1.1,
           -77.63235294117646
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-5-0",
+        "name": "PoolGardenCorridorSheet-west-outer-4-0",
         "position": [
           -34.23,
           1.1,
@@ -5149,7 +5108,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-6-0",
+        "name": "PoolGardenCorridorSheet-west-outer-5-0",
         "position": [
           -34.23,
           1.1,
@@ -5158,12 +5117,12 @@
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-7-0",
+        "name": "PoolGardenCorridorSheet-west-outer-6-0",
         "position": [
           -34.23,
           1.1,
@@ -5172,12 +5131,12 @@
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-8-0",
+        "name": "PoolGardenCorridorSheet-west-outer-7-0",
         "position": [
           -34.23,
           1.1,
@@ -5191,7 +5150,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-9-0",
+        "name": "PoolGardenCorridorSheet-west-outer-8-0",
         "position": [
           -34.23,
           1.1,
@@ -5205,7 +5164,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-10-0",
+        "name": "PoolGardenCorridorSheet-west-outer-9-0",
         "position": [
           -34.23,
           1.1,
@@ -5219,11 +5178,11 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-11-0",
+        "name": "PoolGardenCorridorSheet-west-outer-10-0",
         "position": [
           -34.23,
           1.1,
-          -51.23823529411765
+          -51.23823529411764
         ],
         "size": [
           0.045,
@@ -5233,7 +5192,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-12-0",
+        "name": "PoolGardenCorridorSheet-west-outer-11-0",
         "position": [
           -34.23,
           1.1,
@@ -5247,11 +5206,11 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-13-0",
+        "name": "PoolGardenCorridorSheet-west-outer-12-0",
         "position": [
           -34.23,
           1.1,
-          -43.69705882352941
+          -43.69705882352942
         ],
         "size": [
           0.045,
@@ -5261,7 +5220,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-14-0",
+        "name": "PoolGardenCorridorSheet-west-outer-13-0",
         "position": [
           -34.23,
           1.1,
@@ -5275,7 +5234,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-15-0",
+        "name": "PoolGardenCorridorSheet-west-outer-14-0",
         "position": [
           -34.23,
           1.1,
@@ -5289,7 +5248,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-outer-16-0",
+        "name": "PoolGardenCorridorSheet-west-outer-15-0",
         "position": [
           -34.23,
           1.1,
@@ -5307,12 +5266,12 @@
         "position": [
           -31.369999999999997,
           1.1,
-          -92.71470588235293
+          -87.37941176470588
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          0.5129411764706049
         ],
         "material": "iron"
       },
@@ -5321,12 +5280,12 @@
         "position": [
           -31.369999999999997,
           1.1,
-          -88.94411764705882
+          -85.17352941176469
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
@@ -5335,12 +5294,12 @@
         "position": [
           -31.369999999999997,
           1.1,
-          -85.1735294117647
+          -81.40294117647059
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
@@ -5349,31 +5308,17 @@
         "position": [
           -31.369999999999997,
           1.1,
-          -81.40294117647059
-        ],
-        "size": [
-          0.045,
-          2.2,
-          3.0164705882353076
-        ],
-        "material": "iron"
-      },
-      {
-        "name": "PoolGardenCorridorSheet-west-inner-4-0",
-        "position": [
-          -31.369999999999997,
-          1.1,
           -77.63235294117646
         ],
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-5-0",
+        "name": "PoolGardenCorridorSheet-west-inner-4-0",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5387,7 +5332,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-6-0",
+        "name": "PoolGardenCorridorSheet-west-inner-5-0",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5396,12 +5341,12 @@
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-7-0",
+        "name": "PoolGardenCorridorSheet-west-inner-6-0",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5410,12 +5355,12 @@
         "size": [
           0.045,
           2.2,
-          3.0164705882353076
+          3.016470588235279
         ],
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-9-1",
+        "name": "PoolGardenCorridorSheet-west-inner-8-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5429,7 +5374,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-10-1",
+        "name": "PoolGardenCorridorSheet-west-inner-9-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5443,11 +5388,11 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-11-1",
+        "name": "PoolGardenCorridorSheet-west-inner-10-1",
         "position": [
           -31.369999999999997,
           1.1,
-          -51.23823529411765
+          -51.23823529411764
         ],
         "size": [
           0.045,
@@ -5457,7 +5402,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-12-1",
+        "name": "PoolGardenCorridorSheet-west-inner-11-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5471,11 +5416,11 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-13-1",
+        "name": "PoolGardenCorridorSheet-west-inner-12-1",
         "position": [
           -31.369999999999997,
           1.1,
-          -43.69705882352941
+          -43.69705882352942
         ],
         "size": [
           0.045,
@@ -5485,7 +5430,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-14-1",
+        "name": "PoolGardenCorridorSheet-west-inner-13-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5499,7 +5444,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-15-1",
+        "name": "PoolGardenCorridorSheet-west-inner-14-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -5513,7 +5458,7 @@
         "material": "iron"
       },
       {
-        "name": "PoolGardenCorridorSheet-west-inner-16-1",
+        "name": "PoolGardenCorridorSheet-west-inner-15-1",
         "position": [
           -31.369999999999997,
           1.1,
@@ -31523,8 +31468,8 @@
       }
     ]
   },
-  "glbSha256": "ac0708609df25a5f4b05a2bea0dceda1499ee9ec6000d48fcde528e65d0b9f09",
-  "glbBytes": 13141940,
+  "glbSha256": "2c223885dc65374e96c87b773765b2fb29256ba4756291a818c222f5889cca24",
+  "glbBytes": 13006200,
   "meshBatches": [
     {
       "name": "PoolGardenGroundGrass",
@@ -31563,13 +31508,13 @@
     },
     {
       "name": "PoolGarden_iron",
-      "vertices": 12992,
-      "triangles": 21120
+      "vertices": 12368,
+      "triangles": 20136
     },
     {
       "name": "PoolGarden_ironDark",
-      "vertices": 4312,
-      "triangles": 8316
+      "vertices": 4200,
+      "triangles": 8100
     },
     {
       "name": "PoolGarden_wood",

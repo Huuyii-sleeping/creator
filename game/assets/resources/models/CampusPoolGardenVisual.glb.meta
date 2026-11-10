@@ -198,7 +198,7 @@
       "name": "Cube.216.mesh",
       "userData": {
         "gltfIndex": 5,
-        "triangleCount": 21120
+        "triangleCount": 20136
       },
       "ver": "1.1.1",
       "imported": true,
@@ -216,7 +216,7 @@
       "name": "Cube.217.mesh",
       "userData": {
         "gltfIndex": 6,
-        "triangleCount": 8316
+        "triangleCount": 8100
       },
       "ver": "1.1.1",
       "imported": true,
@@ -316,12 +316,12 @@
       ],
       "subMetas": {}
     },
-    "140c8": {
+    "3f618": {
       "importer": "gltf-mesh",
-      "uuid": "6c859393-22d0-4838-9f83-9f236322af2b@140c8",
+      "uuid": "6c859393-22d0-4838-9f83-9f236322af2b@3f618",
       "displayName": "",
-      "id": "140c8",
-      "name": "Cube.361.mesh",
+      "id": "3f618",
+      "name": "Cube.357.mesh",
       "userData": {
         "gltfIndex": 12,
         "triangleCount": 6048
@@ -928,7 +928,7 @@
         "6c859393-22d0-4838-9f83-9f236322af2b@e6f13",
         "6c859393-22d0-4838-9f83-9f236322af2b@8c4b8",
         "6c859393-22d0-4838-9f83-9f236322af2b@f44b8",
-        "6c859393-22d0-4838-9f83-9f236322af2b@140c8",
+        "6c859393-22d0-4838-9f83-9f236322af2b@3f618",
         "6c859393-22d0-4838-9f83-9f236322af2b@02eda",
         "6c859393-22d0-4838-9f83-9f236322af2b@1edc1",
         "6c859393-22d0-4838-9f83-9f236322af2b@ea8a7"
