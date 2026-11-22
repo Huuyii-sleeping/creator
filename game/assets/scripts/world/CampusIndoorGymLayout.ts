@@ -1,6 +1,7 @@
 import {type Bounds2D} from "./CourtLayout";
 import {DORMITORY_BUILDINGS} from "./CampusDormitoryLayout";
 import {CAMPUS_MAP_REFERENCE} from "./CampusMapReference";
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
 
 // Approved scheme B and campus placement, 2026-11-21. Dimensions are scene estimates.
 export const INDOOR_GYM_SPEC = {
@@ -18,7 +19,8 @@ export const INDOOR_GYM_SPEC = {
 } as const;
 const s=INDOOR_GYM_SPEC;
 const dormD=DORMITORY_BUILDINGS.find(b=>b.id==="D")!;
-const south=CAMPUS_MAP_REFERENCE.grounds[1].south;
+// Move with D dormitory and the wood corridor, retaining the original D/gym gap.
+const south=CAMPUS_MAP_REFERENCE.grounds[1].south+NORTH_BLOCK_OFFSET_Z;
 export const INDOOR_GYM_BOUNDS:Bounds2D={west:dormD.west,east:dormD.west+s.widthM,north:south-s.lengthM,south};
 export const INDOOR_GYM_ORIGIN={x:INDOOR_GYM_BOUNDS.west,z:INDOOR_GYM_BOUNDS.north};
 export const indoorGymWorld=(x:number,y:number,z:number)=>({x:INDOOR_GYM_ORIGIN.x+x,y,z:INDOOR_GYM_ORIGIN.z+z});

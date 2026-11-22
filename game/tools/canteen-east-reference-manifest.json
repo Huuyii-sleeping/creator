@@ -1,23 +1,23 @@
 {
   "source": "User-approved east-side plan 2026-11-04; east-wall green planters with person-height planting and open door approach; road curbs removed per user correction 2026-11-10",
-  "glbBytes": 8669348,
-  "sha256": "706fdcc59c6e2c1be8879a5a29a9531c99bf36aaa91d97044073a13407cdd1ea",
+  "glbBytes": 8764436,
+  "sha256": "6cc9ba0c258b44e4aa9447f42baff3fd9d2485a8ae93cfdc95a9451dbd251e85",
   "batches": 18,
   "triangles": 118644,
   "maxBatchVertices": 31872,
-  "layoutSha256": "84d05b9765e52e010c145ea6ce0279930b153209702140bca45677d735a3e373",
+  "layoutSha256": "3a1da43e404278984e2264bd0bba6552e5f1ee37bf4ae85d34a78a06f248ad1b",
   "stripPlanters": [
     {
       "west": -40.6,
       "east": -37.4,
-      "north": -180,
-      "south": -156.5
+      "north": -192,
+      "south": -168.5
     },
     {
       "west": -40.6,
       "east": -37.4,
-      "north": -143.5,
-      "south": -120
+      "north": -155.5,
+      "south": -132
     }
   ],
   "stripPlanterSpec": {

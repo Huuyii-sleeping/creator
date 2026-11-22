@@ -1,11 +1,12 @@
 import {TEACHING_A_ORIGIN,TEACHING_A_GROUND_BOUNDS,TEACHING_A_DESTINATIONS} from "./CampusTeachingALayout";
 import {subtractGroundRegions} from "./GroundSurfaceGeometry";
 import {CAMPUS_ENTRANCE_AXIS_X} from "./CampusEntranceLayout";
-// Align the bottom stair marker with A's front marker and share the entrance axis.
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
+// Retain B's accepted site when A moves north with the upper campus block.
 const aFront=TEACHING_A_DESTINATIONS.find(p=>p.id==="front-outside")!;
 export const TEACHING_B_SOUTH_ENTRY_Z=50;
 export const TEACHING_B_ORIGIN={x:CAMPUS_ENTRANCE_AXIS_X,
-  z:TEACHING_A_ORIGIN.z+aFront.z-TEACHING_B_SOUTH_ENTRY_Z};
+  z:TEACHING_A_ORIGIN.z-NORTH_BLOCK_OFFSET_Z+aFront.z-TEACHING_B_SOUTH_ENTRY_Z};
 export const TEACHING_B_OUTER_APOTHEM=32;
 // Ground-level east/west passage below the upper exterior stair flight.
 export const TEACHING_B_STAIR_UNDERPASS={northZ:32.15,southZ:38.2,clearHeightM:2.25,maxClearHeightM:3.57,slabThicknessM:.18,undersideProfile:[[32,3.57],[34.4,3.57],[39.86,1.695],[42.66,1.695],[48.12,-.18]]};

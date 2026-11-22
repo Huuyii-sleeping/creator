@@ -14,8 +14,8 @@ const {createMapDestinations,isWithinMapWorld}=await import("../assets/scripts/w
 const {DORMITORY_BUILDINGS}=await import("../assets/scripts/world/CampusDormitoryLayout.ts");
 const near=(a:number,b:number)=>assert.ok(Math.abs(a-b)<1e-7,`${a} differs from ${b}`);
 test("avenue preserves mirrored planting except the north-west bed extended to the 121 passage",()=>{
-  near(l.road.west,-197.005);near(l.road.east,-127.755);near(l.road.south-l.road.north,11.2);
-  near(l.road.south,-98.92);near(l.corridor.south,-112.82);near(l.corridor.north,-115.82);
+  near(l.road.west,-197.005);near(l.road.east,-127.755);near(l.road.south-l.road.north,23.2);
+  near(l.road.south,-98.92);near(l.corridor.south,-124.82);near(l.corridor.north,-127.82);
   assert.equal(l.planters.length,7);assert.equal(l.pines.length,2);assert.equal(l.bumps.length,3);
   assert.ok(l.road.south<-95.02&&l.corridor.south<l.road.north);
   for(let i=0;i<3;i++){

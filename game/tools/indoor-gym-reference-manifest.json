@@ -1,6 +1,6 @@
 {
   "generator": "tools/blender/build_indoor_gym.py",
-  "layoutSha256": "82541e9f1c72ef4056825494a57987aa0c6aba0733a0ddefd2dd32bdd98af2d5",
+  "layoutSha256": "f8189a44b27b780f86008993fb6936fd97f5f8178f0533321256c9652f74d85a",
   "modelSha256": "778146e9643e4b7b26ae136657baab7734f578e263152289ea68b5a9fd5b0c05",
   "source": "User-approved scheme B, local procedural materials; no third-party assets",
   "meshes": 16,

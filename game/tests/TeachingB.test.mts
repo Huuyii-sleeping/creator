@@ -20,7 +20,7 @@ test('B visual and physics use the approved standalone asset and all 80 door lea
   assert.ok(data.doors.every((d:any)=>d.width>0.9&&d.width<1.31&&Math.abs(d.angle)===95));
   assert.ok(data.batches.every((v:any)=>!v.name.startsWith('Door_')&&v.name!=='Courtyard_yard'));
 });
-test('B stair marker aligns with A front marker while sharing the gate and round axis',async()=>{
+test('B retains its accepted position and gate axis while A moves north',async()=>{
   const {CAMPUS_ENTRANCE_AXIS_X,CAMPUS_ENTRANCE_LAYOUT:entrance}=await import('../assets/scripts/world/CampusEntranceLayout.ts');
   const {ROUND_PLANTER_LAYOUT:round}=await import('../assets/scripts/world/CampusRoundPlanterLayout.ts');
   assert.equal(b.TEACHING_B_ORIGIN.x,CAMPUS_ENTRANCE_AXIS_X);
@@ -28,7 +28,8 @@ test('B stair marker aligns with A front marker while sharing the gate and round
   assert.ok(Math.abs(round.center.x-(entrance.vehicle.west+entrance.guard.west)/2)<1e-9);
   const aFront=a.TEACHING_A_DESTINATIONS.find(p=>p.id==='front-outside')!;
   const bFront=b.teachingBWorld(b.TEACHING_B_DESTINATIONS.find(p=>p.id==='south-entry')!);
-  assert.ok(Math.abs(bFront.z-(a.TEACHING_A_ORIGIN.z+aFront.z))<1e-9);
+  assert.ok(Math.abs(b.TEACHING_B_ORIGIN.z+168.37365440327096)<1e-9);
+  assert.ok(Math.abs(bFront.z-(a.TEACHING_A_ORIGIN.z+aFront.z)-12)<1e-9);
   const t=Math.SQRT2-1,o=b.TEACHING_B_ORIGIN;
   const polygon=[[-t,-1],[t,-1],[1,-t],[1,t],[t,1],[-t,1],[-1,t],[-1,-t]].map(([x,z])=>[o.x+x*32,o.z+z*32]);
   const distances=polygon.map((p,i)=>{
@@ -36,7 +37,7 @@ test('B stair marker aligns with A front marker while sharing the gate and round
     const f=Math.max(0,Math.min(1,((a.TEACHING_A_ORIGIN.x-p[0])*dx+(a.TEACHING_A_ORIGIN.z-p[1])*dz)/(dx*dx+dz*dz)));
     return Math.hypot(p[0]+f*dx-a.TEACHING_A_ORIGIN.x,p[1]+f*dz-a.TEACHING_A_ORIGIN.z)-28;
   });
-  assert.ok(Math.min(...distances)>8&&Math.min(...distances)<9,'clear passage between A and B exterior walls');
+  assert.ok(Math.min(...distances)>6.6,'clear passage between A and B exterior walls');
   assert.ok(o.x-10.35>a.TEACHING_A_ORIGIN.x+28,'southern stairs and side beds clear A');
 });
 test('relocated B retains exactly one continuous site surface with A and campus ground',()=>{

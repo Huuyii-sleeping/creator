@@ -53,6 +53,7 @@ import {CampusDormitoryYardBuilder} from "../world/CampusDormitoryYardBuilder";
 import {CampusDormitoryDiagnostics} from "../world/CampusDormitoryDiagnostics";
 import {CampusCanteenBuilder} from "../world/CampusCanteenBuilder";
 import {CampusCanteenDiagnostics} from "../world/CampusCanteenDiagnostics";
+import {NORTH_BLOCK_OFFSET_Z} from "../world/CampusNorthBlockLayout";
 import {CANTEEN_EAST_SHAPES,CANTEEN_EAST_DOORS} from "../world/CampusCanteenEastLayout";
 import {createCanteenEastBatches} from "../world/CampusCanteenEastGeometry";
 import {CampusTeachingBBuilder,type TeachingBPhysics} from "../world/CampusTeachingBBuilder";
@@ -275,8 +276,8 @@ export class GameBootstrap extends Component {
     const eastRoot=new Node("CampusCanteenEastRoot");scene.addChild(eastRoot);
     const eastBuilder=eastRoot.addComponent(CampusCanteenBuilder);
     eastBuilder.build(eastVisualPrefab,{origin:{x:0,z:0},shapes:CANTEEN_EAST_SHAPES,doors:CANTEEN_EAST_DOORS,
-      visualBatches:eastVisualPrefab?undefined:createCanteenEastBatches(),lightPositions:[[-25,3.8,-174],[-25,3.8,-165]],
-      lightBounds:{west:-34,east:-16,north:-182,south:-157}});
+      visualBatches:eastVisualPrefab?undefined:createCanteenEastBatches(),lightPositions:[[-25,3.8,-174+NORTH_BLOCK_OFFSET_Z],[-25,3.8,-165+NORTH_BLOCK_OFFSET_Z]],
+      lightBounds:{west:-34,east:-16,north:-182+NORTH_BLOCK_OFFSET_Z,south:-157+NORTH_BLOCK_OFFSET_Z}});
     const teachingRoot=new Node("CampusTeachingARoot");scene.addChild(teachingRoot);
     const teachingBuilder=teachingRoot.addComponent(CampusTeachingABuilder);teachingBuilder.build(teachingVisualPrefab);
     const teachingCRoot=new Node("CampusTeachingCRoot");scene.addChild(teachingCRoot);

@@ -1,13 +1,16 @@
 import {type Bounds2D} from "./CourtLayout";
 import {CANTEEN_BOUNDS,type CanteenDoor,type CanteenShape,type P3,type CanteenMaterial} from "./CampusCanteenLayout";
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
 import {PHYSICAL_DIMENSIONS} from "./PhysicalDimensions";
+
+const northBlockZ=(z:number):number=>z+NORTH_BLOCK_OFFSET_Z;
 
 // Approved east-side plan. Sizes and the boiler building's exterior are estimates.
 export const CANTEEN_EAST_SPEC={buildingHeight:4.8,wall:.18,pathWidth:1.7,edgePlantTop:1.55,innerPlantTop:.68,groundGrid:.3};
-export const CANTEEN_EAST_BOILER:Bounds2D={west:-31,east:-19,north:-179,south:-160};
-export const CANTEEN_EAST_GARDEN:Bounds2D={west:CANTEEN_EAST_BOILER.west,east:CANTEEN_EAST_BOILER.east,north:-141,south:-120};
-export const CANTEEN_EAST_ROAD:Bounds2D={west:-41,east:-17.5,north:-156,south:-144};
-export const CANTEEN_EAST_BOUNDS:Bounds2D={west:-41,east:-17.5,north:-181.5,south:-117};
+export const CANTEEN_EAST_BOILER:Bounds2D={west:-31,east:-19,north:northBlockZ(-179),south:northBlockZ(-160)};
+export const CANTEEN_EAST_GARDEN:Bounds2D={west:CANTEEN_EAST_BOILER.west,east:CANTEEN_EAST_BOILER.east,north:northBlockZ(-141),south:northBlockZ(-120)};
+export const CANTEEN_EAST_ROAD:Bounds2D={west:-41,east:-17.5,north:northBlockZ(-156),south:northBlockZ(-144)};
+export const CANTEEN_EAST_BOUNDS:Bounds2D={west:-41,east:-17.5,north:northBlockZ(-181.5),south:northBlockZ(-117)};
 // User-marked strip outside the canteen east wall. Keep the full road and door approach open.
 export const CANTEEN_EAST_PLANTER_SPEC={width:3.2,wallHeight:.3,wallThickness:.1,plantTop:PHYSICAL_DIMENSIONS.playerHeightM,roadClearance:.5};
 export const CANTEEN_EAST_PLANTERS:Bounds2D[]=[
@@ -32,9 +35,9 @@ function sampleCurves(curves:Curve[]):EastPoint[]{
   return points;
 }
 export const CANTEEN_EAST_PATHS=[{id:"main",points:sampleCurves(mainCurves)},{id:"west",points:sampleCurves(westCurves)}];
-export const CANTEEN_EAST_ENTRANCES=[{id:"north",x:-25,z:garden.north,outside:[-25,-143] as EastPoint},
-  {id:"south",x:-25,z:garden.south,outside:[-25,-118.5] as EastPoint},
-  {id:"west",x:garden.west,z:garden.north+(garden.south-garden.north)*.55,outside:[-32.5,-129.45] as EastPoint}];
+export const CANTEEN_EAST_ENTRANCES=[{id:"north",x:-25,z:garden.north,outside:[-25,northBlockZ(-143)] as EastPoint},
+  {id:"south",x:-25,z:garden.south,outside:[-25,northBlockZ(-118.5)] as EastPoint},
+  {id:"west",x:garden.west,z:garden.north+(garden.south-garden.north)*.55,outside:[-32.5,northBlockZ(-129.45)] as EastPoint}];
 function segmentDistance(x:number,z:number,a:EastPoint,b:EastPoint):number{
   const dx=b[0]-a[0],dz=b[1]-a[1],t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz||1)));
   return Math.hypot(x-a[0]-dx*t,z-a[1]-dz*t);
@@ -65,10 +68,10 @@ for(const [section,bed]of CANTEEN_EAST_PLANTERS.entries()){
 }
 
 export const CANTEEN_EAST_DOORS:CanteenDoor[]=[
-  {id:"boiler-north",label:"锅炉房北门",x:-25,z:-179,width:2.4,height:2.7,axis:"x",floor:0,double:true,inward:[0,0,1],openAngle:-90},
-  {id:"boiler-south",label:"锅炉房南门",x:-25,z:-160,width:2.4,height:2.7,axis:"x",floor:0,double:true,inward:[0,0,-1],openAngle:90},
-  {id:"boiler-west",label:"锅炉房西门",x:-31,z:-169.5,width:2.4,height:2.7,axis:"z",floor:0,double:true,inward:[1,0,0],openAngle:90},
-  {id:"boiler-east",label:"锅炉房东门",x:-19,z:-169.5,width:2.4,height:2.7,axis:"z",floor:0,double:true,inward:[-1,0,0],openAngle:-90},
+  {id:"boiler-north",label:"锅炉房北门",x:-25,z:northBlockZ(-179),width:2.4,height:2.7,axis:"x",floor:0,double:true,inward:[0,0,1],openAngle:-90},
+  {id:"boiler-south",label:"锅炉房南门",x:-25,z:northBlockZ(-160),width:2.4,height:2.7,axis:"x",floor:0,double:true,inward:[0,0,-1],openAngle:90},
+  {id:"boiler-west",label:"锅炉房西门",x:-31,z:northBlockZ(-169.5),width:2.4,height:2.7,axis:"z",floor:0,double:true,inward:[1,0,0],openAngle:90},
+  {id:"boiler-east",label:"锅炉房东门",x:-19,z:northBlockZ(-169.5),width:2.4,height:2.7,axis:"z",floor:0,double:true,inward:[-1,0,0],openAngle:-90},
 ];
 export interface EastWindow {wall:string;axis:"x"|"z";at:number;center:number;width:number;bottom:number;top:number;}
 export const CANTEEN_EAST_WINDOWS:EastWindow[]=[];
@@ -113,18 +116,18 @@ for(const door of CANTEEN_EAST_DOORS){
   for(const u of [center-door.width/2-.04,center+door.width/2+.04])
     box(`East-${door.id}-door-frame-${u}`,axis==="x"?[u,door.height/2,at]:[at,door.height/2,u],axis==="x"?[.08,door.height,.22]:[.22,door.height,.08],"frame");
 }
-box("East-Boiler-flat-roof",[-25,4.92,-169.5],[12.5,.24,19.5],"roof");
-for(const x of [-31.1,-18.9])box(`East-Boiler-roof-edge-x-${x}`,[x,5.14,-169.5],[.16,.2,19.5],"trim");
-for(const z of [-179.1,-159.9])box(`East-Boiler-roof-edge-z-${z}`,[-25,5.14,z],[12.5,.2,.16],"trim");
+box("East-Boiler-flat-roof",[-25,4.92,northBlockZ(-169.5)],[12.5,.24,19.5],"roof");
+for(const x of [-31.1,-18.9])box(`East-Boiler-roof-edge-x-${x}`,[x,5.14,northBlockZ(-169.5)],[.16,.2,19.5],"trim");
+for(const z of [northBlockZ(-179.1),northBlockZ(-159.9)])box(`East-Boiler-roof-edge-z-${z}`,[-25,5.14,z],[12.5,.2,.16],"trim");
 for(const [i,p]of CANTEEN_EAST_PLANTS.entries()){
   if(p.edge)box(`East-Garden-hedge-collision-${i}`,[p.x,.58,p.z],[p.radius*1.65,1.16,p.radius*1.65],"leaf",true,false);
 }
 export const CANTEEN_EAST_MAP_POINTS=[
-  {id:"road-west",label:"食堂东门 · 宽道路",x:-37,z:-150,y:0,yaw:90},
-  {id:"road-east",label:"食堂东侧 · 宽道路东端",x:CANTEEN_EAST_ROAD.east-2,z:-150,y:0,yaw:270},
+  {id:"road-west",label:"食堂东门 · 宽道路",x:-37,z:northBlockZ(-150),y:0,yaw:90},
+  {id:"road-east",label:"食堂东侧 · 宽道路东端",x:CANTEEN_EAST_ROAD.east-2,z:northBlockZ(-150),y:0,yaw:270},
   ...CANTEEN_EAST_DOORS.map(d=>({id:d.id,label:d.label,x:d.x-d.inward[0]*2,z:d.z-d.inward[2]*2,y:0,yaw:d.id.endsWith("north")?180:d.id.endsWith("south")?0:d.id.endsWith("west")?90:270})),
-  {id:"boiler-inside",label:"锅炉房 · 室内",x:-25,z:-169.5,y:0,yaw:0},
+  {id:"boiler-inside",label:"锅炉房 · 室内",x:-25,z:northBlockZ(-169.5),y:0,yaw:0},
   ...CANTEEN_EAST_ENTRANCES.map(e=>({id:"garden-"+e.id,label:`小花园 · ${e.id==="north"?"北":e.id==="south"?"南":"西"}入口`,x:e.outside[0],z:e.outside[1],y:0,yaw:e.id==="north"?180:e.id==="south"?0:90})),
-  {id:"garden-junction",label:"小花园 · 弯路交汇",x:-25.18,z:-133.545,y:0,yaw:180},
-  {id:"garden-south-bend",label:"小花园 · 南侧弯道",x:-27.4,z:-124.83,y:0,yaw:0},
+  {id:"garden-junction",label:"小花园 · 弯路交汇",x:-25.18,z:northBlockZ(-133.545),y:0,yaw:180},
+  {id:"garden-south-bend",label:"小花园 · 南侧弯道",x:-27.4,z:northBlockZ(-124.83),y:0,yaw:0},
 ];

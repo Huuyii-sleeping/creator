@@ -8,12 +8,12 @@
 | --- | ---: | --- | --- |
 | `docs/reference/basketball-court-layout-v4.png` | 1.64 | `a3fc5af88cb4ebb7c09ab6b9f0c72c07901eb83cd8a8b90cafb4625b66b9c725` | 本会话生成并获用户确认的v4球场布局图，保留布局和来源基准。 |
 | `game/assets/resources/environment/RustigKoppieMorning.hdr` | 1.37 | `fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798` | Poly Haven Rustig Koppie / CC0，天空和环境光。许可与来源见game/THIRD_PARTY_ASSETS.md。 |
-| `game/assets/resources/models/CampusCanteenEastVisual.glb` | 8.27 | `706fdcc59c6e2c1be8879a5a29a9531c99bf36aaa91d97044073a13407cdd1ea` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
+| `game/assets/resources/models/CampusCanteenEastVisual.glb` | 8.36 | `6cc9ba0c258b44e4aa9447f42baff3fd9d2485a8ae93cfdc95a9451dbd251e85` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusCanteenVisual.glb` | 25.19 | `ec3b6e7885aa90c7a94e33f2de62e7848089b5b5ec87abd0756ab16d3958a04f` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusCourtVisual.glb` | 11.93 | `c434f6d6cc9a0a44440ca3b336477c0d841c9fe338e6259d953955ddb8a1f96e` | 本会话原创球场几何和程序化材质；嵌入OpenGameArt篮球（Wolfgang Wozniak / CC-BY 3.0），保留作者、许可和来源。 |
 | `game/assets/resources/models/CampusDormitoryVisual.glb` | 25.06 | `e84192d6ff80346276f362b4ed31812bcedd0e149536e28d0611cdbec2233ebe` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusEntranceVisual.glb` | 26.86 | `b3850026975f11e57ff695c430acb476e12cf9e6a46e28f0202d53192849286b` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
-| `game/assets/resources/models/CampusMainAvenueVisual.glb` | 10.96 | `19264d2c917e5f446963612dae09ccc844ad1119facec774b70d43ff983b5f6f` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
+| `game/assets/resources/models/CampusMainAvenueVisual.glb` | 10.96 | `bd6d432dff61987ddd579a4e2040c90c7aa91b68ff4bb20dba8c6adfb257bb5f` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusPlaygroundVisual.glb` | 9.09 | `f717094ba6bc00c3428205fc30af07c5d5d54ca89b372f3873079fce952674ad` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusPoolGardenVisual.glb` | 12.40 | `2c223885dc65374e96c87b773765b2fb29256ba4756291a818c222f5889cca24` | 本会话按用户布局生成的原创校园几何与程序化材质；中文标签使用Noto Sans SC/OFL字形。校园区域视觉模型。 |
 | `game/assets/resources/models/CampusRoundPlanterVisual.glb` | 12.71 | `87fe16eb58d6c7d3ca9e38f3e166e14421639b1cc687542e4ad879cf4f7f5ff3` | 本会话原创圆台几何与程序化材质；半径缩至30米，圆心与原场地位置保留，为D楼西侧通路留出空间。 |

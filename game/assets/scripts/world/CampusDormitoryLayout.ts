@@ -1,6 +1,7 @@
 import {createCourtLayout,type Bounds2D} from "./CourtLayout";
 import {MAIN_AVENUE_LAYOUT as avenue} from "./CampusMainAvenueLayout";
 import {CAMPUS_MAP_REFERENCE} from "./CampusMapReference";
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
 
 // Approved floor and footprint drawings, 2026-11-01. Unmeasured dimensions are estimates.
 export const DORMITORY_SPEC = {
@@ -35,8 +36,8 @@ const playgroundWest=CAMPUS_MAP_REFERENCE.fences.find(f=>Math.abs(f.start.x-f.en
 // User's black/green rectangles put C and D in one north/south column.
 // Keep the full-sized floor plan and leave a five-metre lane beside the playground.
 const cdEast=playgroundWest-5,cdX=cdEast-halfDepth;
-// C/D were accepted before the promenade extension; do not derive their positions from its new location.
-const cSouth=-120.62,dNorth=-110.32;
+// C and D follow the same northward relocation, preserving their corridor approaches.
+const cSouth=-120.62+NORTH_BLOCK_OFFSET_Z,dNorth=-110.32+NORTH_BLOCK_OFFSET_Z;
 export const DORMITORY_BUILDINGS: DormBuilding[] = [
   {id: "C", x: cdX, z: cSouth-s.lengthM/2, yaw: 90},
   {id: "D", x: cdX, z: dNorth+s.lengthM/2, yaw: 90},

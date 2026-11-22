@@ -24,6 +24,7 @@ export class CampusMainAvenueDiagnostics extends Component {
     find("Main Camera", this.node.scene)!.getComponent(ThirdPersonCamera)!.enabled = false;
     const length = l.road.east - l.road.west, cx = (l.road.west + l.road.east) / 2;
     this.scenarios = [
+      ...[l.road.west+4,l.dormAccessX,l.road.east-4].map((x,i)=>({name:`widened-road-north-south-${i}`,x,z:l.road.north+.5,dx:0,dz:1,distance:s.roadWidthM-1})),
       {name: "road-west-east-over-three-bumps", x: l.road.west + 1, z: l.roadZ, dx: 1, dz: 0, distance: length - 2},
       {name: "road-east-west-over-three-bumps", x: l.road.east - 1, z: l.roadZ - 1.4, dx: -1, dz: 0, distance: length - 2},
       {name: "west-two-steps-up", x: l.corridor.west - .85, z: l.corridorZ, dx: 1, dz: 0, distance: 3, floor: s.platformHeightM},

@@ -14,9 +14,9 @@ function pathDistance(x:number,z:number):number {let distance=Infinity;
     distance=Math.min(distance,Math.hypot(x-sx-t*dx,z-sz-t*dz)-path.width/2);
   });return distance;
 }
-test("west promenade extension leaves C/D unchanged and moves only A/B four metres north",()=>{
-  const [c,d,b,a]=buildings;near(c.x,-239.9949210480692);near(c.z,-154.82);near(d.x,c.x);near(d.z,-76.12);
-  near(b.z,-150.02);near(a.z,-150.02);near(b.south,avenue.corridor.north);near(a.south,avenue.corridor.north);
+test("all dormitories follow the relocated promenade and preserve their approaches",()=>{
+  const [c,d,b,a]=buildings;near(c.x,-239.9949210480692);near(c.z,-166.82);near(d.x,c.x);near(d.z,-88.12);
+  near(b.z,-162.02);near(a.z,-162.02);near(b.south,avenue.corridor.north);near(a.south,avenue.corridor.north);
   near(avenue.corridor.west,c.west);near(avenue.corridor.east,a.east);
   assert.ok(avenue.corridor.south<d.north&&avenue.corridor.north>c.south);
   for(const building of buildings)assert.ok(!overlap(avenue.corridor,building));

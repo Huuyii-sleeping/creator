@@ -1,9 +1,10 @@
 import {type Bounds2D} from "./CourtLayout";
 import {CAMPUS_MAP_REFERENCE} from "./CampusMapReference";
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
 
 // Approved schematic, 2026-10-30. Unmeasured dimensions are implementation estimates.
 export const MAIN_AVENUE_SPEC = {
-  roadWidthM: 11.2, planterWidthM: 1.6, planterWallHeightM: .15, planterWallThicknessM: .14,
+  roadWidthM: 11.2-NORTH_BLOCK_OFFSET_Z, planterWidthM: 1.6, planterWallHeightM: .15, planterWallThicknessM: .14,
   corridorWidthM: 3, platformHeightM: .3, stepRiseM: .15, stepTreadM: .32, crossingFlatWidthM: 3.6,
   roofClearanceM: 2.8, roofThicknessM: .14, postWidthM: .18,
   marbleSeatHeightM: .45, marbleSeatDepthM: .5,
@@ -21,9 +22,9 @@ const standRearZ = -95.02, southPlanterZ = standRearZ - 2;
 // Keep the approved promenade anchor independent of road width.
 const originalCorridorSouth = (southPlanterZ - 4.9 - 4.9) - s.planterWidthM / 2 - 1.2;
 export const DORM_CORRIDOR_NORTH_SHIFT_M = 4;
-// Extend the covered promenade through the gap between the unchanged C/D buildings.
+// Extend the covered promenade through the gap between the C/D buildings.
 const cdEast = CAMPUS_MAP_REFERENCE.fences.find(f=>Math.abs(f.start.x-f.end.x)<.001&&f.start.x<-220)!.start.x-5;
-const corridorSouth = originalCorridorSouth-DORM_CORRIDOR_NORTH_SHIFT_M;
+const corridorSouth = originalCorridorSouth-DORM_CORRIDOR_NORTH_SHIFT_M+NORTH_BLOCK_OFFSET_Z;
 // The eastern roof/planting edge now finishes at A's accepted east facade.
 // Keep the road's 18-to-23 endpoints independent of this shorter promenade.
 const aEastFacade=-141.48560344827587+19.6/2;

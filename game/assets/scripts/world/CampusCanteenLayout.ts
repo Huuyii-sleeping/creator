@@ -1,5 +1,6 @@
 import {type Bounds2D} from "./CourtLayout";
 import {DORMITORY_BUILDINGS} from "./CampusDormitoryLayout";
+import {NORTH_BLOCK_OFFSET_Z} from "./CampusNorthBlockLayout";
 
 // User-approved cafeteria drawings, 2026-11-04. Dimensions are implementation estimates.
 export const CANTEEN_SPEC={width:70,depth:60,floors:2,floorHeight:4.2,wall:.16,slab:.16,
@@ -19,8 +20,8 @@ export interface CanteenDoor {id:string;label:string;x:number;z:number;width:num
   floor:number;double:boolean;inward:P3;openAngle:number;baseY?:number;}
 export interface CanteenStair extends Bounds2D {id:string;westSide:boolean;northSide:boolean;firstZ:number;returnZ:number;
   innerX:number;outerX:number;turnX:number;hole:Bounds2D;}
-export const CANTEEN_ORIGIN={x:-111,z:-180};
-export const CANTEEN_BOUNDS:Bounds2D={west:-111,east:-41,north:-180,south:-120};
+export const CANTEEN_ORIGIN={x:-111,z:-180+NORTH_BLOCK_OFFSET_Z};
+export const CANTEEN_BOUNDS:Bounds2D={west:-111,east:-41,north:CANTEEN_ORIGIN.z,south:CANTEEN_ORIGIN.z+CANTEEN_SPEC.depth};
 export const CANTEEN_SHOP={west:13.5,east:20,north:55.5,south:60,doorX:16.75};
 export const CANTEEN_TEACHER={west:0,east:31.4,north:34,south:60,diningWest:6.4,doorX:25.9};
 const aBuilding=DORMITORY_BUILDINGS.find(b=>b.id==="A")!;
@@ -402,7 +403,7 @@ for(const z of [43.1,45.9])tube(`HotWater-sign-support-${z}`,[-.4,2.0,z],[-1.15,
 export function canteenWorld(x:number,z:number,y=0):{x:number;y:number;z:number}{return{x:CANTEEN_ORIGIN.x+x,y,z:CANTEEN_ORIGIN.z+z};}
 export function canteenLocal(x:number,z:number):{x:number;z:number}{return{x:x-CANTEEN_ORIGIN.x,z:z-CANTEEN_ORIGIN.z};}
 export const CANTEEN_CONNECTIONS=[{id:"south",points:[[-126.905,-114.32],[-65,-114.32],[-65,-120]]},
-  {id:"north",points:[[-65,-180],[-65,-191.22]]}];
+  {id:"north",points:[[-65,-180],[-65,-191.22]]}].map(c=>({...c,points:c.points.map(([x,z])=>[x,z+NORTH_BLOCK_OFFSET_Z])}));
 export const CANTEEN_MAP_POINTS:Array<{id:string;label:string;x:number;z:number;y:number;yaw:number}>=[];
 const point=(id:string,label:string,x:number,z:number,y=0,yaw=0):void=>{CANTEEN_MAP_POINTS.push({id,label,x,z,y,yaw});};
 const indoorPoint=(id:string,label:string,x:number,z:number,y=0,yaw=0):void=>point(id,label,x,z,y+CANTEEN_BASE_HEIGHT,yaw);

@@ -13,10 +13,11 @@ import {DORMITORY_WORLD_BOUNDS} from "./CampusDormitoryLayout";
 import {DORMITORY_YARD_BOUNDS} from "./CampusDormitoryYardLayout";
 
 import {TEACHING_A_GROUND_BOUNDS} from "./CampusTeachingALayout";
+import {CAMPUS_NORTH_WALL_Z} from "./CampusNorthBlockLayout";
 
 export const CAMPUS_WORLD_BOUNDS: Bounds2D = {
   west: Math.min(PLAYGROUND_LAYOUT.worldBounds.west, CAMPUS_ENTRANCE_LAYOUT.ground.west, ROUND_PLANTER_LAYOUT.extensionGround.west, DORMITORY_WORLD_BOUNDS.west),
   east: Math.max(EAST_BOUNDARY_OUTER_X,OFFICE_D_GROUND_BOUNDS.east,TEACHING_C_GROUND_BOUNDS.east,TEACHING_B_GROUND_BOUNDS.east,TEACHING_A_GROUND_BOUNDS.east,PLAYGROUND_LAYOUT.worldBounds.east, CAMPUS_ENTRANCE_LAYOUT.ground.east, ROUND_PLANTER_LAYOUT.extensionGround.east),
-  north: Math.min(TEACHING_C_PLAZA.north-4,TEACHING_C_GROUND_BOUNDS.north,TEACHING_B_GROUND_BOUNDS.north,PLAYGROUND_LAYOUT.worldBounds.north, CAMPUS_ENTRANCE_LAYOUT.ground.north, ROUND_PLANTER_LAYOUT.extensionGround.north, POOL_GARDEN_LAYOUT.connector.north, MAIN_AVENUE_LAYOUT.ground.north, DORMITORY_WORLD_BOUNDS.north,DORMITORY_YARD_BOUNDS.north),
+  north: CAMPUS_NORTH_WALL_Z,
   south: Math.max(OFFICE_D_GROUND_BOUNDS.south,TEACHING_B_GROUND_BOUNDS.south,PLAYGROUND_LAYOUT.worldBounds.south, CAMPUS_ENTRANCE_LAYOUT.ground.south),
 };

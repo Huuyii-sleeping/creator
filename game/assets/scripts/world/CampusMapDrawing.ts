@@ -106,7 +106,7 @@ export function createCampusMapSvg(court: CourtLayoutModel, destinations: readon
   for(const w of CANTEEN_EAST_WINDOWS)line(w.axis==="x"?w.center-w.width/2:w.at,w.axis==="z"?w.center-w.width/2:w.at,w.axis==="x"?w.center+w.width/2:w.at,w.axis==="z"?w.center+w.width/2:w.at,"#aec8cc",.35);
   rect(CANTEEN_EAST_GARDEN,CANTEEN_SPEC.colors.seatGreen);
   for(const p of CANTEEN_EAST_PATHS)shapes.push(`<path d="${p.points.map(([x,z],i)=>`${i?"L":"M"}${x},${z}`).join(" ")}" fill="none" stroke="${CAMPUS_GROUND_COLOR}" stroke-width="${CANTEEN_EAST_SPEC.pathWidth}" stroke-linecap="round" stroke-linejoin="round"/>`);
-  label(-25,-170,"锅炉房",2.2,"#4a4534");label(-25,-119,"小花园",2.2,"#334f53");label((CANTEEN_EAST_ROAD.west+CANTEEN_EAST_ROAD.east)/2,-149,"宽道路",2.2,"#334f53");
+  label(-25,(CANTEEN_EAST_BOILER.north+CANTEEN_EAST_BOILER.south)/2,"锅炉房",2.2,"#4a4534");label(-25,CANTEEN_EAST_GARDEN.south+1,"小花园",2.2,"#334f53");label((CANTEEN_EAST_ROAD.west+CANTEEN_EAST_ROAD.east)/2,(CANTEEN_EAST_ROAD.north+CANTEEN_EAST_ROAD.south)/2+1,"宽道路",2.2,"#334f53");
   ref.grounds.forEach(b => rect(b, ref.colors.rubber));
   for (const e of ref.entrances) rect({west: e.x - e.width / 2, east: e.x + e.width / 2, north: e.z, south: ref.grounds[0].north}, ref.colors.rubber);
   const {x, z} = ref.track.trackCenter;

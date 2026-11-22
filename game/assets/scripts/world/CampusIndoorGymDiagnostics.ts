@@ -2,7 +2,9 @@ import {_decorator,CapsuleCharacterController,Component,find,geometry,PhysicsSys
 import {PlayerController} from "../player/PlayerController";
 import {ThirdPersonCamera} from "../player/ThirdPersonCamera";
 import {CampusIndoorGymBuilder} from "./CampusIndoorGymBuilder";
-import {INDOOR_GYM_SPEC as s,INDOOR_GYM_DESTINATIONS,indoorGymWorld} from "./CampusIndoorGymLayout";
+import {INDOOR_GYM_SPEC as s,INDOOR_GYM_ORIGIN,INDOOR_GYM_DESTINATIONS,indoorGymWorld} from "./CampusIndoorGymLayout";
+import {DORMITORY_BUILDINGS} from "./CampusDormitoryLayout";
+import {MAIN_AVENUE_LAYOUT as avenue} from "./CampusMainAvenueLayout";
 import {MAP_BODY_OFFSET_M} from "./CampusMapModel";
 const {ccclass}=_decorator;
 type Point=[number,number,number];
@@ -34,6 +36,16 @@ export class CampusIndoorGymDiagnostics extends Component {
     this.scenarios.push({name:"south-door-remains-blocked",points:[[17.8,s.floorY,68],[17.8,s.floorY,71]],blocked:true},
       {name:"east-windows-block",points:[[18,s.floorY,26],[20.5,s.floorY,26]],blocked:true},
       {name:"closed-north-shutter-blocks",points:[[9.8,s.floorY,2.75],[9.8,s.floorY,5.5]],blocked:true,closed:true});
+    const d=DORMITORY_BUILDINGS.find(b=>b.id==="D")!;
+    const local=(x:number,z:number):Point=>[x-INDOOR_GYM_ORIGIN.x,0,z-INDOOR_GYM_ORIGIN.z];
+    const approach=d.east+2;
+    const corridor:Point[]=[local(avenue.cAccessX,avenue.corridorZ),local(avenue.cAccessX,avenue.roadZ),
+      local(approach,avenue.roadZ),local(approach,d.z),local(d.east+1.2,d.z)];
+    const gymLink:Point[]=[local(d.east+1.2,d.z),local(approach,d.z),local(approach,INDOOR_GYM_ORIGIN.z+2.75),[15.5,0,2.75]];
+    for(const [name,points] of [["wood-corridor-to-D",corridor],["D-to-gym",gymLink]] as const)
+      this.scenarios.push({name,points},{name:name+"-return",points:[...points].reverse()});
+    if(new URLSearchParams(window.location.search).get("subset")==="west-relocation")
+      this.scenarios=this.scenarios.filter(v=>/^(wood-corridor-to-D|D-to-gym|north-east-stairs)/.test(v.name));
     this.view();this.publish();
   }
   private probes():void {
@@ -96,6 +108,6 @@ export class CampusIndoorGymDiagnostics extends Component {
   private publish():void {
     let meta=document.querySelector<HTMLMetaElement>('meta[name="campus-indoor-gym-diagnostics"]');
     if(!meta){meta=document.createElement("meta");meta.name="campus-indoor-gym-diagnostics";document.head.appendChild(meta);}
-    meta.content=JSON.stringify({complete:this.index>=this.scenarios.length,current:this.index,results:this.results});
+    meta.content=JSON.stringify({complete:this.index>=this.scenarios.length,current:this.index,scenario:this.scenarios[this.index]?.name,results:this.results});
   }
 }

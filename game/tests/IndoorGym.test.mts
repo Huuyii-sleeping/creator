@@ -21,7 +21,7 @@ function blocks(x:number,z:number,floor=s.floorY,r=.45):boolean {
 }
 test("gym uses approved campus footprint, retains the D gap and does not intrude into the playground",()=>{
   const d=DORMITORY_BUILDINGS.find(v=>v.id==="D")!;
-  close(b.west,d.west);close(b.east,d.east);close(b.south,ref.grounds[1].south);
+  close(b.west,d.west);close(b.east,d.east);close(b.south,ref.grounds[1].south-12);
   close(b.east-b.west,19.6);close(b.south-b.north,70);assert.ok(b.north-d.south>6.5);
   assert.ok(b.east<ref.grounds[0].west-5);
 });

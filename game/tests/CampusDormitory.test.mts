@@ -18,7 +18,7 @@ test("corrected positions join B and A to the cross path and give C and D separa
   const c=buildings.find(b=>b.id==="C")!,d=buildings.find(b=>b.id==="D")!;
   for(const id of ['A','B'])near(buildings.find(b=>b.id===id)!.south,avenue.corridor.north);
   near(c.x,d.x);assert.ok(c.south<d.north,'C/D form the upper/lower column shown by green and black rectangles');
-  assert.ok(c.south<avenue.corridor.north&&d.north<avenue.roadZ);
+  assert.ok(c.south<avenue.corridor.north&&d.north>avenue.corridor.south);
   near(routes.find(r=>r.id==='toC')!.points[0][0],avenue.cAccessX);
   assert.ok(routes.find(r=>r.id==='toC')!.points[0][1]<avenue.corridor.north,'C route starts at its north-side wood corridor exit');
   const from58=routes.find(r=>r.id==='from58')!,toD=routes.find(r=>r.id==='toD')!;
