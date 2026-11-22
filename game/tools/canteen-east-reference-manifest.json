@@ -1,16 +1,38 @@
 {
-  "source": "User-approved local campus plan; original generated boiler-room and garden geometry, 2026-11-04",
-  "glbBytes": 5858396,
-  "sha256": "37bdc855b7d764261c763e3f23f1bee140ed73fd57013aeaa66f7f8156b38d1b",
-  "batches": 16,
-  "triangles": 79788,
-  "maxBatchVertices": 31680,
-  "layoutSha256": "0f5382f0cd5596f10f571a195d08da5eb288b94cc6e12fb18989805306646071",
+  "source": "User-approved east-side plan 2026-11-04; east-wall green planters with person-height planting and open door approach; road curbs removed per user correction 2026-11-10",
+  "glbBytes": 8669348,
+  "sha256": "706fdcc59c6e2c1be8879a5a29a9531c99bf36aaa91d97044073a13407cdd1ea",
+  "batches": 18,
+  "triangles": 118644,
+  "maxBatchVertices": 31872,
+  "layoutSha256": "84d05b9765e52e010c145ea6ce0279930b153209702140bca45677d735a3e373",
+  "stripPlanters": [
+    {
+      "west": -40.6,
+      "east": -37.4,
+      "north": -180,
+      "south": -156.5
+    },
+    {
+      "west": -40.6,
+      "east": -37.4,
+      "north": -143.5,
+      "south": -120
+    }
+  ],
+  "stripPlanterSpec": {
+    "width": 3.2,
+    "wallHeight": 0.3,
+    "wallThickness": 0.1,
+    "plantTop": 1.8,
+    "roadClearance": 0.5
+  },
   "estimates": [
     "12x19m boiler-room footprint",
     "single flat-roof storey",
     "12m road width",
     "12x21m garden",
+    "3.2m east-wall planter width and 0.3m curb height",
     "plant species and exterior materials"
   ]
 }

@@ -135,7 +135,7 @@
       "name": "Canteen_-1_tile_10.mesh",
       "userData": {
         "gltfIndex": 6,
-        "triangleCount": 1488
+        "triangleCount": 1992
       },
       "ver": "1.1.1",
       "imported": true,
@@ -639,7 +639,7 @@
       "name": "Canteen_0_tile_0.mesh",
       "userData": {
         "gltfIndex": 31,
-        "triangleCount": 504
+        "triangleCount": 876
       },
       "ver": "1.1.1",
       "imported": true,

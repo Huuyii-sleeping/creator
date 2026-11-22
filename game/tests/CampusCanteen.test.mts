@@ -7,7 +7,7 @@ registerHooks({resolve(specifier,context,nextResolve){
   if(context.parentURL?.includes("/assets/scripts/")&&specifier.startsWith(".")&&!specifier.endsWith(".ts"))return nextResolve(`${specifier}.ts`,context);
   return nextResolve(specifier,context);
 }});
-const {CANTEEN_SPEC:spec,CANTEEN_BOUNDS:bounds,CANTEEN_SHOP:shop,CANTEEN_SHAPES:shapes,CANTEEN_STAIRS:stairs,
+const {CANTEEN_BASE_HEIGHT:base,CANTEEN_ENTRANCE_SPEC:entrySpec,CANTEEN_EXTERIOR_DOORS:exteriorDoors,CANTEEN_WRAP_ENTRANCES:wrapDoors,CANTEEN_ENTRANCE_STEPS:entrySteps,CANTEEN_SPEC:spec,CANTEEN_BOUNDS:bounds,CANTEEN_SHOP:shop,CANTEEN_SHAPES:shapes,CANTEEN_STAIRS:stairs,
   CANTEEN_DOORS:doors,CANTEEN_MAP_POINTS:points,CANTEEN_UPPER_FLOOR:upper,CANTEEN_TABLES:tables,CANTEEN_BOOTHS:booths,CANTEEN_BOOTH_ROWS:rows,CANTEEN_SERVING_WINDOWS:windows,
   CANTEEN_TEACHER:teacher,CANTEEN_TEACHER_TABLES:teacherTables,CANTEEN_TEACHER_COUNTER:teacherCounter,
   CANTEEN_HOT_WATER_BAYS:hotWater,CANTEEN_A_PLANTER:aPlanter,CANTEEN_A_PLANTER_NORTH:aPlanterNorth,CANTEEN_THERMOS_RACK:thermosRack,
@@ -20,6 +20,13 @@ const {createMapDestinations,MAP_BODY_OFFSET_M,isWithinMapWorld}=await import(".
 const {createCourtLayout}=await import("../assets/scripts/world/CourtLayout.ts");
 const near=(a:number,b:number)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`);
 const overlap=(a:typeof bounds,b:typeof bounds)=>a.west<b.east-1e-7&&a.east>b.west+1e-7&&a.north<b.south-1e-7&&a.south>b.north+1e-7;
+function entranceHeight(d:typeof doors[number],t:number):number{
+  if(!exteriorDoors.includes(d)||t>=0)return base+d.floor*4.2;
+  const distance=-t;
+  if(distance<=entrySpec.landingDepth)return base;
+  const step=entrySpec.steps-Math.floor((distance-entrySpec.landingDepth)/entrySpec.tread);
+  return Math.max(0,step)*entrySpec.riser;
+}
 function blocked(x:number,z:number,y:number,r=.31,height=1.8){return shapes.filter(s=>s.collision&&s.kind==="box"&&
   s.position[1]+s.size[1]/2>y+.3&&s.position[1]-s.size[1]/2<y+height&&
   Math.abs(x-s.position[0])<s.size[0]/2+r&&Math.abs(z-s.position[2])<s.size[2]/2+r);}
@@ -29,8 +36,51 @@ test("canteen has two complete storeys east of A, without duplicate campus groun
   for(const b of buildings)assert.ok(!overlap(bounds,b),`overlaps ${b.id}`);
   for(const r of infill)assert.ok(!overlap(bounds,r),"coplanar infill under the canteen");
   for(const x of [4,12,18,26,46,65])for(const z of [9,20,30,43,51])for(const y of [0,4.2])
-    assert.ok(shapes.some(s=>s.name.startsWith("CanteenSlab")&&Math.abs(s.position[1]+s.size[1]/2-y)<1e-8&&
+    assert.ok(shapes.some(s=>s.name.startsWith("CanteenSlab")&&Math.abs(s.position[1]+s.size[1]/2-(base+y))<1e-8&&
       Math.abs(x-s.position[0])<=s.size[0]/2&&Math.abs(z-s.position[2])<=s.size[2]/2),`no slab ${x},${y},${z}`);
+});
+test("all nine exterior entrances have three solid steps meeting a raised ground floor",()=>{
+  near(base,.45);assert.equal(exteriorDoors.length,9);assert.equal(entrySteps.length,27);
+  assert.ok(!exteriorDoors.some(d=>d.id.startsWith('service-')||d.id==='teacher-kitchen'));
+  for(const d of exteriorDoors){
+    near(d.baseY!,base);
+    const steps=entrySteps.filter(s=>s.doorId===d.id);
+    for(const [i,step]of steps.entries()){
+      near(step.top,(i+1)*.15);
+      const shape=shapes.find(s=>s.name===`EntranceStep-${d.id}-${i}`)!;
+      assert.ok(shape.collision&&shape.visual);near(shape.position[1]-shape.size[1]/2,0);
+      near(shape.position[1]+shape.size[1]/2,step.top);
+      const b=step.bounds;assert.equal(step.wrap,wrapDoors.includes(d));
+      near(d.axis==='x'?b.east-b.west:b.south-b.north,d.width+.8+(step.wrap?2*(2-i)*entrySpec.tread:0));
+      near(d.axis==='x'?b.south-b.north:b.east-b.west,step.wrap?entrySpec.landingDepth+(3-i)*entrySpec.tread+.1:entrySpec.tread);
+      const x=(b.west+b.east)/2,z=(b.north+b.south)/2;
+      for(const plant of shapes.filter(s=>s.collision&&/^(HotWater|ThermosRack|AEastPlanter)/.test(s.name)))
+        assert.ok(Math.abs(x-plant.position[0])>=shape.size[0]/2+plant.size[0]/2||Math.abs(z-plant.position[2])>=shape.size[2]/2+plant.size[2]/2,`${d.id} overlaps outdoor fixture`);
+    }
+    const landing=shapes.find(s=>s.name===`EntranceLanding-${d.id}`||s.name===`EntranceStep-${d.id}-2`)!;
+    near(landing.position[1]+landing.size[1]/2,base);
+  }
+  for(const p of points.filter(p=>['hall0','shop-inside','teacher-hall','staff0'].includes(p.id)))near(p.y,base);
+  for(const p of points.filter(p=>['south','north','east','shop-outside','teacher-outside','hot-water','thermos-rack'].includes(p.id)))near(p.y,0);
+});
+test("only the five public entrances have continuous front and side treads",()=>{
+  assert.deepEqual(wrapDoors.map(d=>d.id),['north','south','east','shop','teacher']);
+  for(const d of wrapDoors){
+    const steps=entrySteps.filter(s=>s.doorId===d.id);
+    for(let i=0;i<2;i++){
+      const outer=steps[i].bounds,inner=steps[i+1].bounds;
+      near(d.axis==='x'?inner.west-outer.west:inner.north-outer.north,entrySpec.tread);
+      near(d.axis==='x'?outer.east-inner.east:outer.south-inner.south,entrySpec.tread);
+      near(d.axis==='x'?outer.south-outer.north-inner.south+inner.north:outer.east-outer.west-inner.east+inner.west,entrySpec.tread);
+    }
+    for(const side of [-1,1])for(let i=0;i<3;i++){
+      const offset=side*(d.width/2+entrySpec.widthMargin+(1.5-i)*entrySpec.tread);
+      const x=d.x-d.inward[0]*.45+(d.axis==='x'?offset:0),z=d.z-d.inward[2]*.45+(d.axis==='z'?offset:0);
+      const support=steps.filter(s=>x>=s.bounds.west&&x<=s.bounds.east&&z>=s.bounds.north&&z<=s.bounds.south);
+      near(Math.max(...support.map(s=>s.top)),(i+1)*entrySpec.riser);
+    }
+  }
+  assert.ok(entrySteps.filter(s=>s.doorId.startsWith('staff-')).every(s=>!s.wrap));
 });
 test("four wide gentle return stairs hug north/south walls and preserve clear upper wells",()=>{
   assert.equal(stairs.length,4);
@@ -40,7 +90,7 @@ test("four wide gentle return stairs hug north/south walls and preserve clear up
     assert.ok(s.westSide?s.innerX>s.outerX:s.innerX<s.outerX);
     for(const flight of ["out","return"]){
       const steps=shapes.filter(p=>p.name.startsWith(`Step-${s.id}-${flight}-`));assert.equal(steps.length,14);
-      steps.forEach((p,i)=>near(p.position[1]+p.size[1]/2,(flight==="out"?0:2.1)+(i+1)*.15));
+      steps.forEach((p,i)=>near(p.position[1]+p.size[1]/2,base+(flight==="out"?0:2.1)+(i+1)*.15));
       near(steps[0].size[2],2.8);assert.ok(steps[0].size[0]>.45);
     }
     for(const r of upper)assert.ok(!overlap(r,s.hole),"upper floor caps a stair well");
@@ -53,9 +103,9 @@ test("all upper well outer edges are guarded and half landings close the centre 
   for(const s of stairs){
     const g=shapes.find(p=>p.name===`UpperOuter-${s.id}-collision`)!;
     assert.ok(g&&g.kind==="barrier");near(g.a![0],s.westSide?s.hole.west:s.hole.east);near(g.b![0],g.a![0]);
-    near(g.a![1],4.2);near(g.b![1],4.2);near(g.a![2],s.north);near(g.b![2],s.south);
+    near(g.a![1],base+4.2);near(g.b![1],base+4.2);near(g.a![2],s.north);near(g.b![2],s.south);
     assert.ok(g.guardHeight!>=1.1);
-    const half=shapes.find(p=>p.name===`HalfMiddle-${s.id}-collision`)!;assert.ok(half);near(half.a![1],2.1);near(half.b![1],2.1);
+    const half=shapes.find(p=>p.name===`HalfMiddle-${s.id}-collision`)!;assert.ok(half);near(half.a![1],base+2.1);near(half.b![1],base+2.1);
   }
   assert.ok(spec.guardInfillSpacing<=.18);
   for(const g of shapes.filter(p=>p.kind==="barrier")){
@@ -85,7 +135,7 @@ test("enclosures retain closed ends and tops with an uninterrupted middle servin
     Math.abs(x-s.position[0])<=s.size[0]/2+1e-7&&Math.abs(y-s.position[1])<=s.size[1]/2+1e-7&&Math.abs(z-s.position[2])<=s.size[2]/2+1e-7);
   for(const win of windows){
     const row=rows[win.id],lo=win.axis==="z"?row.north:row.west,hi=win.axis==="z"?row.south:row.east;
-    const p=(at:number,height:number)=>win.axis==="z"?[win.coord,win.floor*4.2+height,at]:[at,win.floor*4.2+height,win.coord];
+    const p=(at:number,height:number)=>win.axis==="z"?[win.coord,base+win.floor*4.2+height,at]:[at,base+win.floor*4.2+height,win.coord];
     near(win.width,hi-lo-.12);
     for(let at=lo+.07;at<hi-.07;at+=.25)
       assert.equal(contains(...p(at,(win.bottom+win.top)/2) as [number,number,number]),false,`row ${win.id} middle blocked at ${at}`);
@@ -103,7 +153,7 @@ test("all doors have clear approaches and separate shop/teacher south entrances"
   assert.equal(doors.filter(d=>d.id.startsWith("staff-")).length,4);
   assert.ok(doors.filter(d=>!d.id.startsWith("service-")).every(d=>d.floor===0));
   for(const d of doors)for(let t=-2.4;t<=2.4;t+=.1)
-    assert.equal(blocked(d.x+d.inward[0]*t,d.z+d.inward[2]*t,d.floor*4.2,.45,2.15).length,0,`blocked ${d.id} at ${t}`);
+    assert.equal(blocked(d.x+d.inward[0]*t,d.z+d.inward[2]*t,entranceHeight(d,t),.45,2.15).length,0,`blocked ${d.id} at ${t}`);
   // Fully open service leaves must leave the staff's longitudinal aisle clear.
   for(const d of doors.filter(d=>d.id.startsWith("service-")))
     assert.ok(d.x-d.width/(d.double?2:1)-18.4>.31+.07,"open service leaf blocks the staff aisle");
@@ -118,9 +168,9 @@ test("table seating, serving counters and wash stands leave continuous cross and
     assert.ok(shapes.some(s=>s.material===material));
   assert.ok(booths.some(b=>b.floor===1&&b.side==="north"));assert.ok(booths.some(b=>b.floor===1&&b.side==="south"));
   for(const y of [0,4.2]){
-    for(let z=8;z<=52;z+=.15)assert.equal(blocked(46,z,y).length,0,`central aisle ${y},${z}`);
-    for(let x=25;x<=66.5;x+=.15)assert.equal(blocked(x,30,y).length,0,`cross aisle ${x},${y}`);
-    for(let z=10;z<=50;z+=.15)assert.equal(blocked(66.5,z,y).length,0,`wash aisle ${y},${z}`);
+    for(let z=8;z<=52;z+=.15)assert.equal(blocked(46,z,base+y).length,0,`central aisle ${y},${z}`);
+    for(let x=25;x<=66.5;x+=.15)assert.equal(blocked(x,30,base+y).length,0,`cross aisle ${x},${y}`);
+    for(let z=10;z<=50;z+=.15)assert.equal(blocked(66.5,z,base+y).length,0,`wash aisle ${y},${z}`);
   }
 });
 test("all new map landings have clear capsules and actual ground, retaining old destination numbers",()=>{
@@ -175,10 +225,10 @@ test("teacher dining reuses the southern footprint without changing stairs or se
   assert.ok(shopDoor.x<teacherDoor.x&&teacherDoor.x<studentDoor.x);assert.equal(teacherDoor.floor,0);assert.equal(teacherDoor.z,60);
   assert.ok(teacherTables.length>=12&&teacherTables.every(t=>t.floor===0&&t.x>teacher.diningWest&&t.x<teacher.east&&t.z>teacher.north&&t.z<shop.north-2));
   assert.ok(teacherCounter.east===teacher.diningWest&&teacherCounter.north>teacher.north);
-  for(const t of teacherTables)assert.equal(blocked(t.x+1.55,t.z,0).filter(s=>!s.name.startsWith('Table-')).length,0);
-  for(let z=36;z<=62;z+=.1)assert.equal(blocked(teacherDoor.x,z,0).length,0,`teacher entrance aisle ${z}`);
+  for(const t of teacherTables)assert.equal(blocked(t.x+1.55,t.z,base).filter(s=>!s.name.startsWith('Table-')).length,0);
+  for(let z=36;z<=62;z+=.1)assert.equal(blocked(teacherDoor.x,z,entranceHeight(teacherDoor,60-z)).length,0,`teacher entrance aisle ${z}`);
   for(const row of rows.filter(r=>r.floor===0))assert.ok(row.south<teacher.north);
-  for(const s of shapes.filter(s=>/^Teacher/.test(s.name)))assert.ok(s.position[1]+s.size[1]/2<=4.2+1e-7);
+  for(const s of shapes.filter(s=>/^Teacher/.test(s.name)))assert.ok(s.position[1]+s.size[1]/2<=base+4.2+1e-7);
 });
 test("facade hot-water fixtures have visible taps and retain all west staff door approaches",()=>{
   assert.ok(hotWater.length>=2);assert.ok(shapes.filter(s=>s.name.startsWith('HotWater-nozzle-')).length>=8);

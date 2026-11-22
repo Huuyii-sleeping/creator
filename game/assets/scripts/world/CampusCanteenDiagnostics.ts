@@ -2,7 +2,7 @@ import {_decorator,CapsuleCharacterController,Component,find,geometry,PhysicsSys
 import {PlayerController} from "../player/PlayerController";
 import {ThirdPersonCamera} from "../player/ThirdPersonCamera";
 import {CampusCanteenBuilder} from "./CampusCanteenBuilder";
-import {CANTEEN_DOORS,CANTEEN_MAP_POINTS,CANTEEN_STAIRS,CANTEEN_BOOTHS,CANTEEN_BOOTH_ROWS,CANTEEN_SERVING_WINDOWS,CANTEEN_SPEC,CANTEEN_A_PLANTER,CANTEEN_A_PLANTER_NORTH,CANTEEN_THERMOS_RACK,canteenWorld,canteenLocal} from "./CampusCanteenLayout";
+import {CANTEEN_BASE_HEIGHT,CANTEEN_EXTERIOR_DOORS,CANTEEN_WRAP_ENTRANCES,CANTEEN_ENTRANCE_SPEC,CANTEEN_DOORS,CANTEEN_MAP_POINTS,CANTEEN_STAIRS,CANTEEN_BOOTHS,CANTEEN_BOOTH_ROWS,CANTEEN_SERVING_WINDOWS,CANTEEN_SPEC,CANTEEN_A_PLANTER,CANTEEN_A_PLANTER_NORTH,CANTEEN_THERMOS_RACK,canteenWorld,canteenLocal} from "./CampusCanteenLayout";
 import {CANTEEN_EAST_DOORS,CANTEEN_EAST_MAP_POINTS,CANTEEN_EAST_PATHS,CANTEEN_EAST_WINDOWS} from "./CampusCanteenEastLayout";
 const {ccclass}=_decorator;
 interface Waypoint {x:number;y:number;z:number;}
@@ -43,9 +43,13 @@ export class CampusCanteenDiagnostics extends Component {
     }
     this.scenarios.push({name:"east-road-forward",points:[{x:-38,y:0,z:-150},{x:13,y:0,z:-150}]},
       {name:"east-road-return",points:[{x:13,y:0,z:-150},{x:-38,y:0,z:-150}]},
+      {name:"east-planter-side-passage",points:[{x:-35,y:0,z:-178},{x:-35,y:0,z:-121}]},
       {name:"east-garden-north-entry",points:[{x:-25,y:0,z:-150},{x:-25,y:0,z:-141}]},
-      {name:"east-garden-west-entry",points:[{x:-39,y:0,z:-129.45},{x:-31,y:0,z:-129.45}]},
+      {name:"east-garden-west-entry",points:[{x:-35,y:0,z:-129.45},{x:-31,y:0,z:-129.45}]},
       {name:"east-garden-south-entry",points:[{x:-25,y:0,z:-117},{x:-25,y:0,z:-120}]});
+    for(const z of [-151.5,-148.5])this.scenarios.push(
+      {name:`east-planter-door-clearance-${z}-out`,points:[{x:-40.4,y:CANTEEN_BASE_HEIGHT,z},{x:-33,y:0,z}]},
+      {name:`east-planter-door-clearance-${z}-back`,points:[{x:-33,y:0,z},{x:-40.4,y:CANTEEN_BASE_HEIGHT,z}]});
     this.publish();
     this.scheduleOnce(()=>{
       const physics=PhysicsSystem.instance;
@@ -65,9 +69,12 @@ export class CampusCanteenDiagnostics extends Component {
   }
   public begin():void {
     this.prepare("CampusCanteenRoot");
-    const local=(x:number,z:number,y=0):Waypoint=>canteenWorld(x,z,y);
+    const local=(x:number,z:number,y=0):Waypoint=>canteenWorld(x,z,y+CANTEEN_BASE_HEIGHT);
+    const ground=(x:number,z:number):Waypoint=>canteenWorld(x,z);
     for(const d of CANTEEN_DOORS){
-      const p=(sign:number)=>local(d.x+d.inward[0]*sign*2.4,d.z+d.inward[2]*sign*2.4,d.floor*4.2);
+      const exterior=CANTEEN_EXTERIOR_DOORS.some(door=>door===d),distance=exterior?3:2.4;
+      const p=(sign:number)=>canteenWorld(d.x+d.inward[0]*sign*distance,d.z+d.inward[2]*sign*distance,
+        sign<0&&exterior?0:CANTEEN_BASE_HEIGHT+d.floor*4.2);
       this.scenarios.push({name:`door-${d.id}-closed-blocks`,door:d.id,open:false,blocked:true,points:[p(-1),p(1)]},
         {name:`door-${d.id}-open-in`,door:d.id,open:true,points:[p(-1),p(1)]},
         {name:`door-${d.id}-open-out`,door:d.id,open:true,points:[p(1),p(-1)]});
@@ -92,14 +99,39 @@ export class CampusCanteenDiagnostics extends Component {
         {name:`floor-${y}-continuous-counter-aisle`,points:[local(24.1,y?3.5:11,y),local(24.1,y?51.5:31.5,y)]});
     }
     const eastWalk=canteenLocal(CANTEEN_A_PLANTER_NORTH.east+1.2,CANTEEN_A_PLANTER.north-2),southEnd=canteenLocal(CANTEEN_A_PLANTER_NORTH.east+1.2,CANTEEN_A_PLANTER.south+1.5);
-    this.scenarios.push({name:"teacher-south-entry-aisle",door:"teacher",open:true,points:[local(25.9,62),local(25.9,36)]},
+    this.scenarios.push({name:"teacher-south-entry-aisle",door:"teacher",open:true,points:[ground(25.9,63),local(25.9,36)]},
       {name:"teacher-counter-cross-aisle",points:[local(25.9,44),local(8.1,44)]},
-      {name:"hot-water-west-facade-walk",points:[local(-2,33),local(-2,58)]},
-      {name:"a-east-planter-thermos-walk",points:[local(eastWalk.x,eastWalk.z),local(southEnd.x,southEnd.z)]},
-      {name:"a-east-planter-thermos-return",points:[local(southEnd.x,southEnd.z),local(eastWalk.x,eastWalk.z)]},
-      {name:"a-east-planter-north-end-access",points:[local(canteenLocal(CANTEEN_A_PLANTER.west+1,CANTEEN_A_PLANTER.north-1).x,eastWalk.z),local(eastWalk.x,eastWalk.z)]},
-      {name:"a-east-planter-south-end-access",points:[local(canteenLocal(CANTEEN_A_PLANTER.west+1,CANTEEN_A_PLANTER.south+1.5).x,southEnd.z),local(southEnd.x,southEnd.z)]});
+      {name:"hot-water-west-facade-walk",points:[ground(-3.1,33),ground(-3.1,58)]},
+      {name:"a-east-planter-thermos-walk",points:[ground(eastWalk.x,eastWalk.z),ground(southEnd.x,southEnd.z)]},
+      {name:"a-east-planter-thermos-return",points:[ground(southEnd.x,southEnd.z),ground(eastWalk.x,eastWalk.z)]},
+      {name:"a-east-planter-north-end-access",points:[ground(canteenLocal(CANTEEN_A_PLANTER.west+1,CANTEEN_A_PLANTER.north-1).x,eastWalk.z),ground(eastWalk.x,eastWalk.z)]},
+      {name:"a-east-planter-south-end-access",points:[ground(canteenLocal(CANTEEN_A_PLANTER.west+1,CANTEEN_A_PLANTER.south+1.5).x,southEnd.z),ground(southEnd.x,southEnd.z)]});
+    // Pause on each tread in both directions, including both sides of every entrance.
+    for(const d of CANTEEN_EXTERIOR_DOORS)for(const side of [-1,1]){
+      const offset=side*(d.width/2-.5),x=d.x+(d.axis==="x"?offset:0),z=d.z+(d.axis==="z"?offset:0);
+      const points=[ground(x-d.inward[0]*3,z-d.inward[2]*3)];
+      for(let i=0;i<CANTEEN_ENTRANCE_SPEC.steps;i++){
+        const distance=CANTEEN_ENTRANCE_SPEC.landingDepth+(CANTEEN_ENTRANCE_SPEC.steps-i-.5)*CANTEEN_ENTRANCE_SPEC.tread;
+        points.push(canteenWorld(x-d.inward[0]*distance,z-d.inward[2]*distance,(i+1)*CANTEEN_ENTRANCE_SPEC.riser));
+      }
+      points.push(local(x-d.inward[0]*.3,z-d.inward[2]*.3),local(x+d.inward[0]*1.2,z+d.inward[2]*1.2));
+      this.scenarios.push({name:`entrance-${d.id}-${side}-up`,door:d.id,open:true,points},
+        {name:`entrance-${d.id}-${side}-down`,door:d.id,open:true,points:[...points].reverse()});
+    }
+    for(const d of CANTEEN_WRAP_ENTRANCES)for(const side of [-1,1]){
+      const spec=CANTEEN_ENTRANCE_SPEC,half=d.width/2+spec.widthMargin;
+      const at=(offset:number,y:number):Waypoint=>canteenWorld(
+        d.x-d.inward[0]*.85+(d.axis==="x"?side*offset:0),
+        d.z-d.inward[2]*.85+(d.axis==="z"?side*offset:0),y);
+      const points=[at(half+(spec.steps-1)*spec.tread+.8,0)];
+      for(let i=0;i<spec.steps;i++)points.push(at(half+(spec.steps-i-1.5)*spec.tread,(i+1)*spec.riser));
+      points.push(at(0,CANTEEN_BASE_HEIGHT),local(d.x+d.inward[0]*1.2,d.z+d.inward[2]*1.2));
+      this.scenarios.push({name:`wrap-${d.id}-${side}-up`,door:d.id,open:true,points},
+        {name:`wrap-${d.id}-${side}-down`,door:d.id,open:true,points:[...points].reverse()});
+    }
     const subset=new URLSearchParams(window.location.search).get("subset");
+    if(subset==="wrap")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("wrap-")||CANTEEN_WRAP_ENTRANCES.some(d=>s.name.startsWith(`door-${d.id}-`)));
+    if(subset==="entrances")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("entrance-")||s.name.startsWith("door-"));
     if(subset==="stairs")this.scenarios=this.scenarios.filter(s=>s.name.includes("stairs"));
     if(subset==="doors")this.scenarios=this.scenarios.filter(s=>s.door);
     if(subset==="service")this.scenarios=this.scenarios.filter(s=>s.door?.startsWith("service-")||s.name.includes("staff-open-divisions"));
@@ -119,7 +151,7 @@ export class CampusCanteenDiagnostics extends Component {
         this.results.push({name:`jump-${p.id}`,passed:this.motor.teleportTo({...w,y:w.y+.98,yawDeg:p.yaw})});
       }
       for(const win of CANTEEN_SERVING_WINDOWS){
-        const point=(at:number,h:number)=>canteenWorld(win.axis==="z"?win.coord:at,win.axis==="z"?at:win.coord,win.floor*4.2+h);
+        const point=(at:number,h:number)=>canteenWorld(win.axis==="z"?win.coord:at,win.axis==="z"?at:win.coord,CANTEEN_BASE_HEIGHT+win.floor*4.2+h);
         const probe=(name:string,at:number,h:number,expect:boolean):void=>{
           const p=point(at,h),n=win.normal;
           const hit=physics.raycastClosest(new geometry.Ray(p.x+n[0]*.18,p.y,p.z+n[2]*.18,-n[0],0,-n[2]),1,.36,false);
@@ -136,7 +168,7 @@ export class CampusCanteenDiagnostics extends Component {
         const p=point(win.at,CANTEEN_SPEC.boothHeight+.3);
         // Sample inward of the fascia, on the solid canopy rather than its front edge.
         const hit=physics.raycastClosest(new geometry.Ray(p.x-win.normal[0]*.3,p.y,p.z-win.normal[2]*.3,0,-1,0),1,.5,false);
-        this.results.push({name:`row-${win.id}-canopy-enclosed`,passed:hit&&Math.abs(physics.raycastClosestResult.hitPoint.y-(win.floor*4.2+CANTEEN_SPEC.boothHeight+.04))<.025});
+        this.results.push({name:`row-${win.id}-canopy-enclosed`,passed:hit&&Math.abs(physics.raycastClosestResult.hitPoint.y-(CANTEEN_BASE_HEIGHT+win.floor*4.2+CANTEEN_SPEC.boothHeight+.04))<.025});
       }
       this.next();
     },1.2);

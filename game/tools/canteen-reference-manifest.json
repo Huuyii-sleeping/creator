@@ -1,12 +1,21 @@
 {
-  "source": "User-approved cafeteria plans 2026-11-04; original generated geometry; Noto Sans SC OFL converted label outlines",
-  "glbBytes": 26359800,
-  "sha256": "888ba1291da0dd879635040c8ddc75b35dc3e1e8d55e02461c231bef49675c9f",
+  "source": "User-approved cafeteria plans 2026-11-04; raised ground floor and three steps at all exterior entrances, five public entrances with three-sided wraparound steps 2026-11-10; original geometry; Noto Sans SC OFL label outlines",
+  "glbBytes": 26415352,
+  "sha256": "ec3b6e7885aa90c7a94e33f2de62e7848089b5b5ec87abd0756ab16d3958a04f",
   "batches": 52,
-  "triangles": 382200,
+  "triangles": 383076,
   "maxBatchVertices": 50000,
-  "layoutSha256": "8503a533680d7059708c75dd344a20deb95ebbc2b4de638d3fc104cd3db5356a",
+  "layoutSha256": "7459b0312d7aea40afa9386aca316e571601181fd9dcb6955f4b6bdb7bb79790",
+  "baseHeight": 0.44999999999999996,
+  "entranceSpec": {
+    "steps": 3,
+    "riser": 0.15,
+    "tread": 0.55,
+    "landingDepth": 0.65,
+    "widthMargin": 0.4
+  },
   "estimates": [
+    "0.15m exterior risers and 0.55m treads",
     "70x60m footprint",
     "4.2m floor height",
     "14 risers per half floor",

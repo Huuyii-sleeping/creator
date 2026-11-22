@@ -1,7 +1,7 @@
 import {type CanteenBatch,createCanteenBatches} from "./CampusCanteenGeometry";
 import {type CanteenShape} from "./CampusCanteenLayout";
 import {groundSurfaceMeshData} from "./GroundSurfaceGeometry";
-import {CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,CANTEEN_EAST_SPEC,CANTEEN_EAST_SHAPES,CANTEEN_EAST_PLANTS,canteenEastPathDistance} from "./CampusCanteenEastLayout";
+import {CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,CANTEEN_EAST_SPEC,CANTEEN_EAST_SHAPES,CANTEEN_EAST_PLANTS,CANTEEN_EAST_STRIP_PLANTS,canteenEastPathDistance} from "./CampusCanteenEastLayout";
 
 const empty=(name:string,material:string):CanteenBatch=>({name,material,floor:0,positions:[],normals:[],uvs:[],indices:[]});
 interface SurfaceVertex {x:number;z:number;value:number;}
@@ -54,6 +54,11 @@ export function createCanteenEastBatches():CanteenBatch[]{
       foliage.push({name:`East-Garden-leaves-${i}-${lobe}`,kind:"sphere",position:[p.x+Math.cos(angle)*offset,p.height*(lobe?.6:.7),p.z+Math.sin(angle)*offset],
         size:[p.radius*(lobe?1.3:1.5),p.height*(lobe?.65:.6),p.radius*(lobe?1.3:1.5)],material:p.edge?"planterGreen":lobe===1?"seatGreen":"leaf",floor:0,collision:false,visual:true});
     }
+  }
+  for(const [i,p]of CANTEEN_EAST_STRIP_PLANTS.entries()){
+    const bottom=.3,height=p.height-bottom;
+    foliage.push({name:`East-StripPlanter-leaves-${i}`,kind:"sphere",position:[p.x,bottom+height/2,p.z],
+      size:[p.radius*2,height,p.radius*2],material:i%5===0?"leaf":"planterGreen",floor:0,collision:false,visual:true});
   }
   // Faceted foliage may split normals further during GLB export; leave capacity for those vertices.
   const batches=createCanteenBatches([...CANTEEN_EAST_SHAPES,...foliage],false,32000);

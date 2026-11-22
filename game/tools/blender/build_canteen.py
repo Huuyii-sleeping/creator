@@ -37,18 +37,19 @@ def main():
         ('老师食堂',data['teacher']['doorX'],3.05,60.13,.43,0),('热水',-1.18,2.25,44.5,.42,-math.pi/2)]:
         curve=bpy.data.curves.new(word,'FONT');curve.body=word;curve.font=font;curve.size=size;curve.align_x='CENTER';curve.align_y='CENTER';curve.extrude=.006;curve.resolution_u=2
         obj=bpy.data.objects.new('CanteenSign-'+word,curve);bpy.context.collection.objects.link(obj);obj.parent=root
-        obj.location=shared.cocos_point(x,y,z);obj.rotation_euler=(math.pi/2,0,angle);curve.materials.append(mats['frame'])
+        obj.location=shared.cocos_point(x,y+(0 if word=='热水' else data['baseHeight']),z);obj.rotation_euler=(math.pi/2,0,angle);curve.materials.append(mats['frame'])
         bpy.context.view_layer.objects.active=obj;obj.select_set(True);bpy.ops.object.convert(target='MESH');obj.select_set(False)
     bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'CampusCanteen.blend'))
     # These materials have no textures or normal maps; omit unused UV/tangent data.
     bpy.ops.export_scene.gltf(filepath=str(GLB),export_format='GLB',export_apply=True,
         export_cameras=False,export_lights=False,export_texcoords=False,export_normals=True,
         export_tangents=False,export_materials='EXPORT',export_yup=True)
-    manifest={'source':'User-approved cafeteria plans 2026-11-04; original generated geometry; Noto Sans SC OFL converted label outlines',
+    manifest={'source':'User-approved cafeteria plans 2026-11-04; raised ground floor and three steps at all exterior entrances, five public entrances with three-sided wraparound steps 2026-11-10; original geometry; Noto Sans SC OFL label outlines',
         'glbBytes':GLB.stat().st_size,'sha256':hashlib.sha256(GLB.read_bytes()).hexdigest(),'batches':len(data['meshes']),
         'triangles':sum(len(m['indices'])//3 for m in data['meshes']),'maxBatchVertices':max(len(m['positions'])//3 for m in data['meshes']),
         'layoutSha256':hashlib.sha256((ROOT/'assets/scripts/world/CampusCanteenLayout.ts').read_bytes()).hexdigest(),
-        'estimates':['70x60m footprint','4.2m floor height','14 risers per half floor','table and counter counts','staff-area equipment']}
+        'baseHeight':data['baseHeight'],'entranceSpec':data['entranceSpec'],
+        'estimates':['0.15m exterior risers and 0.55m treads','70x60m footprint','4.2m floor height','14 risers per half floor','table and counter counts','staff-area equipment']}
     (ROOT/'tools/canteen-reference-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(manifest))
 if __name__=='__main__':main()

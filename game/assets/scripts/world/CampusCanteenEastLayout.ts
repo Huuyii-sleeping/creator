@@ -1,12 +1,21 @@
 import {type Bounds2D} from "./CourtLayout";
-import {type CanteenDoor,type CanteenShape,type P3,type CanteenMaterial} from "./CampusCanteenLayout";
+import {CANTEEN_BOUNDS,type CanteenDoor,type CanteenShape,type P3,type CanteenMaterial} from "./CampusCanteenLayout";
+import {PHYSICAL_DIMENSIONS} from "./PhysicalDimensions";
 
 // Approved east-side plan. Sizes and the boiler building's exterior are estimates.
 export const CANTEEN_EAST_SPEC={buildingHeight:4.8,wall:.18,pathWidth:1.7,edgePlantTop:1.55,innerPlantTop:.68,groundGrid:.3};
 export const CANTEEN_EAST_BOILER:Bounds2D={west:-31,east:-19,north:-179,south:-160};
 export const CANTEEN_EAST_GARDEN:Bounds2D={west:CANTEEN_EAST_BOILER.west,east:CANTEEN_EAST_BOILER.east,north:-141,south:-120};
-export const CANTEEN_EAST_ROAD:Bounds2D={west:-41,east:17,north:-156,south:-144};
-export const CANTEEN_EAST_BOUNDS:Bounds2D={west:-41,east:17,north:-181.5,south:-117};
+export const CANTEEN_EAST_ROAD:Bounds2D={west:-41,east:-17.5,north:-156,south:-144};
+export const CANTEEN_EAST_BOUNDS:Bounds2D={west:-41,east:-17.5,north:-181.5,south:-117};
+// User-marked strip outside the canteen east wall. Keep the full road and door approach open.
+export const CANTEEN_EAST_PLANTER_SPEC={width:3.2,wallHeight:.3,wallThickness:.1,plantTop:PHYSICAL_DIMENSIONS.playerHeightM,roadClearance:.5};
+export const CANTEEN_EAST_PLANTERS:Bounds2D[]=[
+  {west:CANTEEN_BOUNDS.east+.4,east:CANTEEN_BOUNDS.east+.4+CANTEEN_EAST_PLANTER_SPEC.width,
+    north:CANTEEN_BOUNDS.north,south:CANTEEN_EAST_ROAD.north-CANTEEN_EAST_PLANTER_SPEC.roadClearance},
+  {west:CANTEEN_BOUNDS.east+.4,east:CANTEEN_BOUNDS.east+.4+CANTEEN_EAST_PLANTER_SPEC.width,
+    north:CANTEEN_EAST_ROAD.south+CANTEEN_EAST_PLANTER_SPEC.roadClearance,south:CANTEEN_BOUNDS.south},
+];
 export type EastPoint=[number,number];
 type Curve=[EastPoint,EastPoint,EastPoint,EastPoint];
 const mainCurves:Curve[]=[[[.5,0],[.5,.12],[.24,.1],[.24,.24]],[[.24,.24],[.24,.35],[.73,.35],[.73,.5]],
@@ -46,6 +55,14 @@ for(let i=0,z=garden.north+.6;z<garden.south-.6;z+=.85,i++)for(const x of [garde
 for(let i=0,x=garden.west+1.4;x<garden.east-1.2;x+=.85,i++)for(const z of [garden.north+.6,garden.south-.6])addPlant(x,z,true,i+(z===garden.north+.6?200:300));
 for(let row=0,z=garden.north+2;z<garden.south-1.8;z+=1.25,row++)for(let col=0,x=garden.west+2;x<garden.east-1.8;x+=1.2,col++)
   addPlant(x+Math.sin(row*3+col)*.16,z+Math.cos(row+col*2)*.16,false,400+row*11+col);
+export const CANTEEN_EAST_STRIP_PLANTS:EastPlant[]=[];
+for(const [section,bed]of CANTEEN_EAST_PLANTERS.entries()){
+  const rows=Math.ceil((bed.south-bed.north-1.3)/.8);
+  for(let row=0;row<=rows;row++)for(let col=0;col<3;col++)CANTEEN_EAST_STRIP_PLANTS.push({
+    x:bed.west+.65+col*(CANTEEN_EAST_PLANTER_SPEC.width-1.3)/2,
+    z:bed.north+.65+(bed.south-bed.north-1.3)*row/rows,radius:.46,
+    height:CANTEEN_EAST_PLANTER_SPEC.plantTop,edge:true,seed:1000+section*1000+row*3+col});
+}
 
 export const CANTEEN_EAST_DOORS:CanteenDoor[]=[
   {id:"boiler-north",label:"锅炉房北门",x:-25,z:-179,width:2.4,height:2.7,axis:"x",floor:0,double:true,inward:[0,0,1],openAngle:-90},
@@ -59,6 +76,15 @@ export const CANTEEN_EAST_SHAPES:CanteenShape[]=[];
 const box=(name:string,p:P3,size:P3,material:CanteenMaterial,collision=true,visual=true):void=>{
   if(size.every(s=>s>1e-8))CANTEEN_EAST_SHAPES.push({name,kind:"box",position:p,size,material,floor:0,collision,visual});
 };
+for(const [i,bed]of CANTEEN_EAST_PLANTERS.entries()){
+  const s=CANTEEN_EAST_PLANTER_SPEC,x=(bed.west+bed.east)/2,z=(bed.north+bed.south)/2,depth=bed.south-bed.north;
+  for(const side of [bed.west+s.wallThickness/2,bed.east-s.wallThickness/2])
+    box(`East-StripPlanter-${i}-side-${side}`,[side,s.wallHeight/2,z],[s.wallThickness,s.wallHeight,depth],"planterGreen");
+  for(const end of [bed.north+s.wallThickness/2,bed.south-s.wallThickness/2])
+    box(`East-StripPlanter-${i}-end-${end}`,[x,s.wallHeight/2,end],[s.width,s.wallHeight,s.wallThickness],"planterGreen");
+  box(`East-StripPlanter-${i}-soil`,[x,.23,z],[s.width-.2,.06,depth-.2],"soil",false);
+  box(`East-StripPlanter-${i}-hedge-collision`,[x,s.plantTop/2,z],[s.width-.2,s.plantTop,depth-.2],"leaf",true,false);
+}
 for(const [id,b]of [["BoilerFloor",CANTEEN_EAST_BOILER],["GardenFloor",garden],["RoadGround",CANTEEN_EAST_ROAD]] as const)
   box(`East-${id}`,[(b.west+b.east)/2,-.08,(b.north+b.south)/2],[b.east-b.west,.16,b.south-b.north],"tile",true,id==="BoilerFloor");
 for(const door of CANTEEN_EAST_DOORS){
@@ -90,15 +116,12 @@ for(const door of CANTEEN_EAST_DOORS){
 box("East-Boiler-flat-roof",[-25,4.92,-169.5],[12.5,.24,19.5],"roof");
 for(const x of [-31.1,-18.9])box(`East-Boiler-roof-edge-x-${x}`,[x,5.14,-169.5],[.16,.2,19.5],"trim");
 for(const z of [-179.1,-159.9])box(`East-Boiler-roof-edge-z-${z}`,[-25,5.14,z],[12.5,.2,.16],"trim");
-// Low curbs define the road, with openings toward the boiler room and garden.
-for(const z of [CANTEEN_EAST_ROAD.north,CANTEEN_EAST_ROAD.south])for(const [a,b]of [[-41,-26.5],[-23.5,17]])
-  for(let x=a;x<b;x+=6){const end=Math.min(b,x+6);box(`East-Road-curb-${z}-${x}`,[(x+end)/2,.06,z],[end-x,.12,.22],"counter");}
 for(const [i,p]of CANTEEN_EAST_PLANTS.entries()){
   if(p.edge)box(`East-Garden-hedge-collision-${i}`,[p.x,.58,p.z],[p.radius*1.65,1.16,p.radius*1.65],"leaf",true,false);
 }
 export const CANTEEN_EAST_MAP_POINTS=[
   {id:"road-west",label:"食堂东门 · 宽道路",x:-37,z:-150,y:0,yaw:90},
-  {id:"road-east",label:"食堂东侧 · 宽道路东端",x:10,z:-150,y:0,yaw:270},
+  {id:"road-east",label:"食堂东侧 · 宽道路东端",x:CANTEEN_EAST_ROAD.east-2,z:-150,y:0,yaw:270},
   ...CANTEEN_EAST_DOORS.map(d=>({id:d.id,label:d.label,x:d.x-d.inward[0]*2,z:d.z-d.inward[2]*2,y:0,yaw:d.id.endsWith("north")?180:d.id.endsWith("south")?0:d.id.endsWith("west")?90:270})),
   {id:"boiler-inside",label:"锅炉房 · 室内",x:-25,z:-169.5,y:0,yaw:0},
   ...CANTEEN_EAST_ENTRANCES.map(e=>({id:"garden-"+e.id,label:`小花园 · ${e.id==="north"?"北":e.id==="south"?"南":"西"}入口`,x:e.outside[0],z:e.outside[1],y:0,yaw:e.id==="north"?180:e.id==="south"?0:90})),

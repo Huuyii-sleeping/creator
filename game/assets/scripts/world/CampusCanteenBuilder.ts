@@ -1,6 +1,6 @@
 import {_decorator,Color,Component,EventKeyboard,game,input,Input,KeyCode,Material,Mesh,MeshCollider,MeshRenderer,Node,PointLight,Prefab,instantiate,sys,utils,Vec3} from "cc";
 import {type PlayerController} from "../player/PlayerController";
-import {CANTEEN_DOORS,CANTEEN_ORIGIN,CANTEEN_SHAPES,CANTEEN_SPEC,type CanteenDoor,type CanteenMaterial,type CanteenShape} from "./CampusCanteenLayout";
+import {CANTEEN_BASE_HEIGHT,CANTEEN_DOORS,CANTEEN_ORIGIN,CANTEEN_SHAPES,CANTEEN_SPEC,type CanteenDoor,type CanteenMaterial,type CanteenShape} from "./CampusCanteenLayout";
 import {createCanteenBatches,type CanteenBatch} from "./CampusCanteenGeometry";
 import {type Bounds2D} from "./CourtLayout";
 import {createRuntimeMaterial} from "./RuntimeAssets";
@@ -52,7 +52,7 @@ export class CampusCanteenBuilder extends Component {
       const w=spec.width/(spec.double?2:1);
       for(const sign of spec.double?[1,-1]:[1]){
         const pivot=new Node(`CanteenDoor-${spec.id}-${sign}`);this.node.addChild(pivot);
-        pivot.setPosition(spec.x-(spec.axis==="x"?sign*spec.width/2:0),spec.floor*4.2,spec.z-(spec.axis==="z"?sign*spec.width/2:0));
+        pivot.setPosition(spec.x-(spec.axis==="x"?sign*spec.width/2:0),(spec.baseY??0)+spec.floor*4.2,spec.z-(spec.axis==="z"?sign*spec.width/2:0));
         state.leaves.push({node:pivot,sign});
         const parts:CanteenShape[]=[];
         const b=(name:string,u:number,y:number,width:number,height:number,m:CanteenMaterial):void=>{
@@ -73,7 +73,7 @@ export class CampusCanteenBuilder extends Component {
       }
     }
     const positions:[number,number,number][]=config?[...config.lightPositions]:[];
-    if(!config)for(let f=0;f<2;f++)for(const x of [29,48,64])for(const z of [16,44])positions.push([x,f*4.2+3.5,z]);
+    if(!config)for(let f=0;f<2;f++)for(const x of [29,48,64])for(const z of [16,44])positions.push([x,CANTEEN_BASE_HEIGHT+f*4.2+3.5,z]);
     for(const [x,y,z]of positions){
       const n=new Node(`CanteenLight-${x}-${y}-${z}`);this.node.addChild(n);n.setPosition(x,y,z);
       const light=n.addComponent(PointLight);light.range=23;light.luminousFlux=1400;light.color=new Color(246,241,225);this.lights.push(light);
@@ -93,7 +93,7 @@ export class CampusCanteenBuilder extends Component {
     this.nearest=null;let nearest=Infinity;
     for(const d of this.doors){
       const distance=Math.hypot(p.x-d.spec.x,p.z-d.spec.z),normal=d.spec.axis==="x"?Math.abs(p.z-d.spec.z):Math.abs(p.x-d.spec.x);
-      if(Math.abs(world.y-(d.spec.floor*4.2+.98))<1&&distance<d.spec.width/2+1.5&&normal<2.3&&distance<nearest){this.nearest=d;nearest=distance;}
+      if(Math.abs(world.y-((d.spec.baseY??0)+d.spec.floor*4.2+.98))<1&&distance<d.spec.width/2+1.5&&normal<2.3&&distance<nearest){this.nearest=d;nearest=distance;}
       if(!paused){const next=Math.max(0,Math.min(1,d.progress+(d.open?1:-1)*dt*1.9));if(next!==d.progress){d.progress=next;this.pose(d);}}
     }
     const bounds=this.lightBounds,close=p.x>bounds.west&&p.x<bounds.east&&p.z>bounds.north&&p.z<bounds.south;for(const l of this.lights)l.node.active=close;

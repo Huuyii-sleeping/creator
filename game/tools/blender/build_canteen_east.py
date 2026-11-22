@@ -30,11 +30,12 @@ def main():
     bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'CampusCanteenEast.blend'))
     bpy.ops.export_scene.gltf(filepath=str(GLB),export_format='GLB',export_apply=True,export_cameras=False,export_lights=False,
         export_texcoords=False,export_normals=True,export_tangents=False,export_materials='EXPORT',export_yup=True)
-    manifest={'source':'User-approved local campus plan; original generated boiler-room and garden geometry, 2026-11-04',
+    manifest={'source':'User-approved east-side plan 2026-11-04; east-wall green planters with person-height planting and open door approach; road curbs removed per user correction 2026-11-10',
         'glbBytes':GLB.stat().st_size,'sha256':hashlib.sha256(GLB.read_bytes()).hexdigest(),'batches':len(data['meshes']),
         'triangles':sum(len(b['indices'])//3 for b in data['meshes']),'maxBatchVertices':max(len(b['positions'])//3 for b in data['meshes']),
         'layoutSha256':hashlib.sha256((ROOT/'assets/scripts/world/CampusCanteenEastLayout.ts').read_bytes()).hexdigest(),
-        'estimates':['12x19m boiler-room footprint','single flat-roof storey','12m road width','12x21m garden','plant species and exterior materials']}
+        'stripPlanters':data['stripPlanters'],'stripPlanterSpec':data['stripPlanterSpec'],
+        'estimates':['12x19m boiler-room footprint','single flat-roof storey','12m road width','12x21m garden','3.2m east-wall planter width and 0.3m curb height','plant species and exterior materials']}
     (ROOT/'tools/canteen-east-reference-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(manifest))
 if __name__=='__main__':main()

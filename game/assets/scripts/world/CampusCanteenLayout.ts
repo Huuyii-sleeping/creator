@@ -11,10 +11,12 @@ export const CANTEEN_SPEC={width:70,depth:60,floors:2,floorHeight:4.2,wall:.16,s
     seatRed:"#b97666",seatYellow:"#d1b55f",wood:"#ad8e65",light:"#f7f2df",planterGreen:"#548163",soil:"#655b45"}} as const;
 export type CanteenMaterial=keyof typeof CANTEEN_SPEC.colors;
 export type P3=[number,number,number];
+export const CANTEEN_ENTRANCE_SPEC={steps:3,riser:.15,tread:.55,landingDepth:.65,widthMargin:.4} as const;
+export const CANTEEN_BASE_HEIGHT=CANTEEN_ENTRANCE_SPEC.steps*CANTEEN_ENTRANCE_SPEC.riser;
 export interface CanteenShape {name:string;kind:"box"|"cylinder"|"sphere"|"beam"|"barrier"|"slopedSlab";position:P3;size:P3;
   material:CanteenMaterial;floor:number;visual:boolean;collision:boolean;a?:P3;b?:P3;radius?:number;guardHeight?:number;}
 export interface CanteenDoor {id:string;label:string;x:number;z:number;width:number;height:number;axis:"x"|"z";
-  floor:number;double:boolean;inward:P3;openAngle:number;}
+  floor:number;double:boolean;inward:P3;openAngle:number;baseY?:number;}
 export interface CanteenStair extends Bounds2D {id:string;westSide:boolean;northSide:boolean;firstZ:number;returnZ:number;
   innerX:number;outerX:number;turnX:number;hole:Bounds2D;}
 export const CANTEEN_ORIGIN={x:-111,z:-180};
@@ -37,7 +39,7 @@ export const CANTEEN_STAIRS:CanteenStair[]=[
   firstZ:p.z+(p.northSide?1.6:4.8),returnZ:p.z+(p.northSide?4.8:1.6),innerX:p.x+(p.westSide?9.8:.2),
   outerX:p.x+(p.westSide?3:7),turnX:p.x+(p.westSide?1.5:8.5),
   hole:{west:p.x+(p.westSide?0:.2),east:p.x+(p.westSide?9.8:10),north:p.z,south:p.z+6.4}}));
-export const CANTEEN_DOORS:CanteenDoor[]=[
+export const CANTEEN_DOORS:CanteenDoor[]=([
   {id:"north",label:"北门",x:46,z:0,width:4,height:2.9,axis:"x",floor:0,double:true,inward:[0,0,1],openAngle:-90},
   {id:"south",label:"南门",x:46,z:60,width:4,height:2.9,axis:"x",floor:0,double:true,inward:[0,0,-1],openAngle:90},
   {id:"east",label:"东门",x:70,z:30,width:4,height:2.9,axis:"z",floor:0,double:true,inward:[-1,0,0],openAngle:-90},
@@ -48,7 +50,9 @@ export const CANTEEN_DOORS:CanteenDoor[]=[
   {id:"teacher-kitchen",label:"老师食堂备餐门",x:3.2,z:34,width:1.8,height:2.5,axis:"x",floor:0,double:false,inward:[0,0,1],openAngle:90},
   ...[0,1].map(floor=>({id:`service-${floor}`,label:floor?"2层后勤通道":"老师食堂与学生区通道",x:floor?20:CANTEEN_TEACHER.east,z:floor?54.05:52.35,width:2.0,height:2.5,
     axis:"z" as const,floor,double:true,inward:[-1,0,0] as P3,openAngle:-90})),
-];
+] satisfies CanteenDoor[]).map(d=>({...d,baseY:CANTEEN_BASE_HEIGHT}));
+export const CANTEEN_EXTERIOR_DOORS=CANTEEN_DOORS.filter(d=>d.floor===0&&(d.x===0||d.x===CANTEEN_SPEC.width||d.z===0||d.z===CANTEEN_SPEC.depth));
+export const CANTEEN_WRAP_ENTRANCES=CANTEEN_EXTERIOR_DOORS.filter(d=>["north","south","east","shop","teacher"].indexOf(d.id)>=0);
 export const CANTEEN_TABLES:Array<{floor:number;x:number;z:number}>=[];
 for(let floor=0;floor<2;floor++)for(const z of [14,17,20,23,26,34,37,40,43,46])
   for(const x of [33,36.6,40.2,43.8,50.2,53.8,57.4,61,64.6])
@@ -300,6 +304,34 @@ box("ShopBreadShelf",19.5,.48,58.2,.75,.96,2.7,"wood",0);
 for(let i=0;i<10;i++)ball(`ShopFruit-${i}`,14.3+i*.52,1.01,56.1,.14,i%2?"food":"leaf",0);
 for(let i=0;i<5;i++)shape(`ShopBread-${i}`,"sphere",[19.5,1.03,57.2+i*.46],[.42,.20,.25],"food",0);
 
+// Elevate the entire building together, including stair guards and their collision endpoints.
+for(const s of CANTEEN_SHAPES){
+  s.position[1]+=CANTEEN_BASE_HEIGHT;
+  if(s.a)s.a[1]+=CANTEEN_BASE_HEIGHT;
+  if(s.b)s.b[1]+=CANTEEN_BASE_HEIGHT;
+}
+const foundationTop=CANTEEN_BASE_HEIGHT-CANTEEN_SPEC.slab;
+for(let x=0;x<CANTEEN_SPEC.width;x+=10)for(let z=0;z<CANTEEN_SPEC.depth;z+=10)
+  box(`CanteenFoundation-${x}-${z}`,x+5,foundationTop/2,z+5,10,foundationTop,10,"tile",-1);
+export const CANTEEN_ENTRANCE_STEPS:Array<{doorId:string;index:number;bounds:Bounds2D;top:number;wrap:boolean}>=[];
+for(const d of CANTEEN_EXTERIOR_DOORS){
+  const spec=CANTEEN_ENTRANCE_SPEC,width=d.width+spec.widthMargin*2,wrap=CANTEEN_WRAP_ENTRANCES.some(door=>door===d);
+  const block=(name:string,distance:number,depth:number,top:number,span=width):Bounds2D=>{
+    const x=d.x-d.inward[0]*distance,z=d.z-d.inward[2]*distance,w=d.axis==="x"?span:depth,l=d.axis==="x"?depth:span;
+    box(name,x,top/2,z,w,top,l,"tile",0);
+    return {west:x-w/2,east:x+w/2,north:z-l/2,south:z+l/2};
+  };
+  if(!wrap)block(`EntranceLanding-${d.id}`,(spec.landingDepth-.1)/2,spec.landingDepth+.1,CANTEEN_BASE_HEIGHT);
+  for(let i=0;i<spec.steps;i++){
+    const top=(i+1)*spec.riser,distance=spec.landingDepth+(spec.steps-i-.5)*spec.tread;
+    // Nested platforms expose a full tread on the front and both sides.
+    const reach=spec.landingDepth+(spec.steps-i)*spec.tread;
+    const bounds=wrap?block(`EntranceStep-${d.id}-${i}`,(reach-.1)/2,reach+.1,top,width+2*(spec.steps-i-1)*spec.tread):
+      block(`EntranceStep-${d.id}-${i}`,distance,spec.tread,top);
+    CANTEEN_ENTRANCE_STEPS.push({doorId:d.id,index:i,bounds,top,wrap});
+  }
+}
+
 // Outdoor low green planter and two-level thermos racks follow A's east facade.
 const localX=(x:number)=>x-CANTEEN_ORIGIN.x,localZ=(z:number)=>z-CANTEEN_ORIGIN.z;
 const ap=CANTEEN_A_PLANTER,an=CANTEEN_A_PLANTER_NORTH;
@@ -373,23 +405,24 @@ export const CANTEEN_CONNECTIONS=[{id:"south",points:[[-126.905,-114.32],[-65,-1
   {id:"north",points:[[-65,-180],[-65,-191.22]]}];
 export const CANTEEN_MAP_POINTS:Array<{id:string;label:string;x:number;z:number;y:number;yaw:number}>=[];
 const point=(id:string,label:string,x:number,z:number,y=0,yaw=0):void=>{CANTEEN_MAP_POINTS.push({id,label,x,z,y,yaw});};
-point("south","南门外",46,62);point("north","北门外",46,-2,0,180);point("east","东门外",72,30,0,270);
-point("hall0","一层用餐区",46,30);point("hall1","二层用餐区",46,34,4.2);
-point("counter0","一层取餐过道",26,30,0,270);point("counter1","二层西侧取餐过道",26,26,4.2,270);
-point("counter-north","二层北侧档口",26.5,5.5,4.2,0);point("counter-south","二层南侧档口",46,55.5,4.2,180);
-point("wash0","一层洗手台",66.5,18,0,90);point("wash1","二层洗手台",66.5,42,4.2,90);
-point("shop-outside","小食堂独立南门",16.75,62);point("shop-inside","小食堂 · 水果与面包",16.75,58.1);
-for(const d of CANTEEN_DOORS.filter(d=>d.id.startsWith("staff-")))point(d.id,d.label,-1.8,d.z,0,90);
-point("staff0","一层后勤区",10,20.5);point("staff1","二层后勤区",18.5,30,4.2,90);
+const indoorPoint=(id:string,label:string,x:number,z:number,y=0,yaw=0):void=>point(id,label,x,z,y+CANTEEN_BASE_HEIGHT,yaw);
+point("south","南门外",46,63);point("north","北门外",46,-3,0,180);point("east","东门外",73,30,0,270);
+indoorPoint("hall0","一层用餐区",46,30);indoorPoint("hall1","二层用餐区",46,34,4.2);
+indoorPoint("counter0","一层取餐过道",26,30,0,270);indoorPoint("counter1","二层西侧取餐过道",26,26,4.2,270);
+indoorPoint("counter-north","二层北侧档口",26.5,5.5,4.2,0);indoorPoint("counter-south","二层南侧档口",46,55.5,4.2,180);
+indoorPoint("wash0","一层洗手台",66.5,18,0,90);indoorPoint("wash1","二层洗手台",66.5,42,4.2,90);
+point("shop-outside","小食堂独立南门",16.75,63);indoorPoint("shop-inside","小食堂 · 水果与面包",16.75,58.1);
+for(const d of CANTEEN_DOORS.filter(d=>d.id.startsWith("staff-")))point(d.id,d.label,-3,d.z,0,90);
+indoorPoint("staff0","一层后勤区",10,20.5);indoorPoint("staff1","二层后勤区",18.5,30,4.2,90);
 for(const stair of CANTEEN_STAIRS){
   const sign=stair.westSide?1:-1;
-  point(stair.id+"-start",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}宽楼梯口`,stair.innerX+sign*.8,stair.firstZ,0,stair.westSide?270:90);
-  point(stair.id+"-half",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}半层平台`,stair.turnX,(stair.firstZ+stair.returnZ)/2,2.1);
-  point(stair.id+"-top",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}二楼到达处`,stair.innerX+sign*.8,stair.returnZ,4.2,stair.westSide?90:270);
+  indoorPoint(stair.id+"-start",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}宽楼梯口`,stair.innerX+sign*.8,stair.firstZ,0,stair.westSide?270:90);
+  indoorPoint(stair.id+"-half",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}半层平台`,stair.turnX,(stair.firstZ+stair.returnZ)/2,2.1);
+  indoorPoint(stair.id+"-top",`${stair.northSide?"北":"南"}侧${stair.westSide?"西":"东"}二楼到达处`,stair.innerX+sign*.8,stair.returnZ,4.2,stair.westSide?90:270);
 }
-point("teacher-outside","老师食堂 · 独立南门",CANTEEN_TEACHER.doorX,62);
-point("teacher-hall","老师食堂 · 用餐区",25.9,44);
-point("teacher-counter","老师食堂 · 取餐处",8.1,44,0,270);
+point("teacher-outside","老师食堂 · 独立南门",CANTEEN_TEACHER.doorX,63);
+indoorPoint("teacher-hall","老师食堂 · 用餐区",25.9,44);
+indoorPoint("teacher-counter","老师食堂 · 取餐处",8.1,44,0,270);
 point("hot-water","食堂西侧 · 热水龙头",-2,44,0,90);
 point("thermos-rack","A栋东侧 · 双层热水壶架",localX(rack.east+1.2),localZ((rack.north+rack.south)/2),0,270);
 point("a-low-planter","A栋东侧 · 北段加宽绿池",localX(an.east+1.2),localZ((an.north+an.south)/2),0,270);
