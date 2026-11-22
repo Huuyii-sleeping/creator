@@ -1,6 +1,7 @@
 import {_decorator, Color, Component, Material, Mesh, MeshCollider, MeshRenderer, Node, utils, Vec3} from "cc";
 import {annulusMesh, createRoundCollisionMeshes, meshNormals, ROUND_PLANTER_LAYOUT as layout, ROUND_PLANTER_SPEC as spec, type RoundMesh} from "./CampusRoundPlanterLayout";
 import {createRuntimeBox, createRuntimeBoxCollider, createRuntimeCylinder, createRuntimeMaterial} from "./RuntimeAssets";
+import {OFFICE_D_GARDEN_ROUND_PAVING} from "./CampusOfficeDGardenLayout";
 
 const {ccclass} = _decorator;
 @ccclass("CampusRoundPlanterBuilder")
@@ -10,7 +11,7 @@ export class CampusRoundPlanterBuilder extends Component {
 
   public buildCollisionWorld(): void {
     const root = new Node("RoundPlanterCollisionWorld"); this.node.addChild(root);
-    layout.groundSections.forEach((b, i) => {
+    OFFICE_D_GARDEN_ROUND_PAVING.forEach((b, i) => {
       createRuntimeBoxCollider(`RoundPlanterGroundExtension-${i}`, root, new Vec3((b.west + b.east) / 2, -.09, (b.north + b.south) / 2),
         new Vec3(b.east - b.west, .18, b.south - b.north));
     });
@@ -20,6 +21,23 @@ export class CampusRoundPlanterBuilder extends Component {
       const n = new Node(source.name); root.addChild(n);
       const collider = n.addComponent(MeshCollider); collider.convex = source.convex ?? false; collider.mesh = mesh;
     }
+  }
+
+  // Replace the older solid apron so it cannot draw through the new garden at grade.
+  public replaceApronVisual(visual:Node):void {
+    const visit=(n:Node):void=>{
+      if(n.name==="RoundPlanterGround"){const r=n.getComponent(MeshRenderer);if(r)r.enabled=false;}
+      n.children.forEach(visit);
+    };
+    visit(visual);this.buildApronVisual();
+  }
+  private buildApronVisual():void {
+    const hex=spec.colors.concrete,m=createRuntimeMaterial({name:"RoundFallbackConcrete",roughness:1,
+      color:new Color(parseInt(hex.slice(1,3),16),parseInt(hex.slice(3,5),16),parseInt(hex.slice(5,7),16))});
+    this.materials.push(m);
+    OFFICE_D_GARDEN_ROUND_PAVING.forEach((b,i)=>createRuntimeBox({name:`RoundGardenApron-${i}`,parent:this.node,
+      position:new Vec3((b.west+b.east)/2,-.09,(b.north+b.south)/2),size:new Vec3(b.east-b.west,.18,b.south-b.north),
+      material:m,castShadow:false}));
   }
 
   public buildFallback(): void {
@@ -44,10 +62,7 @@ export class CampusRoundPlanterBuilder extends Component {
     const water = createRuntimeCylinder({name: "RoundFallbackWater", parent: this.node, position: new Vec3(layout.pond.x, spec.pondWaterYM, layout.pond.z),
       diameter: 1, height: 1, material: material("RoundFallbackWaterMaterial", spec.colors.water, .2)});
     water.setScale(spec.pondRadiusXM * 2, .01, spec.pondRadiusZM * 2);
-    layout.groundSections.forEach((b, i) => {
-      createRuntimeBox({name: `RoundFallbackGround-${i}`, parent: this.node,
-        position: new Vec3((b.west + b.east) / 2, -.09, (b.north + b.south) / 2), size: new Vec3(b.east - b.west, .18, b.south - b.north), material: concrete, castShadow: false});
-    });
+    this.buildApronVisual();
   }
 
   protected onDestroy(): void {

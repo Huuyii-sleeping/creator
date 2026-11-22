@@ -1,0 +1,102 @@
+{
+  "floors": 3,
+  "floorHeightM": 3.6,
+  "firstFloorM": 0.08,
+  "widthM": 44,
+  "depthM": 42,
+  "atriumWidthM": 22,
+  "atriumDepthM": 20,
+  "corridorWidthM": 2.5,
+  "colors": {
+    "wall": "#e9dfc4",
+    "slab": "#f2ecdb",
+    "trim": "#b3aaa0",
+    "base": "#a76e5c",
+    "floor": "#d4d0c3",
+    "tileline": "#b9b4a5",
+    "frame": "#596e70",
+    "glass": "#92bdc8",
+    "rail": "#5d6d6e",
+    "wood": "#a56b3d",
+    "woodlight": "#c48f58",
+    "dark": "#444e50",
+    "desk": "#cfb17d",
+    "chair": "#718a83",
+    "paper": "#f2f0e9",
+    "ground": "#e4e8e2",
+    "paving": "#cbd1ca",
+    "green": "#748b66",
+    "skin": "#d4ab86",
+    "shirt": "#587d8d",
+    "door": "#a56b3d",
+    "stair": "#e2d7bf",
+    "roofglass": "#c9e1e4",
+    "poolstone": "#d4c4a7",
+    "water": "#73b5bb",
+    "soil": "#554938",
+    "leaf": "#3e7848",
+    "leaflight": "#73a856",
+    "stem": "#3c683b",
+    "flowerpink": "#dc6594",
+    "flowerred": "#d9544d",
+    "floweryellow": "#edbd49",
+    "flowerpurple": "#9c76c1",
+    "fishorange": "#ef8c36",
+    "fishwhite": "#f1e7d5",
+    "fishred": "#d8543b",
+    "ripple": "#b4dbd7"
+  },
+  "mainEntrance": "west center",
+  "glassRoof": true,
+  "pool": {
+    "centerM": [
+      0,
+      0
+    ],
+    "sizeM": [
+      5.7,
+      4.4
+    ],
+    "rimHeightM": 0.58,
+    "fishCount": 6,
+    "flowers": [
+      "pink",
+      "yellow",
+      "purple",
+      "red"
+    ],
+    "greenPlants": true
+  },
+  "staircases": [
+    {
+      "id": "west",
+      "sign": -1,
+      "centerNorthM": 6.1,
+      "widthM": 1.8,
+      "riserM": 0.18,
+      "treadM": 0.3,
+      "risersPerHalf": 10,
+      "hole": [
+        -18.9,
+        -14.4,
+        3.95,
+        8.25
+      ]
+    },
+    {
+      "id": "east",
+      "sign": 1,
+      "centerNorthM": -0.3,
+      "widthM": 1.8,
+      "riserM": 0.18,
+      "treadM": 0.3,
+      "risersPerHalf": 10,
+      "hole": [
+        14.4,
+        18.9,
+        -2.45,
+        1.85
+      ]
+    }
+  ]
+}

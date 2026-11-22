@@ -1,0 +1,6757 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281",
+  "files": [],
+  "subMetas": {
+    "11829": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@11829",
+      "displayName": "",
+      "id": "11829",
+      "name": "fishwhite.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30674": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@30674",
+      "displayName": "",
+      "id": "30674",
+      "name": "W_Stair_1_stair.mesh",
+      "userData": {
+        "gltfIndex": 323,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "34229": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@34229",
+      "displayName": "",
+      "id": "34229",
+      "name": "CentralFlowerFishPool_fishwhite.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 1542
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "37391": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@37391",
+      "displayName": "",
+      "id": "37391",
+      "name": "Door_Office_105_4_glass.mesh",
+      "userData": {
+        "gltfIndex": 39,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42138": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@42138",
+      "displayName": "",
+      "id": "42138",
+      "name": "Door_Office_110_9_rail.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43839": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@43839",
+      "displayName": "",
+      "id": "43839",
+      "name": "S_1_wall.mesh",
+      "userData": {
+        "gltfIndex": 277,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "44283": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@44283",
+      "displayName": "",
+      "id": "44283",
+      "name": "Door_Office_301_37_rail.mesh",
+      "userData": {
+        "gltfIndex": 133,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46377": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@46377",
+      "displayName": "",
+      "id": "46377",
+      "name": "Door_Office_303_39_rail.mesh",
+      "userData": {
+        "gltfIndex": 139,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46768": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@46768",
+      "displayName": "",
+      "id": "46768",
+      "name": "W_0_wall.mesh",
+      "userData": {
+        "gltfIndex": 297,
+        "triangleCount": 336
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48597": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@48597",
+      "displayName": "",
+      "id": "48597",
+      "name": "E_0_glass.mesh",
+      "userData": {
+        "gltfIndex": 189,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56755": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@56755",
+      "displayName": "",
+      "id": "56755",
+      "name": "poolstone.material",
+      "userData": {
+        "gltfIndex": 14
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63327": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@63327",
+      "displayName": "",
+      "id": "63327",
+      "name": "Door_Office_210_28_door.mesh",
+      "userData": {
+        "gltfIndex": 104,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "66721": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@66721",
+      "displayName": "",
+      "id": "66721",
+      "name": "S_2_chair.mesh",
+      "userData": {
+        "gltfIndex": 278,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "67092": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@67092",
+      "displayName": "",
+      "id": "67092",
+      "name": "N_0_desk.mesh",
+      "userData": {
+        "gltfIndex": 228,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68419": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@68419",
+      "displayName": "",
+      "id": "68419",
+      "name": "frame.material",
+      "userData": {
+        "gltfIndex": 20
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71794": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@71794",
+      "displayName": "",
+      "id": "71794",
+      "name": "CentralFlowerFishPool_poolstone.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 768
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75895": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@75895",
+      "displayName": "",
+      "id": "75895",
+      "name": "Door_Office_110_9_door.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76482": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@76482",
+      "displayName": "",
+      "id": "76482",
+      "name": "N_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 243,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78000": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@78000",
+      "displayName": "",
+      "id": "78000",
+      "name": "Door_Office_311_47_glass.mesh",
+      "userData": {
+        "gltfIndex": 162,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78824": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@78824",
+      "displayName": "",
+      "id": "78824",
+      "name": "E_0_wall.mesh",
+      "userData": {
+        "gltfIndex": 194,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "80419": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@80419",
+      "displayName": "",
+      "id": "80419",
+      "name": "W_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 301,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "87623": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@87623",
+      "displayName": "",
+      "id": "87623",
+      "name": "N_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 242,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "93643": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@93643",
+      "displayName": "",
+      "id": "93643",
+      "name": "Door_Office_117_18_glass.mesh",
+      "userData": {
+        "gltfIndex": 75,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "95309": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@95309",
+      "displayName": "",
+      "id": "95309",
+      "name": "GlassRoof_frame.mesh",
+      "userData": {
+        "gltfIndex": 224,
+        "triangleCount": 588
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96200": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@96200",
+      "displayName": "",
+      "id": "96200",
+      "name": "Roof_slab.mesh",
+      "userData": {
+        "gltfIndex": 256,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96215": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@96215",
+      "displayName": "",
+      "id": "96215",
+      "name": "N_2_glass.mesh",
+      "userData": {
+        "gltfIndex": 250,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96907": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@96907",
+      "displayName": "",
+      "id": "96907",
+      "name": "Door_Office_301_37_door.mesh",
+      "userData": {
+        "gltfIndex": 131,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "99998": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@99998",
+      "displayName": "",
+      "id": "99998",
+      "name": "W_0_glass.mesh",
+      "userData": {
+        "gltfIndex": 292,
+        "triangleCount": 72
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "760b1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@760b1",
+      "displayName": "",
+      "id": "760b1",
+      "name": "AtriumFurniture_wood.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 960
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12fb6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@12fb6",
+      "displayName": "",
+      "id": "12fb6",
+      "name": "AtriumFurniture_woodlight.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fbc7b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fbc7b",
+      "displayName": "",
+      "id": "fbc7b",
+      "name": "AtriumGround_floor.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b5eba": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b5eba",
+      "displayName": "",
+      "id": "b5eba",
+      "name": "AtriumGround_tileline.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2a8e4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2a8e4",
+      "displayName": "",
+      "id": "2a8e4",
+      "name": "CentralFlowerFishPool_dark.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 3072
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c56e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4c56e",
+      "displayName": "",
+      "id": "4c56e",
+      "name": "CentralFlowerFishPool_fishorange.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 518
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d6cff": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d6cff",
+      "displayName": "",
+      "id": "d6cff",
+      "name": "CentralFlowerFishPool_fishred.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 1030
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "69b9f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@69b9f",
+      "displayName": "",
+      "id": "69b9f",
+      "name": "CentralFlowerFishPool_flowerpink.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 12288
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e9c5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9e9c5",
+      "displayName": "",
+      "id": "9e9c5",
+      "name": "CentralFlowerFishPool_flowerpurple.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 12288
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "114e9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@114e9",
+      "displayName": "",
+      "id": "114e9",
+      "name": "CentralFlowerFishPool_flowerred.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 9216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "494e6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@494e6",
+      "displayName": "",
+      "id": "494e6",
+      "name": "CentralFlowerFishPool_floweryellow.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 19968
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "21bd7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@21bd7",
+      "displayName": "",
+      "id": "21bd7",
+      "name": "CentralFlowerFishPool_leaf.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 7680
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "adcd3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@adcd3",
+      "displayName": "",
+      "id": "adcd3",
+      "name": "CentralFlowerFishPool_leaflight.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 15360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3381b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3381b",
+      "displayName": "",
+      "id": "3381b",
+      "name": "CentralFlowerFishPool_ripple.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 864
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "04d2b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@04d2b",
+      "displayName": "",
+      "id": "04d2b",
+      "name": "CentralFlowerFishPool_soil.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 512
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a9c67": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a9c67",
+      "displayName": "",
+      "id": "a9c67",
+      "name": "CentralFlowerFishPool_stem.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 600
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1bc2": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e1bc2",
+      "displayName": "",
+      "id": "e1bc2",
+      "name": "CentralFlowerFishPool_water.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 256
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cfb29": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cfb29",
+      "displayName": "",
+      "id": "cfb29",
+      "name": "Columns_wall.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "42ea7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@42ea7",
+      "displayName": "",
+      "id": "42ea7",
+      "name": "Door_MainEntrance_14_frame.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c4fd7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c4fd7",
+      "displayName": "",
+      "id": "c4fd7",
+      "name": "Door_MainEntrance_14_glass.mesh",
+      "userData": {
+        "gltfIndex": 21,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c594e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c594e",
+      "displayName": "",
+      "id": "c594e",
+      "name": "Door_MainEntrance_14_rail.mesh",
+      "userData": {
+        "gltfIndex": 22,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2c82": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b2c82",
+      "displayName": "",
+      "id": "b2c82",
+      "name": "Door_MainEntrance_15_frame.mesh",
+      "userData": {
+        "gltfIndex": 23,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a349": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0a349",
+      "displayName": "",
+      "id": "0a349",
+      "name": "Door_MainEntrance_15_glass.mesh",
+      "userData": {
+        "gltfIndex": 24,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "149be": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@149be",
+      "displayName": "",
+      "id": "149be",
+      "name": "Door_MainEntrance_15_rail.mesh",
+      "userData": {
+        "gltfIndex": 25,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52e0c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@52e0c",
+      "displayName": "",
+      "id": "52e0c",
+      "name": "Door_Office_101_0_door.mesh",
+      "userData": {
+        "gltfIndex": 26,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c96db": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c96db",
+      "displayName": "",
+      "id": "c96db",
+      "name": "Door_Office_101_0_glass.mesh",
+      "userData": {
+        "gltfIndex": 27,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f512": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1f512",
+      "displayName": "",
+      "id": "1f512",
+      "name": "Door_Office_101_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 28,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1f19": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f1f19",
+      "displayName": "",
+      "id": "f1f19",
+      "name": "Door_Office_102_1_door.mesh",
+      "userData": {
+        "gltfIndex": 29,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d793": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0d793",
+      "displayName": "",
+      "id": "0d793",
+      "name": "Door_Office_102_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 30,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7bb2": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a7bb2",
+      "displayName": "",
+      "id": "a7bb2",
+      "name": "Door_Office_102_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 31,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6ec1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e6ec1",
+      "displayName": "",
+      "id": "e6ec1",
+      "name": "Door_Office_103_2_door.mesh",
+      "userData": {
+        "gltfIndex": 32,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08a3b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@08a3b",
+      "displayName": "",
+      "id": "08a3b",
+      "name": "Door_Office_103_2_glass.mesh",
+      "userData": {
+        "gltfIndex": 33,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "29c00": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@29c00",
+      "displayName": "",
+      "id": "29c00",
+      "name": "Door_Office_103_2_rail.mesh",
+      "userData": {
+        "gltfIndex": 34,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bda2a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@bda2a",
+      "displayName": "",
+      "id": "bda2a",
+      "name": "Door_Office_104_3_door.mesh",
+      "userData": {
+        "gltfIndex": 35,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8f49": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e8f49",
+      "displayName": "",
+      "id": "e8f49",
+      "name": "Door_Office_104_3_glass.mesh",
+      "userData": {
+        "gltfIndex": 36,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d474": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9d474",
+      "displayName": "",
+      "id": "9d474",
+      "name": "Door_Office_104_3_rail.mesh",
+      "userData": {
+        "gltfIndex": 37,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1ced5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1ced5",
+      "displayName": "",
+      "id": "1ced5",
+      "name": "Door_Office_105_4_door.mesh",
+      "userData": {
+        "gltfIndex": 38,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de013": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@de013",
+      "displayName": "",
+      "id": "de013",
+      "name": "Door_Office_105_4_rail.mesh",
+      "userData": {
+        "gltfIndex": 40,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aacbc": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@aacbc",
+      "displayName": "",
+      "id": "aacbc",
+      "name": "Door_Office_106_5_door.mesh",
+      "userData": {
+        "gltfIndex": 41,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6d752": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6d752",
+      "displayName": "",
+      "id": "6d752",
+      "name": "Door_Office_106_5_glass.mesh",
+      "userData": {
+        "gltfIndex": 42,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c167c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c167c",
+      "displayName": "",
+      "id": "c167c",
+      "name": "Door_Office_106_5_rail.mesh",
+      "userData": {
+        "gltfIndex": 43,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35aad": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@35aad",
+      "displayName": "",
+      "id": "35aad",
+      "name": "Door_Office_107_6_door.mesh",
+      "userData": {
+        "gltfIndex": 44,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0d93d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0d93d",
+      "displayName": "",
+      "id": "0d93d",
+      "name": "Door_Office_107_6_glass.mesh",
+      "userData": {
+        "gltfIndex": 45,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45e15": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@45e15",
+      "displayName": "",
+      "id": "45e15",
+      "name": "Door_Office_107_6_rail.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb838": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cb838",
+      "displayName": "",
+      "id": "cb838",
+      "name": "Door_Office_108_7_door.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6832": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f6832",
+      "displayName": "",
+      "id": "f6832",
+      "name": "Door_Office_108_7_glass.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b974a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b974a",
+      "displayName": "",
+      "id": "b974a",
+      "name": "Door_Office_108_7_rail.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c731a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c731a",
+      "displayName": "",
+      "id": "c731a",
+      "name": "Door_Office_109_8_door.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8eaf8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8eaf8",
+      "displayName": "",
+      "id": "8eaf8",
+      "name": "Door_Office_109_8_glass.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e22f9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e22f9",
+      "displayName": "",
+      "id": "e22f9",
+      "name": "Door_Office_109_8_rail.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbf72": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@dbf72",
+      "displayName": "",
+      "id": "dbf72",
+      "name": "Door_Office_110_9_glass.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6998d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6998d",
+      "displayName": "",
+      "id": "6998d",
+      "name": "Door_Office_111_10_door.mesh",
+      "userData": {
+        "gltfIndex": 56,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1317b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1317b",
+      "displayName": "",
+      "id": "1317b",
+      "name": "Door_Office_111_10_glass.mesh",
+      "userData": {
+        "gltfIndex": 57,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc43d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fc43d",
+      "displayName": "",
+      "id": "fc43d",
+      "name": "Door_Office_111_10_rail.mesh",
+      "userData": {
+        "gltfIndex": 58,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "32b77": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@32b77",
+      "displayName": "",
+      "id": "32b77",
+      "name": "Door_Office_112_11_door.mesh",
+      "userData": {
+        "gltfIndex": 59,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ced93": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ced93",
+      "displayName": "",
+      "id": "ced93",
+      "name": "Door_Office_112_11_glass.mesh",
+      "userData": {
+        "gltfIndex": 60,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ff73": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0ff73",
+      "displayName": "",
+      "id": "0ff73",
+      "name": "Door_Office_112_11_rail.mesh",
+      "userData": {
+        "gltfIndex": 61,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09002": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@09002",
+      "displayName": "",
+      "id": "09002",
+      "name": "Door_Office_113_12_door.mesh",
+      "userData": {
+        "gltfIndex": 62,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73a32": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@73a32",
+      "displayName": "",
+      "id": "73a32",
+      "name": "Door_Office_113_12_glass.mesh",
+      "userData": {
+        "gltfIndex": 63,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55e12": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@55e12",
+      "displayName": "",
+      "id": "55e12",
+      "name": "Door_Office_113_12_rail.mesh",
+      "userData": {
+        "gltfIndex": 64,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb573": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cb573",
+      "displayName": "",
+      "id": "cb573",
+      "name": "Door_Office_114_13_door.mesh",
+      "userData": {
+        "gltfIndex": 65,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ea45": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4ea45",
+      "displayName": "",
+      "id": "4ea45",
+      "name": "Door_Office_114_13_glass.mesh",
+      "userData": {
+        "gltfIndex": 66,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "26f97": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@26f97",
+      "displayName": "",
+      "id": "26f97",
+      "name": "Door_Office_114_13_rail.mesh",
+      "userData": {
+        "gltfIndex": 67,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "809f9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@809f9",
+      "displayName": "",
+      "id": "809f9",
+      "name": "Door_Office_115_16_door.mesh",
+      "userData": {
+        "gltfIndex": 68,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c84ff": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c84ff",
+      "displayName": "",
+      "id": "c84ff",
+      "name": "Door_Office_115_16_glass.mesh",
+      "userData": {
+        "gltfIndex": 69,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c413": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4c413",
+      "displayName": "",
+      "id": "4c413",
+      "name": "Door_Office_115_16_rail.mesh",
+      "userData": {
+        "gltfIndex": 70,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f6ea": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3f6ea",
+      "displayName": "",
+      "id": "3f6ea",
+      "name": "Door_Office_116_17_door.mesh",
+      "userData": {
+        "gltfIndex": 71,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7c47": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e7c47",
+      "displayName": "",
+      "id": "e7c47",
+      "name": "Door_Office_116_17_glass.mesh",
+      "userData": {
+        "gltfIndex": 72,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a4d5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4a4d5",
+      "displayName": "",
+      "id": "4a4d5",
+      "name": "Door_Office_116_17_rail.mesh",
+      "userData": {
+        "gltfIndex": 73,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6bb3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f6bb3",
+      "displayName": "",
+      "id": "f6bb3",
+      "name": "Door_Office_117_18_door.mesh",
+      "userData": {
+        "gltfIndex": 74,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "93ba5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@93ba5",
+      "displayName": "",
+      "id": "93ba5",
+      "name": "Door_Office_117_18_rail.mesh",
+      "userData": {
+        "gltfIndex": 76,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c094b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c094b",
+      "displayName": "",
+      "id": "c094b",
+      "name": "Door_Office_201_19_door.mesh",
+      "userData": {
+        "gltfIndex": 77,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05f25": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@05f25",
+      "displayName": "",
+      "id": "05f25",
+      "name": "Door_Office_201_19_glass.mesh",
+      "userData": {
+        "gltfIndex": 78,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8de05": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8de05",
+      "displayName": "",
+      "id": "8de05",
+      "name": "Door_Office_201_19_rail.mesh",
+      "userData": {
+        "gltfIndex": 79,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf40a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@bf40a",
+      "displayName": "",
+      "id": "bf40a",
+      "name": "Door_Office_202_20_door.mesh",
+      "userData": {
+        "gltfIndex": 80,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7f04": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c7f04",
+      "displayName": "",
+      "id": "c7f04",
+      "name": "Door_Office_202_20_glass.mesh",
+      "userData": {
+        "gltfIndex": 81,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c80ba": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c80ba",
+      "displayName": "",
+      "id": "c80ba",
+      "name": "Door_Office_202_20_rail.mesh",
+      "userData": {
+        "gltfIndex": 82,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7bff": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c7bff",
+      "displayName": "",
+      "id": "c7bff",
+      "name": "Door_Office_203_21_door.mesh",
+      "userData": {
+        "gltfIndex": 83,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "09cee": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@09cee",
+      "displayName": "",
+      "id": "09cee",
+      "name": "Door_Office_203_21_glass.mesh",
+      "userData": {
+        "gltfIndex": 84,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55bad": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@55bad",
+      "displayName": "",
+      "id": "55bad",
+      "name": "Door_Office_203_21_rail.mesh",
+      "userData": {
+        "gltfIndex": 85,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9fa0c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9fa0c",
+      "displayName": "",
+      "id": "9fa0c",
+      "name": "Door_Office_204_22_door.mesh",
+      "userData": {
+        "gltfIndex": 86,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aae9b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@aae9b",
+      "displayName": "",
+      "id": "aae9b",
+      "name": "Door_Office_204_22_glass.mesh",
+      "userData": {
+        "gltfIndex": 87,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75b0d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@75b0d",
+      "displayName": "",
+      "id": "75b0d",
+      "name": "Door_Office_204_22_rail.mesh",
+      "userData": {
+        "gltfIndex": 88,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d13bd": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d13bd",
+      "displayName": "",
+      "id": "d13bd",
+      "name": "Door_Office_205_23_door.mesh",
+      "userData": {
+        "gltfIndex": 89,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eeabe": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@eeabe",
+      "displayName": "",
+      "id": "eeabe",
+      "name": "Door_Office_205_23_glass.mesh",
+      "userData": {
+        "gltfIndex": 90,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8667c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8667c",
+      "displayName": "",
+      "id": "8667c",
+      "name": "Door_Office_205_23_rail.mesh",
+      "userData": {
+        "gltfIndex": 91,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3e262": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3e262",
+      "displayName": "",
+      "id": "3e262",
+      "name": "Door_Office_206_24_door.mesh",
+      "userData": {
+        "gltfIndex": 92,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "37d5a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@37d5a",
+      "displayName": "",
+      "id": "37d5a",
+      "name": "Door_Office_206_24_glass.mesh",
+      "userData": {
+        "gltfIndex": 93,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b7ae7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b7ae7",
+      "displayName": "",
+      "id": "b7ae7",
+      "name": "Door_Office_206_24_rail.mesh",
+      "userData": {
+        "gltfIndex": 94,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "639bb": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@639bb",
+      "displayName": "",
+      "id": "639bb",
+      "name": "Door_Office_207_25_door.mesh",
+      "userData": {
+        "gltfIndex": 95,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b390": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5b390",
+      "displayName": "",
+      "id": "5b390",
+      "name": "Door_Office_207_25_glass.mesh",
+      "userData": {
+        "gltfIndex": 96,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07550": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@07550",
+      "displayName": "",
+      "id": "07550",
+      "name": "Door_Office_207_25_rail.mesh",
+      "userData": {
+        "gltfIndex": 97,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "833a3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@833a3",
+      "displayName": "",
+      "id": "833a3",
+      "name": "Door_Office_208_26_door.mesh",
+      "userData": {
+        "gltfIndex": 98,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8538": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f8538",
+      "displayName": "",
+      "id": "f8538",
+      "name": "Door_Office_208_26_glass.mesh",
+      "userData": {
+        "gltfIndex": 99,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fbca3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fbca3",
+      "displayName": "",
+      "id": "fbca3",
+      "name": "Door_Office_208_26_rail.mesh",
+      "userData": {
+        "gltfIndex": 100,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9c58e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9c58e",
+      "displayName": "",
+      "id": "9c58e",
+      "name": "Door_Office_209_27_door.mesh",
+      "userData": {
+        "gltfIndex": 101,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "35c04": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@35c04",
+      "displayName": "",
+      "id": "35c04",
+      "name": "Door_Office_209_27_glass.mesh",
+      "userData": {
+        "gltfIndex": 102,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "751d5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@751d5",
+      "displayName": "",
+      "id": "751d5",
+      "name": "Door_Office_209_27_rail.mesh",
+      "userData": {
+        "gltfIndex": 103,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b86fd": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b86fd",
+      "displayName": "",
+      "id": "b86fd",
+      "name": "Door_Office_210_28_glass.mesh",
+      "userData": {
+        "gltfIndex": 105,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f464d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f464d",
+      "displayName": "",
+      "id": "f464d",
+      "name": "Door_Office_210_28_rail.mesh",
+      "userData": {
+        "gltfIndex": 106,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6eff7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6eff7",
+      "displayName": "",
+      "id": "6eff7",
+      "name": "Door_Office_211_29_door.mesh",
+      "userData": {
+        "gltfIndex": 107,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3bfe": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a3bfe",
+      "displayName": "",
+      "id": "a3bfe",
+      "name": "Door_Office_211_29_glass.mesh",
+      "userData": {
+        "gltfIndex": 108,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aae6b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@aae6b",
+      "displayName": "",
+      "id": "aae6b",
+      "name": "Door_Office_211_29_rail.mesh",
+      "userData": {
+        "gltfIndex": 109,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71b4d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@71b4d",
+      "displayName": "",
+      "id": "71b4d",
+      "name": "Door_Office_212_30_door.mesh",
+      "userData": {
+        "gltfIndex": 110,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7c4f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c7c4f",
+      "displayName": "",
+      "id": "c7c4f",
+      "name": "Door_Office_212_30_glass.mesh",
+      "userData": {
+        "gltfIndex": 111,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aec4e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@aec4e",
+      "displayName": "",
+      "id": "aec4e",
+      "name": "Door_Office_212_30_rail.mesh",
+      "userData": {
+        "gltfIndex": 112,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de39c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@de39c",
+      "displayName": "",
+      "id": "de39c",
+      "name": "Door_Office_213_31_door.mesh",
+      "userData": {
+        "gltfIndex": 113,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "249e7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@249e7",
+      "displayName": "",
+      "id": "249e7",
+      "name": "Door_Office_213_31_glass.mesh",
+      "userData": {
+        "gltfIndex": 114,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0fb2e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0fb2e",
+      "displayName": "",
+      "id": "0fb2e",
+      "name": "Door_Office_213_31_rail.mesh",
+      "userData": {
+        "gltfIndex": 115,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "06537": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@06537",
+      "displayName": "",
+      "id": "06537",
+      "name": "Door_Office_214_32_door.mesh",
+      "userData": {
+        "gltfIndex": 116,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fa0df": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fa0df",
+      "displayName": "",
+      "id": "fa0df",
+      "name": "Door_Office_214_32_glass.mesh",
+      "userData": {
+        "gltfIndex": 117,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b4c6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9b4c6",
+      "displayName": "",
+      "id": "9b4c6",
+      "name": "Door_Office_214_32_rail.mesh",
+      "userData": {
+        "gltfIndex": 118,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8370e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8370e",
+      "displayName": "",
+      "id": "8370e",
+      "name": "Door_Office_215_33_door.mesh",
+      "userData": {
+        "gltfIndex": 119,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "658f5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@658f5",
+      "displayName": "",
+      "id": "658f5",
+      "name": "Door_Office_215_33_glass.mesh",
+      "userData": {
+        "gltfIndex": 120,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "907b7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@907b7",
+      "displayName": "",
+      "id": "907b7",
+      "name": "Door_Office_215_33_rail.mesh",
+      "userData": {
+        "gltfIndex": 121,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5355d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5355d",
+      "displayName": "",
+      "id": "5355d",
+      "name": "Door_Office_216_34_door.mesh",
+      "userData": {
+        "gltfIndex": 122,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce04a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ce04a",
+      "displayName": "",
+      "id": "ce04a",
+      "name": "Door_Office_216_34_glass.mesh",
+      "userData": {
+        "gltfIndex": 123,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8b32": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a8b32",
+      "displayName": "",
+      "id": "a8b32",
+      "name": "Door_Office_216_34_rail.mesh",
+      "userData": {
+        "gltfIndex": 124,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "066c4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@066c4",
+      "displayName": "",
+      "id": "066c4",
+      "name": "Door_Office_217_35_door.mesh",
+      "userData": {
+        "gltfIndex": 125,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6fe9e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6fe9e",
+      "displayName": "",
+      "id": "6fe9e",
+      "name": "Door_Office_217_35_glass.mesh",
+      "userData": {
+        "gltfIndex": 126,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1d1b1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1d1b1",
+      "displayName": "",
+      "id": "1d1b1",
+      "name": "Door_Office_217_35_rail.mesh",
+      "userData": {
+        "gltfIndex": 127,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4b7f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a4b7f",
+      "displayName": "",
+      "id": "a4b7f",
+      "name": "Door_Office_218_36_door.mesh",
+      "userData": {
+        "gltfIndex": 128,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6eef7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6eef7",
+      "displayName": "",
+      "id": "6eef7",
+      "name": "Door_Office_218_36_glass.mesh",
+      "userData": {
+        "gltfIndex": 129,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "910c8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@910c8",
+      "displayName": "",
+      "id": "910c8",
+      "name": "Door_Office_218_36_rail.mesh",
+      "userData": {
+        "gltfIndex": 130,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df184": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@df184",
+      "displayName": "",
+      "id": "df184",
+      "name": "Door_Office_301_37_glass.mesh",
+      "userData": {
+        "gltfIndex": 132,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a453b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a453b",
+      "displayName": "",
+      "id": "a453b",
+      "name": "Door_Office_302_38_door.mesh",
+      "userData": {
+        "gltfIndex": 134,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "24a72": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@24a72",
+      "displayName": "",
+      "id": "24a72",
+      "name": "Door_Office_302_38_glass.mesh",
+      "userData": {
+        "gltfIndex": 135,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81d79": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@81d79",
+      "displayName": "",
+      "id": "81d79",
+      "name": "Door_Office_302_38_rail.mesh",
+      "userData": {
+        "gltfIndex": 136,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0fbfc": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0fbfc",
+      "displayName": "",
+      "id": "0fbfc",
+      "name": "Door_Office_303_39_door.mesh",
+      "userData": {
+        "gltfIndex": 137,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3bfa": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a3bfa",
+      "displayName": "",
+      "id": "a3bfa",
+      "name": "Door_Office_303_39_glass.mesh",
+      "userData": {
+        "gltfIndex": 138,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4d00c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4d00c",
+      "displayName": "",
+      "id": "4d00c",
+      "name": "Door_Office_304_40_door.mesh",
+      "userData": {
+        "gltfIndex": 140,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "246b1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@246b1",
+      "displayName": "",
+      "id": "246b1",
+      "name": "Door_Office_304_40_glass.mesh",
+      "userData": {
+        "gltfIndex": 141,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71fee": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@71fee",
+      "displayName": "",
+      "id": "71fee",
+      "name": "Door_Office_304_40_rail.mesh",
+      "userData": {
+        "gltfIndex": 142,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05b29": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@05b29",
+      "displayName": "",
+      "id": "05b29",
+      "name": "Door_Office_305_41_door.mesh",
+      "userData": {
+        "gltfIndex": 143,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e5999": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e5999",
+      "displayName": "",
+      "id": "e5999",
+      "name": "Door_Office_305_41_glass.mesh",
+      "userData": {
+        "gltfIndex": 144,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6030": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e6030",
+      "displayName": "",
+      "id": "e6030",
+      "name": "Door_Office_305_41_rail.mesh",
+      "userData": {
+        "gltfIndex": 145,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "192e9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@192e9",
+      "displayName": "",
+      "id": "192e9",
+      "name": "Door_Office_306_42_door.mesh",
+      "userData": {
+        "gltfIndex": 146,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0fba0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0fba0",
+      "displayName": "",
+      "id": "0fba0",
+      "name": "Door_Office_306_42_glass.mesh",
+      "userData": {
+        "gltfIndex": 147,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a7cf": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4a7cf",
+      "displayName": "",
+      "id": "4a7cf",
+      "name": "Door_Office_306_42_rail.mesh",
+      "userData": {
+        "gltfIndex": 148,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fc0a3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fc0a3",
+      "displayName": "",
+      "id": "fc0a3",
+      "name": "Door_Office_307_43_door.mesh",
+      "userData": {
+        "gltfIndex": 149,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cca30": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cca30",
+      "displayName": "",
+      "id": "cca30",
+      "name": "Door_Office_307_43_glass.mesh",
+      "userData": {
+        "gltfIndex": 150,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d19b8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d19b8",
+      "displayName": "",
+      "id": "d19b8",
+      "name": "Door_Office_307_43_rail.mesh",
+      "userData": {
+        "gltfIndex": 151,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4d8af": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4d8af",
+      "displayName": "",
+      "id": "4d8af",
+      "name": "Door_Office_308_44_door.mesh",
+      "userData": {
+        "gltfIndex": 152,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0676a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0676a",
+      "displayName": "",
+      "id": "0676a",
+      "name": "Door_Office_308_44_glass.mesh",
+      "userData": {
+        "gltfIndex": 153,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a1f7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4a1f7",
+      "displayName": "",
+      "id": "4a1f7",
+      "name": "Door_Office_308_44_rail.mesh",
+      "userData": {
+        "gltfIndex": 154,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0e5e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f0e5e",
+      "displayName": "",
+      "id": "f0e5e",
+      "name": "Door_Office_309_45_door.mesh",
+      "userData": {
+        "gltfIndex": 155,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d0245": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d0245",
+      "displayName": "",
+      "id": "d0245",
+      "name": "Door_Office_309_45_glass.mesh",
+      "userData": {
+        "gltfIndex": 156,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03883": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@03883",
+      "displayName": "",
+      "id": "03883",
+      "name": "Door_Office_309_45_rail.mesh",
+      "userData": {
+        "gltfIndex": 157,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ec49a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ec49a",
+      "displayName": "",
+      "id": "ec49a",
+      "name": "Door_Office_310_46_door.mesh",
+      "userData": {
+        "gltfIndex": 158,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5dda6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5dda6",
+      "displayName": "",
+      "id": "5dda6",
+      "name": "Door_Office_310_46_glass.mesh",
+      "userData": {
+        "gltfIndex": 159,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "863d4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@863d4",
+      "displayName": "",
+      "id": "863d4",
+      "name": "Door_Office_310_46_rail.mesh",
+      "userData": {
+        "gltfIndex": 160,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "618f8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@618f8",
+      "displayName": "",
+      "id": "618f8",
+      "name": "Door_Office_311_47_door.mesh",
+      "userData": {
+        "gltfIndex": 161,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0339": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c0339",
+      "displayName": "",
+      "id": "c0339",
+      "name": "Door_Office_311_47_rail.mesh",
+      "userData": {
+        "gltfIndex": 163,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6c6db": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6c6db",
+      "displayName": "",
+      "id": "6c6db",
+      "name": "Door_Office_312_48_door.mesh",
+      "userData": {
+        "gltfIndex": 164,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "615be": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@615be",
+      "displayName": "",
+      "id": "615be",
+      "name": "Door_Office_312_48_glass.mesh",
+      "userData": {
+        "gltfIndex": 165,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad76f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ad76f",
+      "displayName": "",
+      "id": "ad76f",
+      "name": "Door_Office_312_48_rail.mesh",
+      "userData": {
+        "gltfIndex": 166,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9815e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9815e",
+      "displayName": "",
+      "id": "9815e",
+      "name": "Door_Office_313_49_door.mesh",
+      "userData": {
+        "gltfIndex": 167,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ea0e0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ea0e0",
+      "displayName": "",
+      "id": "ea0e0",
+      "name": "Door_Office_313_49_glass.mesh",
+      "userData": {
+        "gltfIndex": 168,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01f85": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@01f85",
+      "displayName": "",
+      "id": "01f85",
+      "name": "Door_Office_313_49_rail.mesh",
+      "userData": {
+        "gltfIndex": 169,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65dd5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@65dd5",
+      "displayName": "",
+      "id": "65dd5",
+      "name": "Door_Office_314_50_door.mesh",
+      "userData": {
+        "gltfIndex": 170,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db32b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@db32b",
+      "displayName": "",
+      "id": "db32b",
+      "name": "Door_Office_314_50_glass.mesh",
+      "userData": {
+        "gltfIndex": 171,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9bbd5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9bbd5",
+      "displayName": "",
+      "id": "9bbd5",
+      "name": "Door_Office_314_50_rail.mesh",
+      "userData": {
+        "gltfIndex": 172,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f05f7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f05f7",
+      "displayName": "",
+      "id": "f05f7",
+      "name": "Door_Office_315_51_door.mesh",
+      "userData": {
+        "gltfIndex": 173,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1869c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1869c",
+      "displayName": "",
+      "id": "1869c",
+      "name": "Door_Office_315_51_glass.mesh",
+      "userData": {
+        "gltfIndex": 174,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf2c6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@bf2c6",
+      "displayName": "",
+      "id": "bf2c6",
+      "name": "Door_Office_315_51_rail.mesh",
+      "userData": {
+        "gltfIndex": 175,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "67d23": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@67d23",
+      "displayName": "",
+      "id": "67d23",
+      "name": "Door_Office_316_52_door.mesh",
+      "userData": {
+        "gltfIndex": 176,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a976": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3a976",
+      "displayName": "",
+      "id": "3a976",
+      "name": "Door_Office_316_52_glass.mesh",
+      "userData": {
+        "gltfIndex": 177,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "132e4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@132e4",
+      "displayName": "",
+      "id": "132e4",
+      "name": "Door_Office_316_52_rail.mesh",
+      "userData": {
+        "gltfIndex": 178,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8e1e9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8e1e9",
+      "displayName": "",
+      "id": "8e1e9",
+      "name": "Door_Office_317_53_door.mesh",
+      "userData": {
+        "gltfIndex": 179,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2a2a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b2a2a",
+      "displayName": "",
+      "id": "b2a2a",
+      "name": "Door_Office_317_53_glass.mesh",
+      "userData": {
+        "gltfIndex": 180,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c70f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7c70f",
+      "displayName": "",
+      "id": "7c70f",
+      "name": "Door_Office_317_53_rail.mesh",
+      "userData": {
+        "gltfIndex": 181,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eaf9f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@eaf9f",
+      "displayName": "",
+      "id": "eaf9f",
+      "name": "Door_Office_318_54_door.mesh",
+      "userData": {
+        "gltfIndex": 182,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1583c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1583c",
+      "displayName": "",
+      "id": "1583c",
+      "name": "Door_Office_318_54_glass.mesh",
+      "userData": {
+        "gltfIndex": 183,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7cee": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a7cee",
+      "displayName": "",
+      "id": "a7cee",
+      "name": "Door_Office_318_54_rail.mesh",
+      "userData": {
+        "gltfIndex": 184,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a9ed4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a9ed4",
+      "displayName": "",
+      "id": "a9ed4",
+      "name": "E_0_chair.mesh",
+      "userData": {
+        "gltfIndex": 185,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ce50": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9ce50",
+      "displayName": "",
+      "id": "9ce50",
+      "name": "E_0_dark.mesh",
+      "userData": {
+        "gltfIndex": 186,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0844d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0844d",
+      "displayName": "",
+      "id": "0844d",
+      "name": "E_0_desk.mesh",
+      "userData": {
+        "gltfIndex": 187,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "14ae7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@14ae7",
+      "displayName": "",
+      "id": "14ae7",
+      "name": "E_0_frame.mesh",
+      "userData": {
+        "gltfIndex": 188,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e510e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e510e",
+      "displayName": "",
+      "id": "e510e",
+      "name": "E_0_paper.mesh",
+      "userData": {
+        "gltfIndex": 190,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "878d9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@878d9",
+      "displayName": "",
+      "id": "878d9",
+      "name": "E_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 191,
+        "triangleCount": 1740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dcdea": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@dcdea",
+      "displayName": "",
+      "id": "dcdea",
+      "name": "E_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 192,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2ec9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e2ec9",
+      "displayName": "",
+      "id": "e2ec9",
+      "name": "E_0_trim.mesh",
+      "userData": {
+        "gltfIndex": 193,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c23a8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c23a8",
+      "displayName": "",
+      "id": "c23a8",
+      "name": "E_1_chair.mesh",
+      "userData": {
+        "gltfIndex": 195,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff03f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ff03f",
+      "displayName": "",
+      "id": "ff03f",
+      "name": "E_1_dark.mesh",
+      "userData": {
+        "gltfIndex": 196,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "34e4d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@34e4d",
+      "displayName": "",
+      "id": "34e4d",
+      "name": "E_1_desk.mesh",
+      "userData": {
+        "gltfIndex": 197,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e0ee": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7e0ee",
+      "displayName": "",
+      "id": "7e0ee",
+      "name": "E_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 198,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88f5a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@88f5a",
+      "displayName": "",
+      "id": "88f5a",
+      "name": "E_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 199,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ff825": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ff825",
+      "displayName": "",
+      "id": "ff825",
+      "name": "E_1_paper.mesh",
+      "userData": {
+        "gltfIndex": 200,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "944ac": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@944ac",
+      "displayName": "",
+      "id": "944ac",
+      "name": "E_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 201,
+        "triangleCount": 2968
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7032": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a7032",
+      "displayName": "",
+      "id": "a7032",
+      "name": "E_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 202,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "704f6": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@704f6",
+      "displayName": "",
+      "id": "704f6",
+      "name": "E_1_trim.mesh",
+      "userData": {
+        "gltfIndex": 203,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de2f9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@de2f9",
+      "displayName": "",
+      "id": "de2f9",
+      "name": "E_1_wall.mesh",
+      "userData": {
+        "gltfIndex": 204,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad1f3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ad1f3",
+      "displayName": "",
+      "id": "ad1f3",
+      "name": "E_2_chair.mesh",
+      "userData": {
+        "gltfIndex": 205,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1c05": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d1c05",
+      "displayName": "",
+      "id": "d1c05",
+      "name": "E_2_dark.mesh",
+      "userData": {
+        "gltfIndex": 206,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ef7f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7ef7f",
+      "displayName": "",
+      "id": "7ef7f",
+      "name": "E_2_desk.mesh",
+      "userData": {
+        "gltfIndex": 207,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03a0b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@03a0b",
+      "displayName": "",
+      "id": "03a0b",
+      "name": "E_2_frame.mesh",
+      "userData": {
+        "gltfIndex": 208,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f966": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4f966",
+      "displayName": "",
+      "id": "4f966",
+      "name": "E_2_glass.mesh",
+      "userData": {
+        "gltfIndex": 209,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a0d0d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a0d0d",
+      "displayName": "",
+      "id": "a0d0d",
+      "name": "E_2_paper.mesh",
+      "userData": {
+        "gltfIndex": 210,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2efb3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2efb3",
+      "displayName": "",
+      "id": "2efb3",
+      "name": "E_2_rail.mesh",
+      "userData": {
+        "gltfIndex": 211,
+        "triangleCount": 2968
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7e54": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d7e54",
+      "displayName": "",
+      "id": "d7e54",
+      "name": "E_2_slab.mesh",
+      "userData": {
+        "gltfIndex": 212,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5492d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5492d",
+      "displayName": "",
+      "id": "5492d",
+      "name": "E_2_trim.mesh",
+      "userData": {
+        "gltfIndex": 213,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9be75": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9be75",
+      "displayName": "",
+      "id": "9be75",
+      "name": "E_2_wall.mesh",
+      "userData": {
+        "gltfIndex": 214,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01f5f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@01f5f",
+      "displayName": "",
+      "id": "01f5f",
+      "name": "E_Stair_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 215,
+        "triangleCount": 1720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1c4f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e1c4f",
+      "displayName": "",
+      "id": "e1c4f",
+      "name": "E_Stair_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 216,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "41b0b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@41b0b",
+      "displayName": "",
+      "id": "41b0b",
+      "name": "E_Stair_0_stair.mesh",
+      "userData": {
+        "gltfIndex": 217,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "44b77": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@44b77",
+      "displayName": "",
+      "id": "44b77",
+      "name": "E_Stair_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 218,
+        "triangleCount": 1720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "66ef9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@66ef9",
+      "displayName": "",
+      "id": "66ef9",
+      "name": "E_Stair_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 219,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "be202": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@be202",
+      "displayName": "",
+      "id": "be202",
+      "name": "E_Stair_1_stair.mesh",
+      "userData": {
+        "gltfIndex": 220,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd866": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cd866",
+      "displayName": "",
+      "id": "cd866",
+      "name": "Entry_base.mesh",
+      "userData": {
+        "gltfIndex": 221,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0951e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0951e",
+      "displayName": "",
+      "id": "0951e",
+      "name": "Entry_slab.mesh",
+      "userData": {
+        "gltfIndex": 222,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6a9a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f6a9a",
+      "displayName": "",
+      "id": "f6a9a",
+      "name": "Entry_trim.mesh",
+      "userData": {
+        "gltfIndex": 223,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ac115": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ac115",
+      "displayName": "",
+      "id": "ac115",
+      "name": "GlassRoof_roofglass.mesh",
+      "userData": {
+        "gltfIndex": 225,
+        "triangleCount": 4
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63ac3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@63ac3",
+      "displayName": "",
+      "id": "63ac3",
+      "name": "N_0_chair.mesh",
+      "userData": {
+        "gltfIndex": 226,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f28df": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f28df",
+      "displayName": "",
+      "id": "f28df",
+      "name": "N_0_dark.mesh",
+      "userData": {
+        "gltfIndex": 227,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a34fe": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a34fe",
+      "displayName": "",
+      "id": "a34fe",
+      "name": "N_0_frame.mesh",
+      "userData": {
+        "gltfIndex": 229,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "692b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@692b0",
+      "displayName": "",
+      "id": "692b0",
+      "name": "N_0_glass.mesh",
+      "userData": {
+        "gltfIndex": 230,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cf139": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cf139",
+      "displayName": "",
+      "id": "cf139",
+      "name": "N_0_paper.mesh",
+      "userData": {
+        "gltfIndex": 231,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4838c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4838c",
+      "displayName": "",
+      "id": "4838c",
+      "name": "N_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 232,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4315a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4315a",
+      "displayName": "",
+      "id": "4315a",
+      "name": "N_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 233,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bf57e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@bf57e",
+      "displayName": "",
+      "id": "bf57e",
+      "name": "N_0_trim.mesh",
+      "userData": {
+        "gltfIndex": 234,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "029fe": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@029fe",
+      "displayName": "",
+      "id": "029fe",
+      "name": "N_0_wall.mesh",
+      "userData": {
+        "gltfIndex": 235,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2650a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2650a",
+      "displayName": "",
+      "id": "2650a",
+      "name": "N_1_chair.mesh",
+      "userData": {
+        "gltfIndex": 236,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e41e0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e41e0",
+      "displayName": "",
+      "id": "e41e0",
+      "name": "N_1_dark.mesh",
+      "userData": {
+        "gltfIndex": 237,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46eeb": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@46eeb",
+      "displayName": "",
+      "id": "46eeb",
+      "name": "N_1_desk.mesh",
+      "userData": {
+        "gltfIndex": 238,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4854f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4854f",
+      "displayName": "",
+      "id": "4854f",
+      "name": "N_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 239,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f916": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1f916",
+      "displayName": "",
+      "id": "1f916",
+      "name": "N_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 240,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5fddf": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5fddf",
+      "displayName": "",
+      "id": "5fddf",
+      "name": "N_1_paper.mesh",
+      "userData": {
+        "gltfIndex": 241,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ab6d0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ab6d0",
+      "displayName": "",
+      "id": "ab6d0",
+      "name": "N_1_trim.mesh",
+      "userData": {
+        "gltfIndex": 244,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c8fa4": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c8fa4",
+      "displayName": "",
+      "id": "c8fa4",
+      "name": "N_1_wall.mesh",
+      "userData": {
+        "gltfIndex": 245,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0265c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0265c",
+      "displayName": "",
+      "id": "0265c",
+      "name": "N_2_chair.mesh",
+      "userData": {
+        "gltfIndex": 246,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "439f8": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@439f8",
+      "displayName": "",
+      "id": "439f8",
+      "name": "N_2_dark.mesh",
+      "userData": {
+        "gltfIndex": 247,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d12b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d12b0",
+      "displayName": "",
+      "id": "d12b0",
+      "name": "N_2_desk.mesh",
+      "userData": {
+        "gltfIndex": 248,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d513": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8d513",
+      "displayName": "",
+      "id": "8d513",
+      "name": "N_2_frame.mesh",
+      "userData": {
+        "gltfIndex": 249,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c37c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4c37c",
+      "displayName": "",
+      "id": "4c37c",
+      "name": "N_2_paper.mesh",
+      "userData": {
+        "gltfIndex": 251,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "54d63": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@54d63",
+      "displayName": "",
+      "id": "54d63",
+      "name": "N_2_rail.mesh",
+      "userData": {
+        "gltfIndex": 252,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62a93": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@62a93",
+      "displayName": "",
+      "id": "62a93",
+      "name": "N_2_slab.mesh",
+      "userData": {
+        "gltfIndex": 253,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbe3e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cbe3e",
+      "displayName": "",
+      "id": "cbe3e",
+      "name": "N_2_trim.mesh",
+      "userData": {
+        "gltfIndex": 254,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96edb": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@96edb",
+      "displayName": "",
+      "id": "96edb",
+      "name": "N_2_wall.mesh",
+      "userData": {
+        "gltfIndex": 255,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d442c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d442c",
+      "displayName": "",
+      "id": "d442c",
+      "name": "Roof_wall.mesh",
+      "userData": {
+        "gltfIndex": 257,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74a09": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@74a09",
+      "displayName": "",
+      "id": "74a09",
+      "name": "S_0_chair.mesh",
+      "userData": {
+        "gltfIndex": 258,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43f6f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@43f6f",
+      "displayName": "",
+      "id": "43f6f",
+      "name": "S_0_dark.mesh",
+      "userData": {
+        "gltfIndex": 259,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "672b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@672b0",
+      "displayName": "",
+      "id": "672b0",
+      "name": "S_0_desk.mesh",
+      "userData": {
+        "gltfIndex": 260,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b701": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4b701",
+      "displayName": "",
+      "id": "4b701",
+      "name": "S_0_frame.mesh",
+      "userData": {
+        "gltfIndex": 261,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "43c00": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@43c00",
+      "displayName": "",
+      "id": "43c00",
+      "name": "S_0_glass.mesh",
+      "userData": {
+        "gltfIndex": 262,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "adcd2": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@adcd2",
+      "displayName": "",
+      "id": "adcd2",
+      "name": "S_0_paper.mesh",
+      "userData": {
+        "gltfIndex": 263,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "92a47": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@92a47",
+      "displayName": "",
+      "id": "92a47",
+      "name": "S_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 264,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c31b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5c31b",
+      "displayName": "",
+      "id": "5c31b",
+      "name": "S_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 265,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1c7df": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1c7df",
+      "displayName": "",
+      "id": "1c7df",
+      "name": "S_0_trim.mesh",
+      "userData": {
+        "gltfIndex": 266,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "24cbd": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@24cbd",
+      "displayName": "",
+      "id": "24cbd",
+      "name": "S_0_wall.mesh",
+      "userData": {
+        "gltfIndex": 267,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "080e5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@080e5",
+      "displayName": "",
+      "id": "080e5",
+      "name": "S_1_chair.mesh",
+      "userData": {
+        "gltfIndex": 268,
+        "triangleCount": 168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7062a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7062a",
+      "displayName": "",
+      "id": "7062a",
+      "name": "S_1_dark.mesh",
+      "userData": {
+        "gltfIndex": 269,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ddd9c": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ddd9c",
+      "displayName": "",
+      "id": "ddd9c",
+      "name": "S_1_desk.mesh",
+      "userData": {
+        "gltfIndex": 270,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "90a67": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@90a67",
+      "displayName": "",
+      "id": "90a67",
+      "name": "S_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 271,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4ec43": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4ec43",
+      "displayName": "",
+      "id": "4ec43",
+      "name": "S_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 272,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "44d61": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@44d61",
+      "displayName": "",
+      "id": "44d61",
+      "name": "S_1_paper.mesh",
+      "userData": {
+        "gltfIndex": 273,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd369": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cd369",
+      "displayName": "",
+      "id": "cd369",
+      "name": "S_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 274,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8abf3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@8abf3",
+      "displayName": "",
+      "id": "8abf3",
+      "name": "S_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 275,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4809": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e4809",
+      "displayName": "",
+      "id": "e4809",
+      "name": "S_1_trim.mesh",
+      "userData": {
+        "gltfIndex": 276,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc93f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@cc93f",
+      "displayName": "",
+      "id": "cc93f",
+      "name": "S_2_dark.mesh",
+      "userData": {
+        "gltfIndex": 279,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c41ba": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c41ba",
+      "displayName": "",
+      "id": "c41ba",
+      "name": "S_2_desk.mesh",
+      "userData": {
+        "gltfIndex": 280,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "636e1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@636e1",
+      "displayName": "",
+      "id": "636e1",
+      "name": "S_2_frame.mesh",
+      "userData": {
+        "gltfIndex": 281,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3a55": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d3a55",
+      "displayName": "",
+      "id": "d3a55",
+      "name": "S_2_glass.mesh",
+      "userData": {
+        "gltfIndex": 282,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11a29": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@11a29",
+      "displayName": "",
+      "id": "11a29",
+      "name": "S_2_paper.mesh",
+      "userData": {
+        "gltfIndex": 283,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b27b0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@b27b0",
+      "displayName": "",
+      "id": "b27b0",
+      "name": "S_2_rail.mesh",
+      "userData": {
+        "gltfIndex": 284,
+        "triangleCount": 2440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f435": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6f435",
+      "displayName": "",
+      "id": "6f435",
+      "name": "S_2_slab.mesh",
+      "userData": {
+        "gltfIndex": 285,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a3804": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a3804",
+      "displayName": "",
+      "id": "a3804",
+      "name": "S_2_trim.mesh",
+      "userData": {
+        "gltfIndex": 286,
+        "triangleCount": 276
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00de5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@00de5",
+      "displayName": "",
+      "id": "00de5",
+      "name": "S_2_wall.mesh",
+      "userData": {
+        "gltfIndex": 287,
+        "triangleCount": 516
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73b66": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@73b66",
+      "displayName": "",
+      "id": "73b66",
+      "name": "W_0_chair.mesh",
+      "userData": {
+        "gltfIndex": 288,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa2a0": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@aa2a0",
+      "displayName": "",
+      "id": "aa2a0",
+      "name": "W_0_dark.mesh",
+      "userData": {
+        "gltfIndex": 289,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11de2": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@11de2",
+      "displayName": "",
+      "id": "11de2",
+      "name": "W_0_desk.mesh",
+      "userData": {
+        "gltfIndex": 290,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8055": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a8055",
+      "displayName": "",
+      "id": "a8055",
+      "name": "W_0_frame.mesh",
+      "userData": {
+        "gltfIndex": 291,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17e27": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@17e27",
+      "displayName": "",
+      "id": "17e27",
+      "name": "W_0_paper.mesh",
+      "userData": {
+        "gltfIndex": 293,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1074": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d1074",
+      "displayName": "",
+      "id": "d1074",
+      "name": "W_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 294,
+        "triangleCount": 1424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0306f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0306f",
+      "displayName": "",
+      "id": "0306f",
+      "name": "W_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 295,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4626": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a4626",
+      "displayName": "",
+      "id": "a4626",
+      "name": "W_0_trim.mesh",
+      "userData": {
+        "gltfIndex": 296,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e25b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9e25b",
+      "displayName": "",
+      "id": "9e25b",
+      "name": "W_1_chair.mesh",
+      "userData": {
+        "gltfIndex": 298,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1deb5": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1deb5",
+      "displayName": "",
+      "id": "1deb5",
+      "name": "W_1_dark.mesh",
+      "userData": {
+        "gltfIndex": 299,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a44d3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a44d3",
+      "displayName": "",
+      "id": "a44d3",
+      "name": "W_1_desk.mesh",
+      "userData": {
+        "gltfIndex": 300,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2ab5f": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2ab5f",
+      "displayName": "",
+      "id": "2ab5f",
+      "name": "W_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 302,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ddc51": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ddc51",
+      "displayName": "",
+      "id": "ddc51",
+      "name": "W_1_paper.mesh",
+      "userData": {
+        "gltfIndex": 303,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2493d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2493d",
+      "displayName": "",
+      "id": "2493d",
+      "name": "W_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 304,
+        "triangleCount": 2968
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "047e3": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@047e3",
+      "displayName": "",
+      "id": "047e3",
+      "name": "W_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 305,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4293": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@a4293",
+      "displayName": "",
+      "id": "a4293",
+      "name": "W_1_trim.mesh",
+      "userData": {
+        "gltfIndex": 306,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7f769": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7f769",
+      "displayName": "",
+      "id": "7f769",
+      "name": "W_1_wall.mesh",
+      "userData": {
+        "gltfIndex": 307,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "544bf": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@544bf",
+      "displayName": "",
+      "id": "544bf",
+      "name": "W_2_chair.mesh",
+      "userData": {
+        "gltfIndex": 308,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c585": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7c585",
+      "displayName": "",
+      "id": "7c585",
+      "name": "W_2_dark.mesh",
+      "userData": {
+        "gltfIndex": 309,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "019d7": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@019d7",
+      "displayName": "",
+      "id": "019d7",
+      "name": "W_2_desk.mesh",
+      "userData": {
+        "gltfIndex": 310,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "84a20": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@84a20",
+      "displayName": "",
+      "id": "84a20",
+      "name": "W_2_frame.mesh",
+      "userData": {
+        "gltfIndex": 311,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe97a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fe97a",
+      "displayName": "",
+      "id": "fe97a",
+      "name": "W_2_glass.mesh",
+      "userData": {
+        "gltfIndex": 312,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f6b1b": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f6b1b",
+      "displayName": "",
+      "id": "f6b1b",
+      "name": "W_2_paper.mesh",
+      "userData": {
+        "gltfIndex": 313,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9740": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c9740",
+      "displayName": "",
+      "id": "c9740",
+      "name": "W_2_rail.mesh",
+      "userData": {
+        "gltfIndex": 314,
+        "triangleCount": 2968
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f05d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3f05d",
+      "displayName": "",
+      "id": "3f05d",
+      "name": "W_2_slab.mesh",
+      "userData": {
+        "gltfIndex": 315,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9f7e": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@c9f7e",
+      "displayName": "",
+      "id": "c9f7e",
+      "name": "W_2_trim.mesh",
+      "userData": {
+        "gltfIndex": 316,
+        "triangleCount": 84
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da2d9": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@da2d9",
+      "displayName": "",
+      "id": "da2d9",
+      "name": "W_2_wall.mesh",
+      "userData": {
+        "gltfIndex": 317,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "229fa": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@229fa",
+      "displayName": "",
+      "id": "229fa",
+      "name": "W_Stair_0_rail.mesh",
+      "userData": {
+        "gltfIndex": 318,
+        "triangleCount": 1720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "623d1": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@623d1",
+      "displayName": "",
+      "id": "623d1",
+      "name": "W_Stair_0_slab.mesh",
+      "userData": {
+        "gltfIndex": 319,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dc6fd": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@dc6fd",
+      "displayName": "",
+      "id": "dc6fd",
+      "name": "W_Stair_0_stair.mesh",
+      "userData": {
+        "gltfIndex": 320,
+        "triangleCount": 252
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f534a": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@f534a",
+      "displayName": "",
+      "id": "f534a",
+      "name": "W_Stair_1_rail.mesh",
+      "userData": {
+        "gltfIndex": 321,
+        "triangleCount": 1720
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2814d": {
+      "importer": "gltf-mesh",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@2814d",
+      "displayName": "",
+      "id": "2814d",
+      "name": "W_Stair_1_slab.mesh",
+      "userData": {
+        "gltfIndex": 322,
+        "triangleCount": 24
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e4014": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@e4014",
+      "displayName": "",
+      "id": "e4014",
+      "name": "wood.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "298a3": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@298a3",
+      "displayName": "",
+      "id": "298a3",
+      "name": "woodlight.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ba6c0": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ba6c0",
+      "displayName": "",
+      "id": "ba6c0",
+      "name": "floor.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "909a4": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@909a4",
+      "displayName": "",
+      "id": "909a4",
+      "name": "tileline.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27c93": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@27c93",
+      "displayName": "",
+      "id": "27c93",
+      "name": "dark.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3c836": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3c836",
+      "displayName": "",
+      "id": "3c836",
+      "name": "fishorange.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b8b0": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4b8b0",
+      "displayName": "",
+      "id": "4b8b0",
+      "name": "fishred.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "494fc": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@494fc",
+      "displayName": "",
+      "id": "494fc",
+      "name": "flowerpink.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dcaf4": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@dcaf4",
+      "displayName": "",
+      "id": "dcaf4",
+      "name": "flowerpurple.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5a137": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5a137",
+      "displayName": "",
+      "id": "5a137",
+      "name": "flowerred.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "caa65": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@caa65",
+      "displayName": "",
+      "id": "caa65",
+      "name": "floweryellow.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e4bf": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@5e4bf",
+      "displayName": "",
+      "id": "5e4bf",
+      "name": "leaf.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3a37": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@d3a37",
+      "displayName": "",
+      "id": "d3a37",
+      "name": "leaflight.material",
+      "userData": {
+        "gltfIndex": 13
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6993a": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@6993a",
+      "displayName": "",
+      "id": "6993a",
+      "name": "ripple.material",
+      "userData": {
+        "gltfIndex": 15
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9208b": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@9208b",
+      "displayName": "",
+      "id": "9208b",
+      "name": "soil.material",
+      "userData": {
+        "gltfIndex": 16
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "59e9d": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@59e9d",
+      "displayName": "",
+      "id": "59e9d",
+      "name": "stem.material",
+      "userData": {
+        "gltfIndex": 17
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0086d": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@0086d",
+      "displayName": "",
+      "id": "0086d",
+      "name": "water.material",
+      "userData": {
+        "gltfIndex": 18
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d412": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7d412",
+      "displayName": "",
+      "id": "7d412",
+      "name": "wall.material",
+      "userData": {
+        "gltfIndex": 19
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "56ce1": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@56ce1",
+      "displayName": "",
+      "id": "56ce1",
+      "name": "glass.material",
+      "userData": {
+        "gltfIndex": 21
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4b10b": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@4b10b",
+      "displayName": "",
+      "id": "4b10b",
+      "name": "rail.material",
+      "userData": {
+        "gltfIndex": 22
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7bf25": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7bf25",
+      "displayName": "",
+      "id": "7bf25",
+      "name": "door.material",
+      "userData": {
+        "gltfIndex": 23
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe678": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@fe678",
+      "displayName": "",
+      "id": "fe678",
+      "name": "chair.material",
+      "userData": {
+        "gltfIndex": 24
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68a34": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@68a34",
+      "displayName": "",
+      "id": "68a34",
+      "name": "desk.material",
+      "userData": {
+        "gltfIndex": 25
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3b892": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@3b892",
+      "displayName": "",
+      "id": "3b892",
+      "name": "paper.material",
+      "userData": {
+        "gltfIndex": 26
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "87a24": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@87a24",
+      "displayName": "",
+      "id": "87a24",
+      "name": "slab.material",
+      "userData": {
+        "gltfIndex": 27
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad0bb": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@ad0bb",
+      "displayName": "",
+      "id": "ad0bb",
+      "name": "trim.material",
+      "userData": {
+        "gltfIndex": 28
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f93d": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@1f93d",
+      "displayName": "",
+      "id": "1f93d",
+      "name": "stair.material",
+      "userData": {
+        "gltfIndex": 29
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7059e": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@7059e",
+      "displayName": "",
+      "id": "7059e",
+      "name": "base.material",
+      "userData": {
+        "gltfIndex": 30
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "364f6": {
+      "importer": "gltf-material",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@364f6",
+      "displayName": "",
+      "id": "364f6",
+      "name": "roofglass.material",
+      "userData": {
+        "gltfIndex": 31
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "111a7": {
+      "importer": "gltf-scene",
+      "uuid": "b7e13e40-43e6-4633-bfda-5e465d79c281@111a7",
+      "displayName": "",
+      "id": "111a7",
+      "name": "CampusOfficeDVisual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@760b1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@12fb6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fbc7b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b5eba",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2a8e4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4c56e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d6cff",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@34229",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@69b9f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9e9c5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@114e9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@494e6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@21bd7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@adcd3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@71794",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3381b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@04d2b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a9c67",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e1bc2",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cfb29",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@42ea7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c4fd7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c594e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b2c82",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0a349",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@149be",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@52e0c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c96db",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1f512",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f1f19",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0d793",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a7bb2",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e6ec1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@08a3b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@29c00",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@bda2a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e8f49",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9d474",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1ced5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@37391",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@de013",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@aacbc",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6d752",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c167c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@35aad",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0d93d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@45e15",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cb838",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f6832",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b974a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c731a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8eaf8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e22f9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@75895",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@dbf72",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@42138",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6998d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1317b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fc43d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@32b77",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ced93",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0ff73",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@09002",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@73a32",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@55e12",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cb573",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4ea45",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@26f97",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@809f9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c84ff",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4c413",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3f6ea",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e7c47",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4a4d5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f6bb3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@93643",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@93ba5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c094b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@05f25",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8de05",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@bf40a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c7f04",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c80ba",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c7bff",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@09cee",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@55bad",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9fa0c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@aae9b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@75b0d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d13bd",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@eeabe",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8667c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3e262",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@37d5a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b7ae7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@639bb",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5b390",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@07550",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@833a3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f8538",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fbca3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9c58e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@35c04",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@751d5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@63327",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b86fd",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f464d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6eff7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a3bfe",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@aae6b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@71b4d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c7c4f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@aec4e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@de39c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@249e7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0fb2e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@06537",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fa0df",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9b4c6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8370e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@658f5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@907b7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5355d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ce04a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a8b32",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@066c4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6fe9e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1d1b1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a4b7f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6eef7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@910c8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@96907",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@df184",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@44283",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a453b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@24a72",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@81d79",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0fbfc",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a3bfa",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@46377",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4d00c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@246b1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@71fee",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@05b29",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e5999",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e6030",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@192e9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0fba0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4a7cf",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fc0a3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cca30",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d19b8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4d8af",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0676a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4a1f7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f0e5e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d0245",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@03883",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ec49a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5dda6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@863d4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@618f8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@78000",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c0339",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6c6db",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@615be",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ad76f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9815e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ea0e0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@01f85",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@65dd5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@db32b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9bbd5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f05f7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1869c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@bf2c6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@67d23",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3a976",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@132e4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8e1e9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b2a2a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7c70f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@eaf9f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1583c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a7cee",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a9ed4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9ce50",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0844d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@14ae7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@48597",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e510e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@878d9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@dcdea",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e2ec9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@78824",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c23a8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ff03f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@34e4d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7e0ee",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@88f5a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ff825",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@944ac",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a7032",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@704f6",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@de2f9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ad1f3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d1c05",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7ef7f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@03a0b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4f966",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a0d0d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2efb3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d7e54",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5492d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9be75",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@01f5f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e1c4f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@41b0b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@44b77",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@66ef9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@be202",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cd866",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0951e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f6a9a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@95309",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ac115",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@63ac3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f28df",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@67092",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a34fe",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@692b0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cf139",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4838c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4315a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@bf57e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@029fe",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2650a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e41e0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@46eeb",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4854f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1f916",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5fddf",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@87623",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@76482",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ab6d0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c8fa4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0265c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@439f8",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d12b0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8d513",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@96215",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4c37c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@54d63",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@62a93",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cbe3e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@96edb",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@96200",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d442c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@74a09",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@43f6f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@672b0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4b701",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@43c00",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@adcd2",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@92a47",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5c31b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1c7df",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@24cbd",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@080e5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7062a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ddd9c",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@90a67",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4ec43",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@44d61",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cd369",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@8abf3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e4809",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@43839",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@66721",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@cc93f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c41ba",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@636e1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d3a55",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@11a29",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@b27b0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6f435",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a3804",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@00de5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@73b66",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@aa2a0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@11de2",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a8055",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@99998",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@17e27",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d1074",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0306f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a4626",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@46768",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9e25b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1deb5",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a44d3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@80419",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2ab5f",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ddc51",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2493d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@047e3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@a4293",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7f769",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@544bf",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7c585",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@019d7",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@84a20",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fe97a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f6b1b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c9740",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3f05d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@c9f7e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@da2d9",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@229fa",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@623d1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@dc6fd",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@f534a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@2814d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@30674"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@e4014",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@298a3",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ba6c0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@909a4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@27c93",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3c836",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4b8b0",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@11829",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@494fc",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@dcaf4",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5a137",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@caa65",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@5e4bf",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@d3a37",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@56755",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@6993a",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@9208b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@59e9d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@0086d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7d412",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@68419",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@56ce1",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@4b10b",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7bf25",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@fe678",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@68a34",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@3b892",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@87a24",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@ad0bb",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@1f93d",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@7059e",
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@364f6"
+      ],
+      "scenes": [
+        "b7e13e40-43e6-4633-bfda-5e465d79c281@111a7"
+      ]
+    }
+  }
+}

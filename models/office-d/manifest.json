@@ -1,0 +1,486 @@
+{
+  "asset": "CampusOfficeDVisual",
+  "sha256": "6db0e1aac4167f9aa0ae6a87d3052c5629f0f417954c981e7b9b7b43fe5d40eb",
+  "rooms": [
+    {
+      "id": "Office_101",
+      "floor": 0,
+      "doorM": [
+        -19.4,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_102",
+      "floor": 0,
+      "doorM": [
+        -13.4,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_103",
+      "floor": 0,
+      "doorM": [
+        -7.4,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_104",
+      "floor": 0,
+      "doorM": [
+        -1.4,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_105",
+      "floor": 0,
+      "doorM": [
+        4.6,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_106",
+      "floor": 0,
+      "doorM": [
+        10.6,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_107",
+      "floor": 0,
+      "doorM": [
+        16.6,
+        0.08,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_108",
+      "floor": 0,
+      "doorM": [
+        -19.4,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_109",
+      "floor": 0,
+      "doorM": [
+        -13.4,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_110",
+      "floor": 0,
+      "doorM": [
+        -7.4,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_111",
+      "floor": 0,
+      "doorM": [
+        -1.4,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_112",
+      "floor": 0,
+      "doorM": [
+        4.6,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_113",
+      "floor": 0,
+      "doorM": [
+        10.6,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_114",
+      "floor": 0,
+      "doorM": [
+        16.6,
+        0.08,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_115",
+      "floor": 0,
+      "doorM": [
+        -13.5,
+        0.08,
+        6.1
+      ]
+    },
+    {
+      "id": "Office_116",
+      "floor": 0,
+      "doorM": [
+        13.5,
+        0.08,
+        6.2
+      ]
+    },
+    {
+      "id": "Office_117",
+      "floor": 0,
+      "doorM": [
+        13.5,
+        0.08,
+        -6.2
+      ]
+    },
+    {
+      "id": "Office_201",
+      "floor": 1,
+      "doorM": [
+        -19.4,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_202",
+      "floor": 1,
+      "doorM": [
+        -13.4,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_203",
+      "floor": 1,
+      "doorM": [
+        -7.4,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_204",
+      "floor": 1,
+      "doorM": [
+        -1.4,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_205",
+      "floor": 1,
+      "doorM": [
+        4.6,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_206",
+      "floor": 1,
+      "doorM": [
+        10.6,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_207",
+      "floor": 1,
+      "doorM": [
+        16.6,
+        3.68,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_208",
+      "floor": 1,
+      "doorM": [
+        -19.4,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_209",
+      "floor": 1,
+      "doorM": [
+        -13.4,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_210",
+      "floor": 1,
+      "doorM": [
+        -7.4,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_211",
+      "floor": 1,
+      "doorM": [
+        -1.4,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_212",
+      "floor": 1,
+      "doorM": [
+        4.6,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_213",
+      "floor": 1,
+      "doorM": [
+        10.6,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_214",
+      "floor": 1,
+      "doorM": [
+        16.6,
+        3.68,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_215",
+      "floor": 1,
+      "doorM": [
+        -13.5,
+        3.68,
+        6.1
+      ]
+    },
+    {
+      "id": "Office_216",
+      "floor": 1,
+      "doorM": [
+        -13.5,
+        3.68,
+        0
+      ]
+    },
+    {
+      "id": "Office_217",
+      "floor": 1,
+      "doorM": [
+        13.5,
+        3.68,
+        6.2
+      ]
+    },
+    {
+      "id": "Office_218",
+      "floor": 1,
+      "doorM": [
+        13.5,
+        3.68,
+        -6.2
+      ]
+    },
+    {
+      "id": "Office_301",
+      "floor": 2,
+      "doorM": [
+        -19.4,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_302",
+      "floor": 2,
+      "doorM": [
+        -13.4,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_303",
+      "floor": 2,
+      "doorM": [
+        -7.4,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_304",
+      "floor": 2,
+      "doorM": [
+        -1.4,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_305",
+      "floor": 2,
+      "doorM": [
+        4.6,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_306",
+      "floor": 2,
+      "doorM": [
+        10.6,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_307",
+      "floor": 2,
+      "doorM": [
+        16.6,
+        7.28,
+        -12.5
+      ]
+    },
+    {
+      "id": "Office_308",
+      "floor": 2,
+      "doorM": [
+        -19.4,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_309",
+      "floor": 2,
+      "doorM": [
+        -13.4,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_310",
+      "floor": 2,
+      "doorM": [
+        -7.4,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_311",
+      "floor": 2,
+      "doorM": [
+        -1.4,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_312",
+      "floor": 2,
+      "doorM": [
+        4.6,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_313",
+      "floor": 2,
+      "doorM": [
+        10.6,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_314",
+      "floor": 2,
+      "doorM": [
+        16.6,
+        7.28,
+        12.5
+      ]
+    },
+    {
+      "id": "Office_315",
+      "floor": 2,
+      "doorM": [
+        -13.5,
+        7.28,
+        6.1
+      ]
+    },
+    {
+      "id": "Office_316",
+      "floor": 2,
+      "doorM": [
+        -13.5,
+        7.28,
+        0
+      ]
+    },
+    {
+      "id": "Office_317",
+      "floor": 2,
+      "doorM": [
+        13.5,
+        7.28,
+        6.2
+      ]
+    },
+    {
+      "id": "Office_318",
+      "floor": 2,
+      "doorM": [
+        13.5,
+        7.28,
+        -6.2
+      ]
+    }
+  ],
+  "doors": 55,
+  "source": "User-approved Office D concept and central flower/fish pool, 2026-11-17",
+  "coordinateConvention": "metres; Y up; west entrance negative X; north negative Z"
+}
