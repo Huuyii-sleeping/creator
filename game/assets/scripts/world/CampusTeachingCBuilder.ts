@@ -1,0 +1,11 @@
+import {_decorator,Prefab} from "cc";
+import {CampusTeachingBBuilder,type TeachingBPhysics} from "./CampusTeachingBBuilder";
+import {TEACHING_C_ORIGIN,TEACHING_C_SPEC,createTeachingCSiteGround} from "./CampusTeachingCLayout";
+const {ccclass}=_decorator;
+@ccclass("CampusTeachingCBuilder")
+export class CampusTeachingCBuilder extends CampusTeachingBBuilder {
+  public build(prefab:Prefab|null,data:TeachingBPhysics):void {
+    super.build(prefab,data,{origin:TEACHING_C_ORIGIN,yawDeg:TEACHING_C_SPEC.yawDeg,label:"教学C楼",
+      siteGround:createTeachingCSiteGround(),hideCourtyard:false});
+  }
+}

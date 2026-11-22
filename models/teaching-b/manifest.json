@@ -59,7 +59,8 @@
       "庭院各边上一阶台阶，经门先到楼内走廊，再进入各教室",
       "用户同意初版使用浅黄色外墙、大玻璃窗、平顶、圆形低花池",
       "庭院南侧内部楼梯从地面至屋顶完整围合；楼梯与各层走廊相接的上楼口敞开，不设置墙、门或门框",
-      "楼外南侧大楼梯下端向左右外展，中间有平台，两侧为实心高台并种植绿色植物，取消金属栏杆"
+      "楼外南侧大楼梯下端向左右外展，中间有平台，两侧为实心高台并种植绿色植物，取消金属栏杆",
+      "南侧大楼梯靠楼高段下方保留东西贯通的平地通道，两侧开口，上方楼梯和花台连续"
     ],
     "estimates": [
       "所有米制尺寸、楼梯级数、门窗分格、栏杆形制",
@@ -76,10 +77,39 @@
     "grandStairMiddleWidthM": 14,
     "grandStairMiddleLandingM": 2.8,
     "grandStairSideBedWidthM": 1.35,
-    "grandStairSideBedHeightM": 1.1
+    "grandStairSideBedHeightM": 1.1,
+    "grandStairUnderpass": {
+      "northZ": 32.15,
+      "southZ": 38.2,
+      "clearHeightM": 2.25,
+      "maxClearHeightM": 3.57,
+      "slabThicknessM": 0.18,
+      "undersideProfile": [
+        [
+          32,
+          3.57
+        ],
+        [
+          34.4,
+          3.57
+        ],
+        [
+          39.86,
+          1.695
+        ],
+        [
+          42.66,
+          1.695
+        ],
+        [
+          48.12,
+          -0.18
+        ]
+      ]
+    }
   },
   "glbBytes": 4030060,
-  "sha256": "074647a2f28511fee1913f03680f1773737cc8bfb8629656182c848000786a43",
+  "sha256": "c06e0ee277e0494b307c20c14940c0b1373785ff46705e25042b180987844cc5",
   "meshBatches": [
     {
       "name": "Courtyard_yard",
@@ -3150,7 +3180,36 @@
     "runPerFlightM": 5.46,
     "middleLandingDepthM": 2.8,
     "sideBedWidthM": 1.35,
-    "sideBedHeightM": 1.1
+    "sideBedHeightM": 1.1,
+    "underpass": {
+      "northZ": 32.15,
+      "southZ": 38.2,
+      "clearHeightM": 2.25,
+      "maxClearHeightM": 3.57,
+      "slabThicknessM": 0.18,
+      "undersideProfile": [
+        [
+          32,
+          3.57
+        ],
+        [
+          34.4,
+          3.57
+        ],
+        [
+          39.86,
+          1.695
+        ],
+        [
+          42.66,
+          1.695
+        ],
+        [
+          48.12,
+          -0.18
+        ]
+      ]
+    }
   },
   "coordinateConvention": "metres; GLTF Y up, X east, Z south; origin courtyard ground centre",
   "integration": "no writes to game/, no map references or runtime physics",

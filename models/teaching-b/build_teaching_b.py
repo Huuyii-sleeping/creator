@@ -66,6 +66,9 @@ def box(group, mat, center, size, side=None):
 
 
 def prism(group, mat, points, bottom, top):
+    if group == 'SouthGrandStair':
+        grand_stair_prism(group, mat, points, [bottom]*len(points), [top]*len(points))
+        return
     n = len(points)
     vs = [(x, bottom, z) for x,z in points] + [(x, top, z) for x,z in points]
     fs = [tuple(reversed(range(n))), tuple(range(n, 2*n))]
@@ -248,7 +251,30 @@ def internal_stairs(floor, group):
         railing(next_group,(sign*width/2,base+H,near),(sign*width/2,base+H,C))
 
 
+def grand_stair_prism(group, mat, polygon, bottoms, tops):
+    # The whole stair is a raised shell: slope, level landing, then slope.
+    # The side planters share this underside; no ground-supported wall or portal cuts.
+    profile=S['grandStairUnderpass']['undersideProfile']
+    def underside(z):
+        for (z0,y0),(z1,y1) in zip(profile,profile[1:]):
+            if z<=z1+1e-7:
+                t=max(0,min(1,(z-z0)/(z1-z0)))
+                return y0+(y1-y0)*t
+        return profile[-1][1]
+    n=len(polygon)
+    base=[max(bottoms[i],underside(z)) for i,(_,z) in enumerate(polygon)]
+    assert all(base[i]<tops[i] for i in range(n)), 'stair shell must retain thickness'
+    vs=[(x,base[i],z) for i,(x,z) in enumerate(polygon)]
+    vs.extend((x,tops[i],z) for i,(x,z) in enumerate(polygon))
+    fs=[tuple(reversed(range(n))),tuple(range(n,2*n))]
+    fs.extend((i,(i+1)%n,(i+1)%n+n,i+n) for i in range(n))
+    add_geometry(group,mat,vs,fs)
+
+
 def sloped_prism(group, mat, polygon, bottoms, tops):
+    if group == 'SouthGrandStair':
+        grand_stair_prism(group,mat,polygon,bottoms,tops)
+        return
     vertices=[(x,bottoms[i],z) for i,(x,z) in enumerate(polygon)]
     vertices.extend((x,tops[i],z) for i,(x,z) in enumerate(polygon))
     add_geometry(group,mat,vertices,FACES)
@@ -348,7 +374,8 @@ def build_grand_stair():
         'topLandingSouthZ':top_z,'buildingFaceZ':A,'lowerHeightM':middle,'topHeightM':rise,
         'bottomWidthM':low,'middleWidthM':mid,'topWidthM':high,'stepsPerFlight':count,
         'runPerFlightM':run,'middleLandingDepthM':S['grandStairMiddleLandingM'],
-        'sideBedWidthM':S['grandStairSideBedWidthM'],'sideBedHeightM':S['grandStairSideBedHeightM']})
+        'sideBedWidthM':S['grandStairSideBedWidthM'],'sideBedHeightM':S['grandStairSideBedHeightM'],
+        'underpass':S['grandStairUnderpass']})
 
 
 def stair_enclosure_dimensions():

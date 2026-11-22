@@ -1,7 +1,7 @@
 {
   "assetName": "CampusTeachingCVisual",
   "floors": 4,
-  "straightLengthM": 96,
+  "straightLengthM": 64.59310242291878,
   "outerRadiusM": 24,
   "courtyardRadiusM": 12,
   "corridorWidthM": 3,
@@ -23,26 +23,51 @@
   "rearFlightGapM": 0.25,
   "mainDoorWidthM": 5,
   "colors": {
-    "wall": "#d4bd79", "inside": "#eeeade", "slab": "#e4e0d3",
-    "floor": "#c7c8c0", "yard": "#c4c5bc", "frame": "#647577",
-    "glass": "#a9c8cd", "door": "#dcc270", "metal": "#8c9897"
+    "wall": "#d4bd79",
+    "inside": "#eeeade",
+    "slab": "#e4e0d3",
+    "floor": "#c7c8c0",
+    "yard": "#c4c5bc",
+    "frame": "#647577",
+    "glass": "#a9c8cd",
+    "door": "#dcc270",
+    "metal": "#8c9897",
+    "wood": "#d3ad68",
+    "chair": "#a88960",
+    "board": "#344f40",
+    "screen": "#28434e",
+    "screenText": "#a9c6ce",
+    "light": "#f3eed8"
   },
   "confirmed": [
     "两端半圆与中间长方形组成一栋教学C楼；忽略原图长方形内部未擦除的圆弧",
     "中央为一处贯通的露天中空庭院",
     "四层；教室靠外圈、走廊靠内圈；中间直段也布置教室",
-    "图下方中央大门从地面进入一楼",
+    "图下方中央大门经两级台阶进入一楼",
     "中央楼梯采用B楼内部形式：中间上半层、两侧折返回上一层",
     "图上方左右后门附近各一部先上半层、回头再上半层的折返楼梯",
-    "独立建模，输出位于当前仓库独立目录，暂不接入校园地图"
+    "接入主校园A/B东侧，长轴南北，正门朝西；北端与A楼北墙对齐，南端约到圆台圆心；右上空地预留；间距参照A/B协调处理",
+    "所有对外及庭院入口均设两级短台阶进入楼内，参考A楼样式但缩短外伸长度",
+    "所有教室均设两个独立门；半圆教室参考A楼布局，长方形教室采用正常前后门、成排桌椅，讲台和黑板沿用A楼样式"
   ],
   "estimates": [
-    "外轮廓长144米、宽48米；直段96米、两端半圆半径24米",
-    "庭院直段96米、两端半圆半径12米；走廊宽3米；教室深约9米",
-    "层高3.6米，四层屋面14.4米；平顶及浅黄色外墙、大玻璃窗沿用已有教学楼风格",
+    "校园适配：外轮廓约112.593×48米，直段64.593米；端部半径24米",
+    "庭院直段64.593米、两端半圆半径12米；走廊宽3米；教室深约9米",
+    "层高3.6米，首层0.3米，四层屋面14.7米；平顶及浅黄色外墙、大玻璃窗沿用已有教学楼风格",
     "教室数量、门窗分格、楼梯宽度和每半层12级踏步均为首版估值",
     "后门与后楼梯暂落在两端半圆与图上方直段衔接处附近；实际朝向未确认",
     "楼梯三面围合、各层与走廊敞口相连；四层止步，不增加屋顶通道",
-    "教室暂为空间模型，桌椅与其他内装待描述；不新增庭院花池或植物"
-  ]
+    "长方形教室暂排5行6列共30席，半圆教室暂排6行4列共24席；不新增庭院花池或植物"
+  ],
+  "campusPlacement": {
+    "yawDeg": -90,
+    "mainEntrance": "west",
+    "northAlignedWith": "Teaching A outer wall",
+    "southAlignedWith": "round planter centre",
+    "neighbourGapM": 8.7
+  },
+  "firstFloorM": 0.3,
+  "entranceStepCount": 2,
+  "entranceStepTreadM": 0.32,
+  "entranceLandingM": 0.7
 }

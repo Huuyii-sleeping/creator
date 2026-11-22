@@ -107,7 +107,7 @@ export class CampusTeachingABuilder extends Component {
     if(this.hint){this.hint.style.display=this.nearest&&!paused?"block":"none";if(this.nearest)this.hint.textContent=this.messageTime>0?"请先离开门口，再关门":`E · ${this.nearest.open?"关门":"开门"} · ${this.nearest.spec.label}`;}
   }
   private configure(root:Node):void {
-    const r=root.getComponent(MeshRenderer);if(r){r.shadowCastingMode=/_glass_|_concrete_|_floor_/.test(root.name)?MeshRenderer.ShadowCastingMode.OFF:MeshRenderer.ShadowCastingMode.ON;r.receiveShadow=MeshRenderer.ShadowReceivingMode.ON;if(/_concrete_/.test(root.name))r.material=this.material("concrete");}
+    const r=root.getComponent(MeshRenderer);if(r){r.shadowCastingMode=/_glass_|_concrete_|_floor_/.test(root.name)?MeshRenderer.ShadowCastingMode.OFF:MeshRenderer.ShadowCastingMode.ON;r.receiveShadow=MeshRenderer.ShadowReceivingMode.ON;if(/_concrete_/.test(root.name))r.material=this.material("concrete");if(/_glass_/.test(root.name))r.material=this.material("glass");}
     root.children.forEach(n=>this.configure(n));
   }
   private material(key:TeachingMaterial):Material {

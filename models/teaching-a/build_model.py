@@ -76,9 +76,15 @@ def main():
         'sha256':hashlib.sha256(MODEL.read_bytes()).hexdigest(),'bytes':MODEL.stat().st_size,'meshBatches':len(data['meshes']),
         'triangles':sum(len(b['indices'])//3 for b in data['meshes']),'maxBatchVertices':max(len(b['positions'])//3 for b in data['meshes']),
         'classrooms':len(data['rooms']),'seats':len(data['rooms'])*36,'doors':len(data['doors']),'stairLinks':len(data['stairs']),
-        'floors':4,'frontStairOrientationLocked':True,'frontStairAngle':135,'corridorWidth':3.5,
+        'corridorEnclosure':data['spec']['corridorEnclosure'],
+        'floors':4,'frontStairOrientationLocked':True,'frontStairAngle':135,'frontStairFirstFlightDirection':'inward','frontStairEntryRadius':15.6,'frontStairOpeningWidth':data['spec']['frontStairOpeningWidth'],'corridorWidth':3.5,
+        'sourceHashes':{str(p.relative_to(PACKAGE)):hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in sorted((PACKAGE/'assets/scripts/world').glob('*.ts'))},
         'estimates':['56m outer diameter','31.5m courtyard diameter','3.6m floor height','classroom count and 36 seats per room','exterior colors and planting']}
     (OUT/'model-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+    if os.environ.get('TEACHING_A_SKIP_PREVIEW')=='1':
+        print(json.dumps(manifest,ensure_ascii=False))
+        return
     # Lighting/cameras below are preview-only and are omitted from the exported model.
     scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.samples=24;scene.cycles.use_denoising=True
     scene.render.resolution_x=1600;scene.render.resolution_y=1100;scene.render.resolution_percentage=100

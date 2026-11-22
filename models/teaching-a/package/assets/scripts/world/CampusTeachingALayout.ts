@@ -4,6 +4,8 @@ import {appendTeachingMesh,emptyTeachingMesh,teachingBeam,teachingBox,teachingEl
 export const TEACHING_A_SPEC={floors:4,outerRadius:28,courtyardRadius:15.75,roomRadius:19.25,firstFloor:.45,
   floorHeight:3.6,slab:.16,wall:.16,planterRadius:5.8,planterHeight:1.65,guardHeight:1.1,
   frontAngle:135,rearAngle:315,passageAngle:225,stepsPerFlight:12,stepHeight:.15,
+  frontStairOpeningWidth:6.2,
+  corridorEnclosure:{radius:15.77,windowSill:.85,windowTop:2.85,moduleAngle:15,windowAngle:10},
   colors:{wall:"#d6c184",trim:"#ebe6d5",inside:"#e9e6db",floor:"#c7cbc1",concrete:"#b9bcb5",roof:"#bcbeb3",
     frame:"#eeeae0",glass:"#b9d0d5",metal:"#78858a",rail:"#a0acac",wood:"#d3ad68",chair:"#a88960",
     door:"#c5a260",board:"#344f40",screen:"#28434e",screenText:"#a9c6ce",soil:"#66614e",leaf:"#71935c",leafLight:"#8ca876",bark:"#7a6955",light:"#f3eed8"}} as const;
@@ -19,6 +21,7 @@ export const TEACHING_A_DOORS:TeachingDoor[]=[];
 export const TEACHING_A_ROOMS:TeachingRoom[]=[];
 export const TEACHING_A_STAIRS:TeachingStair[]=[];
 export const TEACHING_A_DESTINATIONS:TeachingDestination[]=[];
+export const TEACHING_A_COURTYARD_WINDOWS:Array<{floor:number;a:number;b:number}>=[];
 const S=TEACHING_A_SPEC;
 export const teachingFloor=(floor:number):number=>S.firstFloor+floor*S.floorHeight;
 export const teachingWorld=(p:TeachingVec):TeachingVec=>[p[0]+TEACHING_A_ORIGIN.x,p[1],p[2]+TEACHING_A_ORIGIN.z];
@@ -72,11 +75,10 @@ function windowWall(name:string,a:number,b:number,r:number,f:number,openings:Arr
   }wallArc(name+"-end",last,b,r,fy,fy+S.floorHeight-S.slab,mat,f);
 }
 const frontHole:TeachingPoint[]=[[-2.85,8.6],[2.85,8.6],[2.85,15],[-2.85,15]].map(([u,r])=>{const p=teachingLocal(135,u,r);return[p[0],p[2]];});
-const swPassageHole:TeachingPoint[]=[[-1.8,15.4],[1.8,15.4],[1.8,28.3],[-1.8,28.3]].map(([u,r])=>{const p=teachingLocal(225,u,r);return[p[0],p[2]];});
-const swCrossingHole:TeachingPoint[]=[[-3.0,16.25],[3.0,16.25],[3.0,18.75],[-3.0,18.75]].map(([u,r])=>{const p=teachingLocal(225,u,r);return[p[0],p[2]];});
+const swPassageHole:TeachingPoint[]=[[-1.88,15.4],[1.88,15.4],[1.88,28.3],[-1.88,28.3]].map(([u,r])=>{const p=teachingLocal(225,u,r);return[p[0],p[2]];});
 function ringFloor(f:number):void {
   const fy=teachingFloor(f),mesh=emptyTeachingMesh();
-  if(f===0)appendTeachingMesh(mesh,teachingSector(0,360,S.courtyardRadius,S.outerRadius,fy,S.slab,[swPassageHole,swCrossingHole]));
+  if(f===0)appendTeachingMesh(mesh,teachingSector(0,360,S.courtyardRadius,S.outerRadius,fy,S.slab,[swPassageHole]));
   else {
     appendTeachingMesh(mesh,teachingSector(0,321,S.courtyardRadius,28,fy,S.slab));
     appendTeachingMesh(mesh,teachingSector(321,335,S.courtyardRadius,21.8,fy,S.slab));
@@ -140,11 +142,25 @@ for(let f=0;f<4;f++){
   }
   const gaps:[number,number][]=[[107,163]];
   if(f===0){for(const a of [100,170,315,205,245])gaps.push([a-5.2,a+5.2]);gaps.push([218,232]);}
-  for(const [a,b]of split(0,360,gaps))arcGuard(`InnerGuard-${f}`,a,b,15.77,teachingFloor(f),f);
-  // Columns support the inner balconies, leaving the five ground-floor portals clear.
-  for(let a=0;a<360;a+=22.5){if(a>103&&a<167||f===0&&Math.abs(a-225)<7||[100,170,315,205,245].some(p=>Math.abs(a-p)<7))continue;
-    emit(`InnerColumn-${f}-${a}`,teachingBeam(teachingPolar(a,15.89,teachingFloor(f)),teachingPolar(a,15.89,teachingFloor(f)+3.44),.11,12),"trim",f);
+  // Every floor has an enclosed corridor facing the open courtyard. Full-height piers,
+  // glazed windows, sills and lintels replace the former half-height balcony railing.
+  const enclosure=S.corridorEnclosure;
+  for(const [segment,[a,b]]of split(0,360,gaps).entries()){
+    const openings:Array<{a:number;b:number;bottom:number;top:number;glass:boolean}>=[];
+    const count=Math.max(1,Math.ceil((b-a)/enclosure.moduleAngle)),module=(b-a)/count;
+    for(let i=0;i<count;i++){
+      const center=a+(i+.5)*module,width=Math.min(enclosure.windowAngle,module-3);
+      if(width<3)continue;
+      const window={floor:f,a:center-width/2,b:center+width/2};
+      TEACHING_A_COURTYARD_WINDOWS.push(window);
+      openings.push({...window,bottom:enclosure.windowSill,top:enclosure.windowTop,glass:true});
+    }
+    windowWall(`CourtyardEnclosure-${f}-${segment}`,a,b,enclosure.radius,f,openings,"inside");
   }
+  // Close the oversized stair-hall mouth around the two flights, leaving 6.2m clear.
+  const entryDelta=Math.asin(S.frontStairOpeningWidth/(2*enclosure.radius))*180/Math.PI;
+  for(const [side,a,b]of [["left",107,S.frontAngle-entryDelta],["right",S.frontAngle+entryDelta,163]] as const)
+    wallArc(`StairEntranceCheek-${f}-${side}`,a,b,enclosure.radius,teachingFloor(f),teachingFloor(f)+S.floorHeight-S.slab,"wall",f);
   windowWall(`StairTowerInner-${f}`,107,163,7.2,f,[{a:120,b:150,bottom:.85,top:2.9,glass:true}],"wall");
   for(const a of [107,163])polarBox(`StairTowerSide-${f}-${a}`,a,0,(7.2+15.75)/2,teachingFloor(f)+1.72,[.16,3.44,8.55],"wall",f);
 }
@@ -154,16 +170,16 @@ appendTeachingMesh(roofMesh,teachingSector(0,360,15.75,28.18,roof,S.slab));
 appendTeachingMesh(roofMesh,teachingSector(107,163,7.1,15.75,roof,S.slab));emit("TeachingRoof",roofMesh,"roof");
 emit("TeachingParapet",teachingSector(0,360,27.96,28.18,roof+.48,.48),"trim");
 
-// Stairs are three repeated floor links. Front direction is fixed to the approved red arrows.
+// Front stairs start on the entrance/corridor side, rise inward, then return outward.
 for(let f=0;f<3;f++){
   const fy=teachingFloor(f),half=1.8,n=12,tread=4.8/n;
   for(let i=0;i<n;i++){
-    const lo=8.6+i*tread,hi=lo+tread,y=fy+(i+1)*.15;
+    const lo=15-i*tread,hi=lo-tread,y=fy+(i+1)*.15;
     polarBox(`FrontFlightOut-${f}-${i}`,135,-1.4,(lo+hi)/2,y-.08,[2.5,.16,tread],"floor",f);
-    const out=13.4-i*tread,inner=out-tread,y2=fy+half+(i+1)*.15;
+    const out=10.2+i*tread,inner=out+tread,y2=fy+half+(i+1)*.15;
     polarBox(`FrontFlightIn-${f}-${i}`,135,1.4,(out+inner)/2,y2-.08,[2.5,.16,tread],"floor",f);
   }
-  polarBox(`FrontTurn-${f}`,135,0,14.2,fy+half-.08,[5.6,.16,1.6],"floor",f);
+  polarBox(`FrontTurn-${f}`,135,0,9.4,fy+half-.08,[5.6,.16,1.6],"floor",f);
   // Continuous sloped undersides support the visible treads and prevent gaps under the flights.
   function slope(name:string,u:number,r0:number,r1:number,y0:number,y1:number,width:number):void {
     const p0=teachingLocal(135,u-width/2,r0),p1=teachingLocal(135,u+width/2,r0),p2=teachingLocal(135,u+width/2,r1),p3=teachingLocal(135,u-width/2,r1),mesh=emptyTeachingMesh();
@@ -172,15 +188,15 @@ for(let f=0;f<3;f++){
     for(let i=0;i<4;i++)teachingFace(mesh,[p[i],p[(i+1)%4],[p[(i+1)%4][0],p[(i+1)%4][1]-.16,p[(i+1)%4][2]],[p[i][0],p[i][1]-.16,p[i][2]]]);
     emit(name,mesh,"inside",f);
   }
-  slope(`FrontUnderOut-${f}`,-1.4,8.6,13.4,fy,fy+half,2.5);slope(`FrontUnderIn-${f}`,1.4,13.4,8.6,fy+half,fy+3.6,2.5);
-  for(const u of [-2.72,-.15])guard(`FrontOutGuard-${f}-${u}`,teachingLocal(135,u,8.6,fy),teachingLocal(135,u,13.4,fy+half),f);
-  for(const u of [.15,2.72])guard(`FrontInGuard-${f}-${u}`,teachingLocal(135,u,13.4,fy+half),teachingLocal(135,u,8.6,fy+3.6),f);
-  guard(`FrontTurnOuter-${f}`,teachingLocal(135,-2.75,15,fy+half),teachingLocal(135,2.75,15,fy+half),f);
-  guard(`FrontTurnInnerWell-${f}`,teachingLocal(135,-.15,13.4,fy+half),teachingLocal(135,.15,13.4,fy+half),f);
-  // Upper hole boundaries leave the two arrivals at the inner side open.
-  for(const u of [-2.86,2.86])guard(`FrontUpperHole-${f}-${u}`,teachingLocal(135,u,8.7,fy+3.6),teachingLocal(135,u,15,fy+3.6),f+1);
-  guard(`FrontUpperHoleOuter-${f}`,teachingLocal(135,-2.86,15,fy+3.6),teachingLocal(135,2.86,15,fy+3.6),f+1);
-  TEACHING_A_STAIRS.push({id:"front",floor:f,points:[teachingLocal(135,-1.4,8.0,fy),teachingLocal(135,-1.4,14.2,fy+half),teachingLocal(135,1.4,14.2,fy+half),teachingLocal(135,1.4,8.0,fy+3.6)]});
+  slope(`FrontUnderOut-${f}`,-1.4,15,10.2,fy,fy+half,2.5);slope(`FrontUnderIn-${f}`,1.4,10.2,15,fy+half,fy+3.6,2.5);
+  for(const u of [-2.72,-.15])guard(`FrontOutGuard-${f}-${u}`,teachingLocal(135,u,15,fy),teachingLocal(135,u,10.2,fy+half),f);
+  for(const u of [.15,2.72])guard(`FrontInGuard-${f}-${u}`,teachingLocal(135,u,10.2,fy+half),teachingLocal(135,u,15,fy+3.6),f);
+  guard(`FrontTurnOuter-${f}`,teachingLocal(135,-2.75,8.6,fy+half),teachingLocal(135,2.75,8.6,fy+half),f);
+  guard(`FrontTurnInnerWell-${f}`,teachingLocal(135,-.15,10.2,fy+half),teachingLocal(135,.15,10.2,fy+half),f);
+  // Upper hole boundaries leave the entrance-facing arrivals open.
+  for(const u of [-2.86,2.86])guard(`FrontUpperHole-${f}-${u}`,teachingLocal(135,u,8.6,fy+3.6),teachingLocal(135,u,14.9,fy+3.6),f+1);
+  guard(`FrontUpperHoleOuter-${f}`,teachingLocal(135,-2.86,8.6,fy+3.6),teachingLocal(135,2.86,8.6,fy+3.6),f+1);
+  TEACHING_A_STAIRS.push({id:"front",floor:f,points:[teachingLocal(135,-1.4,15.6,fy),teachingLocal(135,-1.4,9.4,fy+half),teachingLocal(135,1.4,9.4,fy+half),teachingLocal(135,1.4,15.6,fy+3.6)]});
   for(let i=0;i<12;i++){
     const lo=21.8+i*4.6/12,hi=lo+4.6/12;
     emit(`RearFlightOut-${f}-${i}`,teachingSector(321.5,327.4,lo,hi,fy+(i+1)*.15,.16),"floor",f);
@@ -214,9 +230,11 @@ for(const [index,a]of [100,170,315,205,245].entries()){
   polarBox(`CourtyardPortalHead-${index}`,a,0,15.85,3.13,[2.87,.15,.24],"trim",0);
   TEACHING_A_DESTINATIONS.push({id:`courtyard-entry-${index+1}`,label:`内院入口 ${index+1} · 三级台阶`,x:teachingPolar(a,14.0)[0],y:0,z:teachingPolar(a,14.0)[2],yaw:a});
 }
-// A level southwest passage crosses below the raised first floor. The ring remains
-// walkable via three shallow steps at each side, like the campus's other flat crossings.
-for(const sign of [-1,1])for(let i=0;i<3;i++)polarBox(`SouthwestRingStep-${sign}-${i}`,225,sign*(1.8+(i+.5)*.4),17.5,(i+1)*.075,[.4,(i+1)*.15,2.5],"floor",0);
+// The level southwest passage has solid sides from ground to the next slab.
+// First-floor corridor access uses the adjacent courtyard entries at 205° and 245°.
+const passageWallTop=teachingFloor(1)-S.slab;
+for(const sign of [-1,1])polarBox(`SouthwestPassageWall-${sign}`,225,sign*(1.8+S.wall/2),
+  (15.62+28.1)/2,passageWallTop/2,[S.wall,passageWallTop,28.1-15.62],"inside",0);
 // Raised entry porches and shallow external approaches, connected to the complete apron.
 for(const [a,width,depth]of [[135,10,5],[315,5,3.8]] as const){
   polarBox(`Porch-${a}`,a,0,28+depth/2,.225,[width,.45,depth],"floor",0);
@@ -241,7 +259,7 @@ for(let f=0;f<4;f++){
     const p=teachingLocal(r.center,-1.8,20.0,fy);TEACHING_A_DESTINATIONS.push({id:`room-${r.id}`,label:`${f+1}层 · ${r.id.split('-')[1]}号教室`,x:p[0],y:fy,z:p[2],yaw:(r.center+180)%360});
   }
 }
-for(const s of TEACHING_A_STAIRS){const p=s.points[0];TEACHING_A_DESTINATIONS.push({id:`stairs-${s.id}-${s.floor+1}`,label:`${s.floor+1}层 · ${s.id==="front"?"正门":"后门"}楼梯起点`,x:p[0],y:p[1],z:p[2],yaw:s.id==="front"?135:324.5});}
+for(const s of TEACHING_A_STAIRS){const p=s.points[0];TEACHING_A_DESTINATIONS.push({id:`stairs-${s.id}-${s.floor+1}`,label:`${s.floor+1}层 · ${s.id==="front"?"正门":"后门"}楼梯起点`,x:p[0],y:p[1],z:p[2],yaw:s.id==="front"?315:324.5});}
 TEACHING_A_DESTINATIONS.push({id:"front-outside",label:"教学A楼 · 正门外",x:teachingPolar(135,35.1)[0],y:0,z:teachingPolar(135,35.1)[2],yaw:315},
   {id:"rear-outside",label:"教学A楼 · 后门外",x:teachingPolar(315,33.9)[0],y:0,z:teachingPolar(315,33.9)[2],yaw:135},
   {id:"courtyard",label:"内院 · 中心高花池",x:-7.5,y:0,z:3.5,yaw:65});

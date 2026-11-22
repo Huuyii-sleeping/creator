@@ -16,10 +16,15 @@ export class CampusTeachingADiagnostics extends Component {
     this.actor=player.getComponent(CapsuleCharacterController)!;this.motor=player.getComponent(PlayerController)!;this.motor.setPaused(false);this.motor.enabled=false;
     find("Main Camera",this.node.scene)!.getComponent(ThirdPersonCamera)!.enabled=false;
     this.builder=find("CampusTeachingARoot",this.node.scene)!.getComponent(CampusTeachingABuilder)!;
-    for(const s of TEACHING_A_STAIRS){const points=s.points.map(p=>teachingWorld(p));this.scenarios.push({name:`${s.id}-${s.floor+1}-up`,points},{name:`${s.id}-${s.floor+1}-down`,points:[...points].reverse()});}
+    for(const s of TEACHING_A_STAIRS){
+      const route=s.id==="front"?[teachingLocal(135,-1.4,17.5,teachingFloor(s.floor)),...s.points,
+        teachingLocal(135,1.4,17.5,teachingFloor(s.floor+1))]:s.points;
+      const points=route.map(p=>teachingWorld(p));
+      this.scenarios.push({name:`${s.id}-${s.floor+1}-up`,points},{name:`${s.id}-${s.floor+1}-down`,points:[...points].reverse()});
+    }
     for(let f=0;f<4;f++){
-      const points=Array.from({length:37},(_,i)=>teachingWorld(teachingPolar(i*10,17.5,f===0&&(i===22||i===23)?0:teachingFloor(f))));
-      this.scenarios.push({name:`floor-${f+1}-full-ring`,points});
+      const points=Array.from({length:f===0?35:37},(_,i)=>teachingWorld(teachingPolar((f===0?235:0)+i*10,17.5,teachingFloor(f))));
+      this.scenarios.push({name:f===0?"floor-1-corridor-arc":`floor-${f+1}-full-ring`,points});
     }
     for(const d of TEACHING_A_DOORS.filter(d=>!d.wood||/^class-[1-4]-1-[01]$/.test(d.id))){
       const a=d.yaw*Math.PI/180,n=[Math.sin(a),Math.cos(a)],p=(sign:number):TeachingVec=>teachingWorld([d.x+n[0]*sign*1.5,d.y,d.z+n[1]*sign*1.5]);
@@ -33,11 +38,19 @@ export class CampusTeachingADiagnostics extends Component {
     }
     this.scenarios.push({name:"southwest-direct-courtyard",points:[teachingWorld(teachingPolar(225,30.5)),teachingWorld(teachingPolar(225,10))]},
       {name:"courtyard-to-southwest",points:[teachingWorld(teachingPolar(225,10)),teachingWorld(teachingPolar(225,30.5))]});
+    for(const sign of [-1,1]){
+      const points=[teachingWorld(teachingLocal(225,0,17.5)),teachingWorld(teachingLocal(225,sign*3.6,17.5,.45))];
+      this.scenarios.push({name:`southwest-side-${sign}-blocked`,blocked:true,points},
+        {name:`southwest-side-${sign}-reverse-blocked`,blocked:true,points:[points[1],teachingWorld(teachingLocal(225,sign*.4,17.5))]});
+    }
+    for(let f=0;f<4;f++)for(const a of [115,155])this.scenarios.push({
+      name:`front-entry-side-${f+1}-${a}-blocked`,blocked:true,
+      points:[teachingWorld(teachingPolar(a,17.5,teachingFloor(f))),teachingWorld(teachingPolar(a,14,teachingFloor(f)))]});
     const subset=new URLSearchParams(window.location.search).get("subset");
     if(subset==="stairs")this.scenarios=this.scenarios.filter(s=>/^front-|^rear-/.test(s.name));
-    if(subset==="ring")this.scenarios=this.scenarios.filter(s=>s.name.includes("ring"));
+    if(subset==="ring")this.scenarios=this.scenarios.filter(s=>s.name.includes("ring")||s.name==="floor-1-corridor-arc");
     if(subset==="doors")this.scenarios=this.scenarios.filter(s=>s.door);
-    if(subset==="access")this.scenarios=this.scenarios.filter(s=>s.name==="floor-1-full-ring"||s.name.startsWith("courtyard-")||s.name.includes("southwest"));
+    if(subset==="access")this.scenarios=this.scenarios.filter(s=>s.name==="floor-1-corridor-arc"||s.name.startsWith("courtyard-")||s.name.includes("southwest"));
     this.publish();
     this.scheduleOnce(()=>{
       PhysicsSystem.instance.syncSceneToPhysics();

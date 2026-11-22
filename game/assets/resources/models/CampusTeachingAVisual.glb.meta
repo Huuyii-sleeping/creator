@@ -1,0 +1,3249 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5",
+  "files": [],
+  "subMetas": {
+    "10515": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@10515",
+      "displayName": "",
+      "id": "10515",
+      "name": "TeachingA_concrete.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "31065": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@31065",
+      "displayName": "",
+      "id": "31065",
+      "name": "101.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "37996": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@37996",
+      "displayName": "",
+      "id": "37996",
+      "name": "203.mesh",
+      "userData": {
+        "gltfIndex": 24,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "51996": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@51996",
+      "displayName": "",
+      "id": "51996",
+      "name": "TeachingA_0_interior_frame_7.mesh",
+      "userData": {
+        "gltfIndex": 117,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52129": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@52129",
+      "displayName": "",
+      "id": "52129",
+      "name": "TeachingA_1_shell_frame_19.mesh",
+      "userData": {
+        "gltfIndex": 94,
+        "triangleCount": 6108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53098": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@53098",
+      "displayName": "",
+      "id": "53098",
+      "name": "104.001.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53935": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@53935",
+      "displayName": "",
+      "id": "53935",
+      "name": "406.mesh",
+      "userData": {
+        "gltfIndex": 70,
+        "triangleCount": 552
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "55865": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@55865",
+      "displayName": "",
+      "id": "55865",
+      "name": "TeachingA_3_interior_screenText_56.mesh",
+      "userData": {
+        "gltfIndex": 149,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65512": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@65512",
+      "displayName": "",
+      "id": "65512",
+      "name": "教学 A 楼.mesh",
+      "userData": {
+        "gltfIndex": 114,
+        "triangleCount": 1580
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68432": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@68432",
+      "displayName": "",
+      "id": "68432",
+      "name": "TeachingA_soil.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74367": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@74367",
+      "displayName": "",
+      "id": "74367",
+      "name": "403.001.mesh",
+      "userData": {
+        "gltfIndex": 65,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "84103": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@84103",
+      "displayName": "",
+      "id": "84103",
+      "name": "204.001.mesh",
+      "userData": {
+        "gltfIndex": 27,
+        "triangleCount": 424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88631": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@88631",
+      "displayName": "",
+      "id": "88631",
+      "name": "408.mesh",
+      "userData": {
+        "gltfIndex": 74,
+        "triangleCount": 636
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91805": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@91805",
+      "displayName": "",
+      "id": "91805",
+      "name": "TeachingA_0_interior_screen_8.mesh",
+      "userData": {
+        "gltfIndex": 121,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa21e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@aa21e",
+      "displayName": "",
+      "id": "aa21e",
+      "name": "101.001.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dfac7": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@dfac7",
+      "displayName": "",
+      "id": "dfac7",
+      "name": "102.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0df9c": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0df9c",
+      "displayName": "",
+      "id": "0df9c",
+      "name": "102.001.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2bed": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e2bed",
+      "displayName": "",
+      "id": "e2bed",
+      "name": "103.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "caf2b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@caf2b",
+      "displayName": "",
+      "id": "caf2b",
+      "name": "103.001.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8ac8b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8ac8b",
+      "displayName": "",
+      "id": "8ac8b",
+      "name": "104.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63cd3": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@63cd3",
+      "displayName": "",
+      "id": "63cd3",
+      "name": "105.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 436
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "38af4": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@38af4",
+      "displayName": "",
+      "id": "38af4",
+      "name": "105.001.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 436
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f811": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@5f811",
+      "displayName": "",
+      "id": "5f811",
+      "name": "106.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c4aaf": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c4aaf",
+      "displayName": "",
+      "id": "c4aaf",
+      "name": "106.001.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9f321": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9f321",
+      "displayName": "",
+      "id": "9f321",
+      "name": "107.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0735": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e0735",
+      "displayName": "",
+      "id": "e0735",
+      "name": "107.001.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "63d2a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@63d2a",
+      "displayName": "",
+      "id": "63d2a",
+      "name": "108.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 616
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1cfdd": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1cfdd",
+      "displayName": "",
+      "id": "1cfdd",
+      "name": "108.001.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 616
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0266": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e0266",
+      "displayName": "",
+      "id": "e0266",
+      "name": "109.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c86f9": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c86f9",
+      "displayName": "",
+      "id": "c86f9",
+      "name": "109.001.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "15d4b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@15d4b",
+      "displayName": "",
+      "id": "15d4b",
+      "name": "201.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7748": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e7748",
+      "displayName": "",
+      "id": "e7748",
+      "name": "201.001.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee50f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@ee50f",
+      "displayName": "",
+      "id": "ee50f",
+      "name": "210.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c82f6": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c82f6",
+      "displayName": "",
+      "id": "c82f6",
+      "name": "210.001.mesh",
+      "userData": {
+        "gltfIndex": 21,
+        "triangleCount": 404
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9384f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9384f",
+      "displayName": "",
+      "id": "9384f",
+      "name": "202.mesh",
+      "userData": {
+        "gltfIndex": 22,
+        "triangleCount": 512
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b6e23": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b6e23",
+      "displayName": "",
+      "id": "b6e23",
+      "name": "202.001.mesh",
+      "userData": {
+        "gltfIndex": 23,
+        "triangleCount": 512
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1f4ec": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1f4ec",
+      "displayName": "",
+      "id": "1f4ec",
+      "name": "203.001.mesh",
+      "userData": {
+        "gltfIndex": 25,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd736": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@dd736",
+      "displayName": "",
+      "id": "dd736",
+      "name": "204.mesh",
+      "userData": {
+        "gltfIndex": 26,
+        "triangleCount": 424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b984e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b984e",
+      "displayName": "",
+      "id": "b984e",
+      "name": "205.mesh",
+      "userData": {
+        "gltfIndex": 28,
+        "triangleCount": 544
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9be6b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9be6b",
+      "displayName": "",
+      "id": "9be6b",
+      "name": "205.001.mesh",
+      "userData": {
+        "gltfIndex": 29,
+        "triangleCount": 544
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ad8cc": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@ad8cc",
+      "displayName": "",
+      "id": "ad8cc",
+      "name": "206.mesh",
+      "userData": {
+        "gltfIndex": 30,
+        "triangleCount": 640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "190a3": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@190a3",
+      "displayName": "",
+      "id": "190a3",
+      "name": "206.001.mesh",
+      "userData": {
+        "gltfIndex": 31,
+        "triangleCount": 640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "324f1": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@324f1",
+      "displayName": "",
+      "id": "324f1",
+      "name": "207.mesh",
+      "userData": {
+        "gltfIndex": 32,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b01f3": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b01f3",
+      "displayName": "",
+      "id": "b01f3",
+      "name": "207.001.mesh",
+      "userData": {
+        "gltfIndex": 33,
+        "triangleCount": 432
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "38d7e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@38d7e",
+      "displayName": "",
+      "id": "38d7e",
+      "name": "208.mesh",
+      "userData": {
+        "gltfIndex": 34,
+        "triangleCount": 724
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9c130": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9c130",
+      "displayName": "",
+      "id": "9c130",
+      "name": "208.001.mesh",
+      "userData": {
+        "gltfIndex": 35,
+        "triangleCount": 724
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52db7": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@52db7",
+      "displayName": "",
+      "id": "52db7",
+      "name": "209.mesh",
+      "userData": {
+        "gltfIndex": 36,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "881c0": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@881c0",
+      "displayName": "",
+      "id": "881c0",
+      "name": "209.001.mesh",
+      "userData": {
+        "gltfIndex": 37,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bdf5": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0bdf5",
+      "displayName": "",
+      "id": "0bdf5",
+      "name": "301.mesh",
+      "userData": {
+        "gltfIndex": 38,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9bc8b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9bc8b",
+      "displayName": "",
+      "id": "9bc8b",
+      "name": "301.001.mesh",
+      "userData": {
+        "gltfIndex": 39,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4f75e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@4f75e",
+      "displayName": "",
+      "id": "4f75e",
+      "name": "310.mesh",
+      "userData": {
+        "gltfIndex": 40,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2df97": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2df97",
+      "displayName": "",
+      "id": "2df97",
+      "name": "310.001.mesh",
+      "userData": {
+        "gltfIndex": 41,
+        "triangleCount": 504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cfc03": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cfc03",
+      "displayName": "",
+      "id": "cfc03",
+      "name": "302.mesh",
+      "userData": {
+        "gltfIndex": 42,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc1a2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@bc1a2",
+      "displayName": "",
+      "id": "bc1a2",
+      "name": "302.001.mesh",
+      "userData": {
+        "gltfIndex": 43,
+        "triangleCount": 612
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd30c": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cd30c",
+      "displayName": "",
+      "id": "cd30c",
+      "name": "303.mesh",
+      "userData": {
+        "gltfIndex": 44,
+        "triangleCount": 712
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74db5": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@74db5",
+      "displayName": "",
+      "id": "74db5",
+      "name": "303.001.mesh",
+      "userData": {
+        "gltfIndex": 45,
+        "triangleCount": 712
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2ebe": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c2ebe",
+      "displayName": "",
+      "id": "c2ebe",
+      "name": "304.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b7972": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b7972",
+      "displayName": "",
+      "id": "b7972",
+      "name": "304.001.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "503ca": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@503ca",
+      "displayName": "",
+      "id": "503ca",
+      "name": "305.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 644
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a537a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@a537a",
+      "displayName": "",
+      "id": "a537a",
+      "name": "305.001.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 644
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "175da": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@175da",
+      "displayName": "",
+      "id": "175da",
+      "name": "306.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d1299": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@d1299",
+      "displayName": "",
+      "id": "d1299",
+      "name": "306.001.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8af7e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8af7e",
+      "displayName": "",
+      "id": "8af7e",
+      "name": "307.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8737e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8737e",
+      "displayName": "",
+      "id": "8737e",
+      "name": "307.001.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e5a5": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9e5a5",
+      "displayName": "",
+      "id": "9e5a5",
+      "name": "308.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 824
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e198": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1e198",
+      "displayName": "",
+      "id": "1e198",
+      "name": "308.001.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 824
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c800d": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c800d",
+      "displayName": "",
+      "id": "c800d",
+      "name": "309.mesh",
+      "userData": {
+        "gltfIndex": 56,
+        "triangleCount": 712
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60e0f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@60e0f",
+      "displayName": "",
+      "id": "60e0f",
+      "name": "309.001.mesh",
+      "userData": {
+        "gltfIndex": 57,
+        "triangleCount": 712
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c4111": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c4111",
+      "displayName": "",
+      "id": "c4111",
+      "name": "401.mesh",
+      "userData": {
+        "gltfIndex": 58,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e17c2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e17c2",
+      "displayName": "",
+      "id": "e17c2",
+      "name": "401.001.mesh",
+      "userData": {
+        "gltfIndex": 59,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "090ae": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@090ae",
+      "displayName": "",
+      "id": "090ae",
+      "name": "410.mesh",
+      "userData": {
+        "gltfIndex": 60,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eff31": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@eff31",
+      "displayName": "",
+      "id": "eff31",
+      "name": "410.001.mesh",
+      "userData": {
+        "gltfIndex": 61,
+        "triangleCount": 316
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee59e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@ee59e",
+      "displayName": "",
+      "id": "ee59e",
+      "name": "402.mesh",
+      "userData": {
+        "gltfIndex": 62,
+        "triangleCount": 424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0d62": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c0d62",
+      "displayName": "",
+      "id": "c0d62",
+      "name": "402.001.mesh",
+      "userData": {
+        "gltfIndex": 63,
+        "triangleCount": 424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dd0e2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@dd0e2",
+      "displayName": "",
+      "id": "dd0e2",
+      "name": "403.mesh",
+      "userData": {
+        "gltfIndex": 64,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "156c2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@156c2",
+      "displayName": "",
+      "id": "156c2",
+      "name": "404.mesh",
+      "userData": {
+        "gltfIndex": 66,
+        "triangleCount": 336
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57c9b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@57c9b",
+      "displayName": "",
+      "id": "57c9b",
+      "name": "404.001.mesh",
+      "userData": {
+        "gltfIndex": 67,
+        "triangleCount": 336
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a1cb6": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@a1cb6",
+      "displayName": "",
+      "id": "a1cb6",
+      "name": "405.mesh",
+      "userData": {
+        "gltfIndex": 68,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cdd7b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cdd7b",
+      "displayName": "",
+      "id": "cdd7b",
+      "name": "405.001.mesh",
+      "userData": {
+        "gltfIndex": 69,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "27e8f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@27e8f",
+      "displayName": "",
+      "id": "27e8f",
+      "name": "406.001.mesh",
+      "userData": {
+        "gltfIndex": 71,
+        "triangleCount": 552
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b83b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0b83b",
+      "displayName": "",
+      "id": "0b83b",
+      "name": "407.mesh",
+      "userData": {
+        "gltfIndex": 72,
+        "triangleCount": 344
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cd397": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cd397",
+      "displayName": "",
+      "id": "cd397",
+      "name": "407.001.mesh",
+      "userData": {
+        "gltfIndex": 73,
+        "triangleCount": 344
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "86a17": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@86a17",
+      "displayName": "",
+      "id": "86a17",
+      "name": "408.001.mesh",
+      "userData": {
+        "gltfIndex": 75,
+        "triangleCount": 636
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fb1a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2fb1a",
+      "displayName": "",
+      "id": "2fb1a",
+      "name": "409.mesh",
+      "userData": {
+        "gltfIndex": 76,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfbf3": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@bfbf3",
+      "displayName": "",
+      "id": "bfbf3",
+      "name": "409.001.mesh",
+      "userData": {
+        "gltfIndex": 77,
+        "triangleCount": 524
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6f006": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@6f006",
+      "displayName": "",
+      "id": "6f006",
+      "name": "TeachingA_-1_shell_roof_61.mesh",
+      "userData": {
+        "gltfIndex": 78,
+        "triangleCount": 7740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0702": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@f0702",
+      "displayName": "",
+      "id": "f0702",
+      "name": "TeachingA_-1_shell_trim_62.mesh",
+      "userData": {
+        "gltfIndex": 79,
+        "triangleCount": 1728
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e2732": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e2732",
+      "displayName": "",
+      "id": "e2732",
+      "name": "TeachingA_-1_terrain_concrete_0.mesh",
+      "userData": {
+        "gltfIndex": 80,
+        "triangleCount": 972
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d94b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8d94b",
+      "displayName": "",
+      "id": "8d94b",
+      "name": "TeachingA_-1_terrain_frame_68.mesh",
+      "userData": {
+        "gltfIndex": 81,
+        "triangleCount": 1728
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ce41": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@7ce41",
+      "displayName": "",
+      "id": "7ce41",
+      "name": "TeachingA_-1_terrain_leaf_71.mesh",
+      "userData": {
+        "gltfIndex": 82,
+        "triangleCount": 6600
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d27a4": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@d27a4",
+      "displayName": "",
+      "id": "d27a4",
+      "name": "TeachingA_-1_terrain_leafLight_70.mesh",
+      "userData": {
+        "gltfIndex": 83,
+        "triangleCount": 3300
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "670fe": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@670fe",
+      "displayName": "",
+      "id": "670fe",
+      "name": "TeachingA_-1_terrain_soil_69.mesh",
+      "userData": {
+        "gltfIndex": 84,
+        "triangleCount": 3468
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e691f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e691f",
+      "displayName": "",
+      "id": "e691f",
+      "name": "TeachingA_-1_terrain_trim_67.mesh",
+      "userData": {
+        "gltfIndex": 85,
+        "triangleCount": 1740
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7064a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@7064a",
+      "displayName": "",
+      "id": "7064a",
+      "name": "TeachingA_0_shell_floor_1.mesh",
+      "userData": {
+        "gltfIndex": 86,
+        "triangleCount": 10380
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "54dc0": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@54dc0",
+      "displayName": "",
+      "id": "54dc0",
+      "name": "TeachingA_0_shell_frame_2.mesh",
+      "userData": {
+        "gltfIndex": 87,
+        "triangleCount": 5292
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "663a5": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@663a5",
+      "displayName": "",
+      "id": "663a5",
+      "name": "TeachingA_0_shell_glass_4.mesh",
+      "userData": {
+        "gltfIndex": 88,
+        "triangleCount": 1620
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d731": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9d731",
+      "displayName": "",
+      "id": "9d731",
+      "name": "TeachingA_0_shell_inside_6.mesh",
+      "userData": {
+        "gltfIndex": 89,
+        "triangleCount": 3912
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ce58": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9ce58",
+      "displayName": "",
+      "id": "9ce58",
+      "name": "TeachingA_0_shell_rail_63.mesh",
+      "userData": {
+        "gltfIndex": 90,
+        "triangleCount": 11136
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d7706": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@d7706",
+      "displayName": "",
+      "id": "d7706",
+      "name": "TeachingA_0_shell_trim_5.mesh",
+      "userData": {
+        "gltfIndex": 91,
+        "triangleCount": 1908
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "52eb8": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@52eb8",
+      "displayName": "",
+      "id": "52eb8",
+      "name": "TeachingA_0_shell_wall_3.mesh",
+      "userData": {
+        "gltfIndex": 92,
+        "triangleCount": 3132
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f0149": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@f0149",
+      "displayName": "",
+      "id": "f0149",
+      "name": "TeachingA_1_shell_floor_16.mesh",
+      "userData": {
+        "gltfIndex": 93,
+        "triangleCount": 8952
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3a62a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@3a62a",
+      "displayName": "",
+      "id": "3a62a",
+      "name": "TeachingA_1_shell_glass_18.mesh",
+      "userData": {
+        "gltfIndex": 95,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17a0f": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@17a0f",
+      "displayName": "",
+      "id": "17a0f",
+      "name": "TeachingA_1_shell_inside_21.mesh",
+      "userData": {
+        "gltfIndex": 96,
+        "triangleCount": 4644
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c22e9": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c22e9",
+      "displayName": "",
+      "id": "c22e9",
+      "name": "TeachingA_1_shell_rail_64.mesh",
+      "userData": {
+        "gltfIndex": 97,
+        "triangleCount": 17184
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c41fa": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c41fa",
+      "displayName": "",
+      "id": "c41fa",
+      "name": "TeachingA_1_shell_trim_20.mesh",
+      "userData": {
+        "gltfIndex": 98,
+        "triangleCount": 1728
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5d5db": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@5d5db",
+      "displayName": "",
+      "id": "5d5db",
+      "name": "TeachingA_1_shell_wall_17.mesh",
+      "userData": {
+        "gltfIndex": 99,
+        "triangleCount": 3192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b62a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0b62a",
+      "displayName": "",
+      "id": "0b62a",
+      "name": "TeachingA_2_shell_floor_31.mesh",
+      "userData": {
+        "gltfIndex": 100,
+        "triangleCount": 8952
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13e1d": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@13e1d",
+      "displayName": "",
+      "id": "13e1d",
+      "name": "TeachingA_2_shell_frame_34.mesh",
+      "userData": {
+        "gltfIndex": 101,
+        "triangleCount": 6108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3fc43": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@3fc43",
+      "displayName": "",
+      "id": "3fc43",
+      "name": "TeachingA_2_shell_glass_33.mesh",
+      "userData": {
+        "gltfIndex": 102,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dc7ea": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@dc7ea",
+      "displayName": "",
+      "id": "dc7ea",
+      "name": "TeachingA_2_shell_inside_36.mesh",
+      "userData": {
+        "gltfIndex": 103,
+        "triangleCount": 4644
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "21bac": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@21bac",
+      "displayName": "",
+      "id": "21bac",
+      "name": "TeachingA_2_shell_rail_65.mesh",
+      "userData": {
+        "gltfIndex": 104,
+        "triangleCount": 17184
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "353bc": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@353bc",
+      "displayName": "",
+      "id": "353bc",
+      "name": "TeachingA_2_shell_trim_35.mesh",
+      "userData": {
+        "gltfIndex": 105,
+        "triangleCount": 1728
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9ea6a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9ea6a",
+      "displayName": "",
+      "id": "9ea6a",
+      "name": "TeachingA_2_shell_wall_32.mesh",
+      "userData": {
+        "gltfIndex": 106,
+        "triangleCount": 3192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1ceba": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1ceba",
+      "displayName": "",
+      "id": "1ceba",
+      "name": "TeachingA_3_shell_floor_46.mesh",
+      "userData": {
+        "gltfIndex": 107,
+        "triangleCount": 7716
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a928e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@a928e",
+      "displayName": "",
+      "id": "a928e",
+      "name": "TeachingA_3_shell_frame_49.mesh",
+      "userData": {
+        "gltfIndex": 108,
+        "triangleCount": 6108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e97c": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@5e97c",
+      "displayName": "",
+      "id": "5e97c",
+      "name": "TeachingA_3_shell_glass_48.mesh",
+      "userData": {
+        "gltfIndex": 109,
+        "triangleCount": 1920
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b1be": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0b1be",
+      "displayName": "",
+      "id": "0b1be",
+      "name": "TeachingA_3_shell_inside_51.mesh",
+      "userData": {
+        "gltfIndex": 110,
+        "triangleCount": 4476
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8b31d": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8b31d",
+      "displayName": "",
+      "id": "8b31d",
+      "name": "TeachingA_3_shell_rail_66.mesh",
+      "userData": {
+        "gltfIndex": 111,
+        "triangleCount": 6048
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9e5bd": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9e5bd",
+      "displayName": "",
+      "id": "9e5bd",
+      "name": "TeachingA_3_shell_trim_50.mesh",
+      "userData": {
+        "gltfIndex": 112,
+        "triangleCount": 1728
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "983a5": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@983a5",
+      "displayName": "",
+      "id": "983a5",
+      "name": "TeachingA_3_shell_wall_47.mesh",
+      "userData": {
+        "gltfIndex": 113,
+        "triangleCount": 3192
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62cb8": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@62cb8",
+      "displayName": "",
+      "id": "62cb8",
+      "name": "TeachingA_0_interior_board_9.mesh",
+      "userData": {
+        "gltfIndex": 115,
+        "triangleCount": 216
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1baa4": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1baa4",
+      "displayName": "",
+      "id": "1baa4",
+      "name": "TeachingA_0_interior_chair_14.mesh",
+      "userData": {
+        "gltfIndex": 116,
+        "triangleCount": 7776
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f78fe": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@f78fe",
+      "displayName": "",
+      "id": "f78fe",
+      "name": "TeachingA_0_interior_light_10.mesh",
+      "userData": {
+        "gltfIndex": 118,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d465": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@7d465",
+      "displayName": "",
+      "id": "7d465",
+      "name": "TeachingA_0_interior_metal_13.mesh",
+      "userData": {
+        "gltfIndex": 119,
+        "triangleCount": 24000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "348f2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@348f2",
+      "displayName": "",
+      "id": "348f2",
+      "name": "TeachingA_0_interior_metal_15.mesh",
+      "userData": {
+        "gltfIndex": 120,
+        "triangleCount": 11208
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d881": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2d881",
+      "displayName": "",
+      "id": "2d881",
+      "name": "TeachingA_0_interior_screenText_11.mesh",
+      "userData": {
+        "gltfIndex": 122,
+        "triangleCount": 324
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eeb57": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@eeb57",
+      "displayName": "",
+      "id": "eeb57",
+      "name": "TeachingA_0_interior_wood_12.mesh",
+      "userData": {
+        "gltfIndex": 123,
+        "triangleCount": 3996
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62c78": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@62c78",
+      "displayName": "",
+      "id": "62c78",
+      "name": "TeachingA_1_interior_board_24.mesh",
+      "userData": {
+        "gltfIndex": 124,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40ef4": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@40ef4",
+      "displayName": "",
+      "id": "40ef4",
+      "name": "TeachingA_1_interior_chair_29.mesh",
+      "userData": {
+        "gltfIndex": 125,
+        "triangleCount": 8640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2517e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2517e",
+      "displayName": "",
+      "id": "2517e",
+      "name": "TeachingA_1_interior_frame_22.mesh",
+      "userData": {
+        "gltfIndex": 126,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b78ea": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b78ea",
+      "displayName": "",
+      "id": "b78ea",
+      "name": "TeachingA_1_interior_light_25.mesh",
+      "userData": {
+        "gltfIndex": 127,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "54ffa": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@54ffa",
+      "displayName": "",
+      "id": "54ffa",
+      "name": "TeachingA_1_interior_metal_28.mesh",
+      "userData": {
+        "gltfIndex": 128,
+        "triangleCount": 24000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e7b7e": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e7b7e",
+      "displayName": "",
+      "id": "e7b7e",
+      "name": "TeachingA_1_interior_metal_30.mesh",
+      "userData": {
+        "gltfIndex": 129,
+        "triangleCount": 15120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2b359": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2b359",
+      "displayName": "",
+      "id": "2b359",
+      "name": "TeachingA_1_interior_screen_23.mesh",
+      "userData": {
+        "gltfIndex": 130,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aa04b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@aa04b",
+      "displayName": "",
+      "id": "aa04b",
+      "name": "TeachingA_1_interior_screenText_26.mesh",
+      "userData": {
+        "gltfIndex": 131,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d3515": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@d3515",
+      "displayName": "",
+      "id": "d3515",
+      "name": "TeachingA_1_interior_wood_27.mesh",
+      "userData": {
+        "gltfIndex": 132,
+        "triangleCount": 4440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17f76": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@17f76",
+      "displayName": "",
+      "id": "17f76",
+      "name": "TeachingA_2_interior_board_39.mesh",
+      "userData": {
+        "gltfIndex": 133,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9dbe2": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@9dbe2",
+      "displayName": "",
+      "id": "9dbe2",
+      "name": "TeachingA_2_interior_chair_44.mesh",
+      "userData": {
+        "gltfIndex": 134,
+        "triangleCount": 8640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "837b8": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@837b8",
+      "displayName": "",
+      "id": "837b8",
+      "name": "TeachingA_2_interior_frame_37.mesh",
+      "userData": {
+        "gltfIndex": 135,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03715": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@03715",
+      "displayName": "",
+      "id": "03715",
+      "name": "TeachingA_2_interior_light_40.mesh",
+      "userData": {
+        "gltfIndex": 136,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0dc58": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0dc58",
+      "displayName": "",
+      "id": "0dc58",
+      "name": "TeachingA_2_interior_metal_43.mesh",
+      "userData": {
+        "gltfIndex": 137,
+        "triangleCount": 24000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b97b": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0b97b",
+      "displayName": "",
+      "id": "0b97b",
+      "name": "TeachingA_2_interior_metal_45.mesh",
+      "userData": {
+        "gltfIndex": 138,
+        "triangleCount": 15120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0ba4a": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0ba4a",
+      "displayName": "",
+      "id": "0ba4a",
+      "name": "TeachingA_2_interior_screen_38.mesh",
+      "userData": {
+        "gltfIndex": 139,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "11e99": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@11e99",
+      "displayName": "",
+      "id": "11e99",
+      "name": "TeachingA_2_interior_screenText_41.mesh",
+      "userData": {
+        "gltfIndex": 140,
+        "triangleCount": 360
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb272": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cb272",
+      "displayName": "",
+      "id": "cb272",
+      "name": "TeachingA_2_interior_wood_42.mesh",
+      "userData": {
+        "gltfIndex": 141,
+        "triangleCount": 4440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "098ea": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@098ea",
+      "displayName": "",
+      "id": "098ea",
+      "name": "TeachingA_3_interior_board_54.mesh",
+      "userData": {
+        "gltfIndex": 142,
+        "triangleCount": 240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1203": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e1203",
+      "displayName": "",
+      "id": "e1203",
+      "name": "TeachingA_3_interior_chair_59.mesh",
+      "userData": {
+        "gltfIndex": 143,
+        "triangleCount": 8640
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0aeb7": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0aeb7",
+      "displayName": "",
+      "id": "0aeb7",
+      "name": "TeachingA_3_interior_frame_52.mesh",
+      "userData": {
+        "gltfIndex": 144,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cc615": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@cc615",
+      "displayName": "",
+      "id": "cc615",
+      "name": "TeachingA_3_interior_light_55.mesh",
+      "userData": {
+        "gltfIndex": 145,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5f636": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@5f636",
+      "displayName": "",
+      "id": "5f636",
+      "name": "TeachingA_3_interior_metal_58.mesh",
+      "userData": {
+        "gltfIndex": 146,
+        "triangleCount": 24000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df729": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@df729",
+      "displayName": "",
+      "id": "df729",
+      "name": "TeachingA_3_interior_metal_60.mesh",
+      "userData": {
+        "gltfIndex": 147,
+        "triangleCount": 15120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "78a0c": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@78a0c",
+      "displayName": "",
+      "id": "78a0c",
+      "name": "TeachingA_3_interior_screen_53.mesh",
+      "userData": {
+        "gltfIndex": 148,
+        "triangleCount": 120
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72f83": {
+      "importer": "gltf-mesh",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@72f83",
+      "displayName": "",
+      "id": "72f83",
+      "name": "TeachingA_3_interior_wood_57.mesh",
+      "userData": {
+        "gltfIndex": 150,
+        "triangleCount": 4440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1384c": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1384c",
+      "displayName": "",
+      "id": "1384c",
+      "name": "TeachingA_frame.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce778": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@ce778",
+      "displayName": "",
+      "id": "ce778",
+      "name": "TeachingA_roof.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c82b": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2c82b",
+      "displayName": "",
+      "id": "2c82b",
+      "name": "TeachingA_trim.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d446": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2d446",
+      "displayName": "",
+      "id": "2d446",
+      "name": "TeachingA_leaf.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c1944": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@c1944",
+      "displayName": "",
+      "id": "c1944",
+      "name": "TeachingA_leafLight.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1dab0": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@1dab0",
+      "displayName": "",
+      "id": "1dab0",
+      "name": "TeachingA_floor.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0fa00": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@0fa00",
+      "displayName": "",
+      "id": "0fa00",
+      "name": "TeachingA_glass.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e182": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@7e182",
+      "displayName": "",
+      "id": "7e182",
+      "name": "TeachingA_inside.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b86dd": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@b86dd",
+      "displayName": "",
+      "id": "b86dd",
+      "name": "TeachingA_rail.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e8789": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@e8789",
+      "displayName": "",
+      "id": "e8789",
+      "name": "TeachingA_wall.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8e3f": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@f8e3f",
+      "displayName": "",
+      "id": "f8e3f",
+      "name": "TeachingA_board.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e72b": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@7e72b",
+      "displayName": "",
+      "id": "7e72b",
+      "name": "TeachingA_chair.material",
+      "userData": {
+        "gltfIndex": 13
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f838c": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@f838c",
+      "displayName": "",
+      "id": "f838c",
+      "name": "TeachingA_light.material",
+      "userData": {
+        "gltfIndex": 14
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2faa3": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@2faa3",
+      "displayName": "",
+      "id": "2faa3",
+      "name": "TeachingA_metal.material",
+      "userData": {
+        "gltfIndex": 15
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8c01e": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8c01e",
+      "displayName": "",
+      "id": "8c01e",
+      "name": "TeachingA_screen.material",
+      "userData": {
+        "gltfIndex": 16
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8b5bb": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@8b5bb",
+      "displayName": "",
+      "id": "8b5bb",
+      "name": "TeachingA_screenText.material",
+      "userData": {
+        "gltfIndex": 17
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45b6f": {
+      "importer": "gltf-material",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@45b6f",
+      "displayName": "",
+      "id": "45b6f",
+      "name": "TeachingA_wood.material",
+      "userData": {
+        "gltfIndex": 18
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "865ad": {
+      "importer": "gltf-scene",
+      "uuid": "3cfc27c1-d183-419f-914d-20f6b58052c5@865ad",
+      "displayName": "",
+      "id": "865ad",
+      "name": "CampusTeachingAVisual.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@31065",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@aa21e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@dfac7",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0df9c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e2bed",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@caf2b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8ac8b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@53098",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@63cd3",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@38af4",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@5f811",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c4aaf",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9f321",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e0735",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@63d2a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1cfdd",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e0266",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c86f9",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@15d4b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e7748",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@ee50f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c82f6",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9384f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b6e23",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@37996",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1f4ec",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@dd736",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@84103",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b984e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9be6b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@ad8cc",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@190a3",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@324f1",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b01f3",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@38d7e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9c130",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@52db7",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@881c0",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0bdf5",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9bc8b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@4f75e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2df97",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cfc03",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@bc1a2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cd30c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@74db5",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c2ebe",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b7972",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@503ca",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@a537a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@175da",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@d1299",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8af7e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8737e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9e5a5",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1e198",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c800d",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@60e0f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c4111",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e17c2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@090ae",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@eff31",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@ee59e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c0d62",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@dd0e2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@74367",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@156c2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@57c9b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@a1cb6",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cdd7b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@53935",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@27e8f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0b83b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cd397",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@88631",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@86a17",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2fb1a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@bfbf3",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@6f006",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@f0702",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e2732",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8d94b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@7ce41",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@d27a4",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@670fe",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e691f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@7064a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@54dc0",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@663a5",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9d731",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9ce58",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@d7706",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@52eb8",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@f0149",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@52129",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@3a62a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@17a0f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c22e9",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c41fa",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@5d5db",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0b62a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@13e1d",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@3fc43",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@dc7ea",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@21bac",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@353bc",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9ea6a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1ceba",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@a928e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@5e97c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0b1be",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8b31d",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9e5bd",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@983a5",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@65512",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@62cb8",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1baa4",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@51996",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@f78fe",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@7d465",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@348f2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@91805",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2d881",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@eeb57",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@62c78",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@40ef4",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2517e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b78ea",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@54ffa",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e7b7e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2b359",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@aa04b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@d3515",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@17f76",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@9dbe2",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@837b8",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@03715",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0dc58",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0b97b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0ba4a",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@11e99",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cb272",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@098ea",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e1203",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0aeb7",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@cc615",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@5f636",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@df729",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@78a0c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@55865",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@72f83"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1384c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@ce778",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2c82b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@10515",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2d446",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@c1944",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@68432",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@1dab0",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@0fa00",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@7e182",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@b86dd",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@e8789",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@f8e3f",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@7e72b",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@f838c",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@2faa3",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8c01e",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@8b5bb",
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@45b6f"
+      ],
+      "scenes": [
+        "3cfc27c1-d183-419f-914d-20f6b58052c5@865ad"
+      ]
+    }
+  }
+}

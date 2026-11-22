@@ -14,6 +14,10 @@ blender --background --python build_teaching_b.py
 python3 package_preview.py
 ```
 
-预览支持旋转缩放、分层、屋顶显隐及鼠标开关门。门铰链参数保存在GLB extras中；尚未接入主校园人物碰撞、E键交互和地图落位。
+预览支持旋转缩放、分层、屋顶显隐及鼠标开关门。门铰链参数保存在GLB extras中。该模型已接入主校园人物碰撞、E键交互和地图，位置在A楼东北侧，与圆台和校门中轴对齐，南侧楼梯底部标记与A楼正门外标记齐平，两楼最近处约8.7米；详见 [主校园接入说明](../../docs/campus-teaching-b-integration.md)。
 
 楼体、花池、植物、门窗和栏杆为本项目原创参数几何，B字采用Blender内置字体。预览依赖固定版本three.js 0.180.0；在上级`models/`运行`npm ci`准备，MIT许可与来源记录见`../licenses/`。
+
+南侧大楼梯高段下方现有东西贯通的平地通道，尺寸与位置由 `spec.json` 的 `grandStairUnderpass` 定义，花台侧墙同步开口，上方踏步保持连续。
+
+楼梯和两侧花台下沿由 `grandStairUnderpass.undersideProfile` 定义为连续的斜线、水平平台、斜线轮廓，替代局部挖洞造型。

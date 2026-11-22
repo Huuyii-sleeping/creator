@@ -1,31 +1,41 @@
 {
   "source": "User-approved Teaching A fourth design; original parametric geometry; Noto Sans SC OFL lettering",
-  "sha256": "9fdd6062a3c41503f3a11e8d193a7f0f2525abc0d14f9dde5a10e061d1561b19",
-  "bytes": 30438456,
-  "meshBatches": 78,
-  "triangles": 470256,
+  "sha256": "79d8039f3c4ab1847602cee3f52e3532cfb6d780bdb78f4a5fdbd2a9c3791265",
+  "bytes": 24384760,
+  "meshBatches": 72,
+  "triangles": 390624,
   "maxBatchVertices": 48000,
   "classrooms": 39,
   "seats": 1404,
   "doors": 80,
   "stairLinks": 6,
+  "corridorEnclosure": {
+    "radius": 15.77,
+    "windowSill": 0.85,
+    "windowTop": 2.85,
+    "moduleAngle": 15,
+    "windowAngle": 10
+  },
   "floors": 4,
   "frontStairOrientationLocked": true,
   "frontStairAngle": 135,
+  "frontStairFirstFlightDirection": "inward",
+  "frontStairEntryRadius": 15.6,
+  "frontStairOpeningWidth": 6.2,
   "corridorWidth": 3.5,
+  "sourceHashes": {
+    "assets/scripts/world/CampusTeachingABuilder.ts": "4b5b6f83ad9a738914c512b39cee6335aade60ad29fe458c8c772d7764693527",
+    "assets/scripts/world/CampusTeachingADiagnostics.ts": "ee918c34598e96ae4a264f65caddc893d935cf7f8458c09404485a5ea1c96509",
+    "assets/scripts/world/CampusTeachingAGeometry.ts": "fac39fc39169d9b636923cde8acc3b18b2a73dd5e1a4e166135108737bb900c4",
+    "assets/scripts/world/CampusTeachingALayout.ts": "836ceee04e65f89f30647b672c69f3a35a3327dcc662f03737e5b337125d7b62",
+    "assets/scripts/world/CampusTeachingAMapDrawing.ts": "bda56e48332c404e90a14d80b82a5ce569ae5dbad3b9ae7b6e6bef28f9524afe",
+    "assets/scripts/world/TeachingAIntegration.ts": "bb9e2cc1e2283af277d3d9cf4adbfb7ff63a01ed7596d46648243a792a7cc178"
+  },
   "estimates": [
     "56m outer diameter",
     "31.5m courtyard diameter",
     "3.6m floor height",
     "classroom count and 36 seats per room",
     "exterior colors and planting"
-  ],
-  "sourceHashes": {
-    "assets/scripts/world/CampusTeachingAMapDrawing.ts": "bda56e48332c404e90a14d80b82a5ce569ae5dbad3b9ae7b6e6bef28f9524afe",
-    "assets/scripts/world/CampusTeachingADiagnostics.ts": "56493337adc6cace3668972d0955c0a0b83d0613c5d41557ffcbcc205073b1e6",
-    "assets/scripts/world/CampusTeachingAGeometry.ts": "fac39fc39169d9b636923cde8acc3b18b2a73dd5e1a4e166135108737bb900c4",
-    "assets/scripts/world/TeachingAIntegration.ts": "bb9e2cc1e2283af277d3d9cf4adbfb7ff63a01ed7596d46648243a792a7cc178",
-    "assets/scripts/world/CampusTeachingABuilder.ts": "74a4cbf59864335638bdccacf34fafc7a5a0f1e5f04b997b76c5fc80c160fce1",
-    "assets/scripts/world/CampusTeachingALayout.ts": "81e3360ab0d7dc8f6aad344eb33eeab3910d428fd5725e149b5de629b7ffbab9"
-  }
+  ]
 }

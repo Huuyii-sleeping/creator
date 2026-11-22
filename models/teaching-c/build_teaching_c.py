@@ -2,14 +2,15 @@
 Common original mesh primitives reused from this repository's Teaching B generator.
 """
 from pathlib import Path
-import hashlib,json,math
+import hashlib,json,math,sys
 import bpy,bmesh
 from mathutils import Vector
 OUT=Path(__file__).resolve().parent
 S=json.loads((OUT/'spec.json').read_text())
+BASE=S['firstFloorM']
 H=S['floorHeightM']; WALL=S['wallM']; SLAB=S['slabM']
 R=S['outerRadiusM']; C=S['courtyardRadiusM']; L=S['straightLengthM']/2
-BATCHES={}; GROUPS={}; DOORS=[]; ROOMS=[]; STAIRS=[]; PORTALS=[]
+BATCHES={}; GROUPS={}; DOORS=[]; ROOMS=[]; STAIRS=[]; PORTALS=[]; ENTRANCE_STEPS=[]
 FACES=[(0,3,2,1),(4,5,6,7),(0,1,5,4),(3,7,6,2),(0,4,7,3),(1,2,6,5)]
 CORNERS=[(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]
 
@@ -153,12 +154,12 @@ def glass_window(group,f,u,v,y,w,h=1.8,sill=.85):
     box(group,'slab',(u,y+sill-.035,v+.03),(w+.10,.07,.28),f)
 
 
-def door(group,floor,f,u,v,y,w,name,glass=False,double=False,h=None):
+def door(group,floor,f,u,v,y,w,name,glass=False,double=False,h=None,right_hinge=False):
     h=h or S['doorHeightM']
     count=2 if double else 1
     for i in range(count):
-        sign=1 if i==0 else -1
-        hinge=u-w/2 if i==0 else u+w/2
+        sign=1 if i==0 and not right_hinge else -1
+        hinge=u-w/2 if sign==1 else u+w/2
         name_node=f'Door_{name}_{i+1}'
         pivot=empty(name_node,GROUPS[group],point(f,hinge,y,v))
         pivot['kind']='door';pivot['floor']=floor;pivot['label']=name
@@ -224,7 +225,7 @@ def stadium_points(radius):
     return [arc_point(L,radius,-math.pi/2+i*math.pi/n) for i in range(n+1)]+[arc_point(-L,radius,math.pi/2+i*math.pi/n) for i in range(n+1)]
 
 
-def slab(group,y,holes=False,mat='floor'):
+def slab(group,y,holes=False,mat='floor',depth=SLAB):
     poly=[]
     poly.append([(-L,-R),(L,-R),(L,-C),(-L,-C)])
     poly.append([(-L,C),(L,C),(L,R),(-L,R)])
@@ -242,7 +243,7 @@ def slab(group,y,holes=False,mat='floor'):
                 pieces=next_pieces
         for piece in pieces:
             area=abs(sum(p[0]*q[1]-q[0]*p[1] for p,q in zip(piece,piece[1:]+piece[:1])))/2
-            if area>1e-7: prism(group,mat,piece,y-SLAB,y)
+            if area>1e-7: prism(group,mat,piece,y-depth,y)
 
 
 def curved_wall(group,mat,cx,r,start,end,y,height,holes=()):
@@ -271,8 +272,68 @@ def curved_windows(group,cx,r,start,end,y,sill=.85,h=1.8):
         glass_window(group,f,0,normal,y,width,h,sill)
 
 
+def classroom_group(room):
+    name='ClassroomInterior_'+room['name']
+    GROUPS[name]=empty(name,GROUPS[f"Floor_{room['floor']+1:02d}"])
+    GROUPS[name]['kind']='classroomInterior'
+    return name
+
+
+def teaching_front(group,f,y,scale=1):
+    # Same palette, heights and board/lectern details as Teaching A.
+    box(group,'frame',(0,y+1.55,.14),(2.75*scale,1.52,.085),f)
+    box(group,'screen',(0,y+1.55,.19),(2.55*scale,1.32,.035),f)
+    for side in [-1,1]:box(group,'board',(side*2*scale,y+1.55,.14),(scale,1.45,.07),f)
+    for height in [1.34,1.56,1.78]:box(group,'screenText',(0,y+height,.213),(1.55*scale,.024,.008),f)
+    box(group,'slab',(0,y+.05,.66),(5.1*scale,.1,1.08),f)
+    box(group,'wood',(0,y+.88,.85),(1.4,.065,.6),f)
+    for u in [-.55,.55]:box(group,'metal',(u,y+.46,.85),(.055,.72,.48),f)
+
+
+def student_seat(group,f,u,v,y):
+    box(group,'wood',(u,y+.75,v),(.65,.055,.45),f)
+    for x in [-.25,.25]:
+        for z in [-.15,.15]:box(group,'metal',(u+x,y+.35,v+z),(.035,.70,.035),f)
+    box(group,'metal',(u,y+.27,v),(.55,.025,.025),f)
+    chair=v+.51
+    box(group,'chair',(u,y+.44,chair),(.39,.06,.40),f)
+    box(group,'chair',(u,y+.74,chair+.18),(.39,.42,.04),f)
+    for x in [-.155,.155]:
+        for z in [-.155,.155]:box(group,'metal',(u+x,y+.2,chair+z),(.027,.4,.027),f)
+    return {'deskM':point(f,u,y+.75,v),'chairM':point(f,u,y+.44,chair),'frame':f}
+
+
+def rectangular_classroom(room,f,u,width,y):
+    g=classroom_group(room)
+    # Corridor-side doors are at the front and back of the normal teaching axis.
+    origin=point(f,u-width/2,0,(C+S['corridorWidthM']+R)/2)
+    axis=frame(origin[0],origin[2],math.atan2(f[3],f[2])-math.pi/2)
+    teaching_front(g,axis,y)
+    seats=[student_seat(g,axis,x,2.0+row*.96,y) for row in range(5) for x in [-3.0,-2.08,-1.16,1.16,2.08,3.0]]
+    for distance in [2.4,5.7]:box(g,'light',(0,y+3.2,distance),(1.25,.035,.38),axis)
+    room['interior']={'seats':seats,'rows':5,'columns':6,'boardFrame':axis,'boardScale':1,
+        'frontAisleM':2.0,'rearAisleM':width-(2.0+4*.96+.71),'centralAisleM':1.67}
+
+
+def curved_classroom(room,cx,a,b,y):
+    g=classroom_group(room);mid=(a+b)/2
+    f=frame(cx,0,mid-math.pi/2)
+    board=point(f,0,0,room['innerRadiusM'])
+    teaching_front(g,frame(board[0],board[2],mid-math.pi/2),y,.58)
+    seats=[]
+    for row in range(6):
+        for u in [-2.35,-1.35,1.35,2.35]:
+            radius=17.5+row*.96
+            at=mid+math.atan2(u,radius)
+            # Radial rows and chairs face the central board, like Teaching A.
+            seats.append(student_seat(g,frame(cx,0,at-math.pi/2),0,math.hypot(u,radius),y))
+    box(g,'light',point(f,0,y+3.2,19.5),(1.25,.035,.38))
+    room['interior']={'seats':seats,'rows':6,'columns':4,'boardFrame':frame(board[0],board[2],mid-math.pi/2),'boardScale':.58,
+        'frontAisleM':2.5,'rearAisleM':R-math.hypot(2.35,22.3)-.71,'centralAisleM':2.05}
+
+
 def straight_floor(floor,group):
-    y=floor*H;height=H-SLAB;front=C+S['corridorWidthM']
+    y=BASE+floor*H;height=H-SLAB;front=C+S['corridorWidthM']
     n=round(2*L/S['straightRoomWidthM']);w=2*L/n
     for sign in (-1,1):
         f=frame(0,0,0 if sign==1 else math.pi)
@@ -287,9 +348,13 @@ def straight_floor(floor,group):
                     outer_holes.append((u,w-1,.85,1.8));glass_window(group,f,u,R,y,w-1)
                 continue
             outer_holes.append((u,w-1.15,.85,1.8));glass_window(group,f,u,R,y,w-1.15)
-            front_holes.append((u,1.15,0,S['doorHeightM']))
-            door(group,floor,f,u,front,y,1.15,f'Classroom_{floor+1}_{"S" if sign==1 else "N"}{i+1:02d}')
-            ROOMS.append({'name':f'{floor+1}{"S" if sign==1 else "N"}{i+1:02d}','floor':floor,'shape':'rectangle','centerM':point(f,u,y,(front+R)/2),'widthM':w,'depthM':R-front})
+            label=f'Classroom_{floor+1}_{"S" if sign==1 else "N"}{i+1:02d}'
+            for end,at in [('Front',u-w/2+1.1),('Rear',u+w/2-.8)]:
+                front_holes.append((at,1.15,0,S['doorHeightM']))
+                door(group,floor,f,at,front,y,1.15,label+'_'+end,right_hinge=end=='Rear')
+            room={'name':f'{floor+1}{"S" if sign==1 else "N"}{i+1:02d}','floor':floor,'shape':'rectangle','centerM':point(f,u,y,(front+R)/2),'widthM':w,'depthM':R-front,'doorLabels':[label+'_Front',label+'_Rear']}
+            ROOMS.append(room)
+            rectangular_classroom(room,f,u,w,y)
         # Adjacent bays share a single partition. The central two south bays form the lobby.
         for j in range(1,n):
             u=-L+j*w
@@ -312,8 +377,8 @@ def straight_floor(floor,group):
                     glass_window(group,f,u,C,y,2.35,1.8,.9)
             if floor==0:
                 door(group,floor,f,0,R,y,S['mainDoorWidthM'],'MainEntrance',True,True,2.85)
-                # All ground-floor approaches are level, with no external second-floor stair.
-                PORTALS.append({'name':'MainLobbyRoute','floor':0,'centerM':[0,1.3,(R+front)/2],'widthM':16,'heightM':height,'frame':f})
+                # Ground-floor entrance steps are generated from the matching door portals.
+                PORTALS.append({'name':'MainLobbyRoute','floor':0,'centerM':[0,y+1.3,(R+front)/2],'widthM':16,'heightM':height,'frame':f})
         line_wall(group,'wall',f,R,-L,L,y,height,outer_holes)
         line_wall(group,'inside',f,C,-L,L,y,height,inner_holes)
         line_wall(group,'inside',f,front,-L,L,y,height,front_holes)
@@ -321,7 +386,7 @@ def straight_floor(floor,group):
 
 
 def arc_floor(floor,group):
-    y=floor*H;height=H-SLAB;front=C+S['corridorWidthM']
+    y=BASE+floor*H;height=H-SLAB;front=C+S['corridorWidthM']
     for wing,cx,start in [('L',-L,math.pi/2),('R',L,-math.pi/2)]:
         for i in range(S['curveRoomsPerEnd']):
             a=start+i*ARC_STEP;b=a+ARC_STEP;mid=(a+b)/2
@@ -353,9 +418,14 @@ def arc_floor(floor,group):
                 curved_wall(group,'inside',cx,C,a,b,y,height,[(mid,C*(ARC_STEP-.05),.9,1.8)])
                 curved_windows(group,cx,C,a,b,y,.9)
                 dw=1.15
-                curved_wall(group,'inside',cx,front,a,b,y,height,[(mid,dw,0,S['doorHeightM'])])
-                door(group,floor,f,0,front,y,dw,f'Classroom_{floor+1}_{wing}{i+1:02d}')
-                ROOMS.append({'name':f'{floor+1}{wing}{i+1:02d}','floor':floor,'shape':'annular-sector','centerM':point(f,0,y,(front+R)/2),'angleRange':[a,b],'centerX':cx,'innerRadiusM':front,'outerRadiusM':R})
+                label=f'Classroom_{floor+1}_{wing}{i+1:02d}'
+                angles=[a+.055,b-.055]
+                curved_wall(group,'inside',cx,front,a,b,y,height,[(at,dw,0,S['doorHeightM']) for at in angles])
+                for end,at in zip(['Front','Rear'],angles):
+                    door(group,floor,frame(cx,0,at-math.pi/2),0,front,y,dw,label+'_'+end,right_hinge=end=='Rear')
+                room={'name':f'{floor+1}{wing}{i+1:02d}','floor':floor,'shape':'annular-sector','centerM':point(f,0,y,(front+R)/2),'angleRange':[a,b],'centerX':cx,'innerRadiusM':front,'outerRadiusM':R,'doorLabels':[label+'_Front',label+'_Rear']}
+                ROOMS.append(room)
+                curved_classroom(room,cx,a,b,y)
             # Partition at each arc boundary; one shared radial wall per boundary.
             if i==0:
                 ff=frame(cx,0,a-math.pi/2)
@@ -387,7 +457,7 @@ def flight(group,f,u,width,v0,direction,y,rise,count,run,identifier):
 
 
 def stairs(floor):
-    group=f'Floor_{floor+1:02d}';next_group=f'Floor_{floor+2:02d}';y=floor*H
+    group=f'Floor_{floor+1:02d}';next_group=f'Floor_{floor+2:02d}';y=BASE+floor*H
     run=S['stairRisersPerHalf']*S['stairTreadM'];depth=S['stairLandingM'];count=S['stairRisersPerHalf']
     f=frame();near=C-1.4;far=near-run;half=4.55
     flight(group,f,0,S['centralFlightWidthM'],near,-1,y,H/2,count,run,f'Central_{floor+1}_middle')
@@ -413,14 +483,37 @@ def stairs(floor):
         railing(next_group,point(f,-rear['halfWidth'],y+H,end),point(f,rear['halfWidth'],y+H,end))
 
 
+def entrance_steps():
+    # Seven doors connect outdoor ground/courtyard at y=0 to the raised first floor.
+    # A short landing and two shallow risers replace the former level approaches.
+    for portal in PORTALS:
+        name=portal['name']
+        if portal['floor']!=0 or name.startswith('Classroom_') or name=='MainLobbyRoute': continue
+        f=portal['frame'];u,v=local(f,(portal['centerM'][0],portal['centerM'][2]))
+        direction=-1 if 'Courtyard' in name else 1
+        width=portal['widthM']+.7;count=S['entranceStepCount'];tread=S['entranceStepTreadM'];landing=S['entranceLandingM']
+        extent=landing+count*tread
+        for i in range(count):
+            near=-.18;far=extent-i*tread;top=BASE*(i+1)/count
+            # 2mm separation at the overlapping threshold avoids coplanar slab faces.
+            if i==count-1: top-=.002
+            box('EntranceSteps','slab',(u,top/2,v+direction*(near+far)/2),(width,top,far-near),f)
+            edge=v+direction*far
+            box('EntranceSteps','frame',(u,top+.002,edge-direction*.035),(width-.08,.004,.045),f)
+        ENTRANCE_STEPS.append({'id':name,'frame':f,'widthM':width,'count':count,'heightM':BASE,
+            'treadM':tread,'landingM':landing,'extentM':extent,'direction':direction,
+            'outsideM':point(f,u,0,v+direction*(extent+.8)),
+            'insideM':point(f,u,BASE,v-direction*.9)})
+
+
 def front_radius(): return C+S['corridorWidthM']
 
 
 def enclosures():
     near=C;front=C-1.4-S['stairRisersPerHalf']*S['stairTreadM']-S['stairLandingM']-.2
-    half=4.85;th=.2;roof_y=S['floors']*H
+    half=4.85;th=.2;roof_y=BASE+S['floors']*H
     for floor in range(S['floors']):
-        g=f'StairEnclosure_{floor+1:02d}';y=floor*H;height=H if floor<S['floors']-1 else H-SLAB
+        g=f'StairEnclosure_{floor+1:02d}';y=BASE+floor*H;height=H if floor<S['floors']-1 else H-SLAB
         box(g,'inside',(0,y+height/2,front),(2*half+th,height,th))
         for s in (-1,1): box(g,'inside',(s*half,y+height/2,(front+near)/2),(th,height,near-front))
     # Courtyard pavement already forms the ground of this enclosure; avoid duplicate surfaces.
@@ -428,7 +521,7 @@ def enclosures():
 
 
 def roof():
-    y=S['floors']*H;slab('Roof',y,False,'slab')
+    y=BASE+S['floors']*H;slab('Roof',y,False,'slab')
     for sign in (-1,1):
         f=frame(0,0,0 if sign==1 else math.pi)
         box('Roof','wall',(0,y+.38,R),(2*L,.76,WALL),f)
@@ -491,28 +584,33 @@ def main():
     bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
     bpy.context.scene.unit_settings.system='METRIC'
     root=empty(S['assetName']);root['source']='Original Teaching C from user sketch and clarification, 2026-11-04'
-    root['status']='standalone draft';root['units']='metres';root['shape']='stadium perimeter; one open courtyard'
+    root['status']='campus-adapted source; placement applied by main game';root['units']='metres';root['shape']='stadium perimeter; one open courtyard'
     for floor in range(S['floors']):
         g=f'Floor_{floor+1:02d}';GROUPS[g]=empty(g,root);GROUPS[g]['kind']='floor';GROUPS[g]['floor']=floor
         e=f'StairEnclosure_{floor+1:02d}';GROUPS[e]=empty(e,GROUPS[g]);GROUPS[e]['kind']='stairEnclosure'
-    for g in ['Roof','Courtyard']: GROUPS[g]=empty(g,root);GROUPS[g]['kind']=g
+    for g in ['Roof','Courtyard','Foundation','EntranceSteps']: GROUPS[g]=empty(g,root);GROUPS[g]['kind']=g
     GROUPS['StairRoof']=empty('StairRoof',GROUPS['Roof']);GROUPS['StairRoof']['kind']='stairEnclosure'
     prism('Courtyard','yard',stadium_points(C),-.18,0)
+    slab('Foundation',BASE-SLAB,False,'slab',BASE-SLAB+.05)
+    front=C-1.4-S['stairRisersPerHalf']*S['stairTreadM']-S['stairLandingM']-.2
+    box('Foundation','floor',(0,(BASE-.05)/2,(front+C)/2),(9.9,BASE+.05,C-front))
     for floor in range(S['floors']):
-        g=f'Floor_{floor+1:02d}';slab(g,floor*H,floor>0);straight_floor(floor,g);arc_floor(floor,g)
+        g=f'Floor_{floor+1:02d}';slab(g,BASE+floor*H,floor>0);straight_floor(floor,g);arc_floor(floor,g)
     for floor in range(S['floors']-1): stairs(floor)
-    enclosures();roof();mats=materials();meshes=link_batches(mats)
+    enclosures();roof();entrance_steps();mats=materials();meshes=link_batches(mats)
     curve=bpy.data.curves.new('TeachingCLabel','FONT');curve.body='C';curve.size=1.6;curve.align_x='CENTER';curve.extrude=.02
     label=bpy.data.objects.new('TeachingCLabel',curve);bpy.context.collection.objects.link(label)
-    label.parent=GROUPS['Floor_01'];label.location=p3((0,3.05,R+.13));label.rotation_euler=(math.pi/2,0,0);curve.materials.append(mats['frame'])
+    label.parent=GROUPS['Floor_01'];label.location=p3((0,BASE+3.05,R+.13));label.rotation_euler=(math.pi/2,0,0);curve.materials.append(mats['frame'])
     bpy.context.view_layer.objects.active=label;label.select_set(True);bpy.ops.object.convert(target='MESH');label.select_set(False)
     for obj in bpy.context.scene.objects: obj.select_set(True)
     glb=OUT/'CampusTeachingCVisual.glb'
     bpy.ops.export_scene.gltf(filepath=str(glb),export_format='GLB',use_selection=True,export_yup=True,export_extras=True,export_texcoords=False,export_cameras=False,export_lights=False,export_tangents=False)
-    manifest={'asset':S['assetName'],'spec':S,'glbBytes':glb.stat().st_size,'sha256':hashlib.sha256(glb.read_bytes()).hexdigest(),'meshTriangles':sum(m['triangles'] for m in meshes),'meshBatches':meshes,'rooms':ROOMS,'doors':DOORS,'stairs':STAIRS,'portals':PORTALS,'rearStairs':REAR,'coordinateConvention':'metres; Y up, X east, Z south; drawing front is positive Z; compass not confirmed','integration':'standalone; no game, map, shared runtime or build writes','sources':'Original geometry with common primitives from original Teaching B; no image textures; Blender built-in C lettering; pinned MIT three.js for preview'}
+    manifest={'asset':S['assetName'],'spec':S,'glbBytes':glb.stat().st_size,'sha256':hashlib.sha256(glb.read_bytes()).hexdigest(),'meshTriangles':sum(m['triangles'] for m in meshes),'meshBatches':meshes,'rooms':ROOMS,'doors':DOORS,'stairs':STAIRS,'portals':PORTALS,'rearStairs':REAR,'entranceSteps':ENTRANCE_STEPS,'coordinateConvention':'metres; Y up; source front is positive Z; main game rotates -90 degrees to face west','integration':'source model; main-game exporter supplies physics and campus placement','sources':'Original geometry with common primitives from original Teaching B; no image textures; Blender built-in C lettering; pinned MIT three.js for preview'}
     (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
     print('MODEL',json.dumps({'bytes':manifest['glbBytes'],'triangles':manifest['meshTriangles'],'rooms':len(ROOMS),'doorLeaves':len(DOORS),'flights':len(STAIRS)}),flush=True)
-    render_previews();bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'CampusTeachingC.blend'));print('DONE',flush=True)
+
+    if '--skip-previews' not in sys.argv: render_previews()
+    bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'CampusTeachingC.blend'));print('DONE',flush=True)
 
 
 if __name__=='__main__': main()
