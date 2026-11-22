@@ -57,3 +57,12 @@ export function groundSurfaceMeshData(regions: readonly Bounds2D[], height = 0):
   }
   return {positions,normals,uvs,indices};
 }
+
+// Short triangles keep Ammo raycasts and capsule contacts stable on large campus aprons.
+export function tileGroundRegions(regions:readonly Bounds2D[],span=8):Bounds2D[]{
+  if(!Number.isFinite(span)||span<=0)throw new RangeError("Ground tile span must be positive");
+  const tiles:Bounds2D[]=[];
+  for(const b of regions)for(let x=b.west;x<b.east;x+=span)for(let z=b.north;z<b.south;z+=span)
+    tiles.push({west:x,east:Math.min(x+span,b.east),north:z,south:Math.min(z+span,b.south)});
+  return tiles;
+}

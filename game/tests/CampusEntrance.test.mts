@@ -14,7 +14,7 @@ const {PHYSICAL_DIMENSIONS} = await import("../assets/scripts/world/PhysicalDime
 const {createMapDestinations, isWithinMapWorld} = await import("../assets/scripts/world/CampusMapModel.ts");
 
 test("entrance has a longer vehicle gate and separate dual pedestrian passages", () => {
-  assert.equal(e.vehicle.east - e.vehicle.west, 6);
+  assert.equal(e.vehicle.east - e.vehicle.west, 10);
   assert.equal(e.bodyXs.length, 3); assert.equal(e.lanes.length, 2);
   for (const lane of e.lanes) {
     assert.ok(lane.east - lane.west > .96, "capsule and skin clearance");
@@ -38,15 +38,14 @@ test("curved planter clears the already opened northeast court gate leaves", () 
   assert.ok(e.guard.north <= e.vehicle.z - s.gateBodyDepthM / 2);
   assert.ok(e.guard.south >= e.vehicle.z + s.gateBodyDepthM / 2);
 });
-test("reduced planter and gate group adjoin the court without a wide empty strip", () => {
+test("widened planter keeps its court anchor and extends the gate group eastward", () => {
   const court = createCourtLayout();
   assert.ok(Math.abs(e.planter.west - court.outerBounds.east - s.courtSideGapM) < 1e-8);
   assert.equal(e.ground.west, court.outerBounds.east);
   assert.ok(isInsideEntrancePlanter(e.planter.west + 5, -6));
   assert.equal(isInsideEntrancePlanter(e.planter.west - .1, -6), false);
-  assert.ok(e.planter.east - e.planter.west < 20);
-  assert.ok(Math.abs(e.planter.east - e.planter.west - 19.25) < 1e-8);
-  assert.ok(Math.abs(e.planter.east - (69.6 - e.attachment.shiftWestM)) < 1e-8);
+  assert.ok(Math.abs(e.planter.east - e.planter.west - 35.25) < 1e-8);
+  assert.ok(Math.abs(e.planter.east - (69.6 - e.attachment.shiftWestM + s.planterExtensionEastM)) < 1e-8);
   assert.ok(Math.abs(e.vehicle.west - e.planter.east - 1) < 1e-8);
   assert.ok(e.collisions.filter(c => c.name.startsWith("PlanterArcWall")).every(c => c.position[0] >= e.planter.west - .1));
   const screen = e.collisions.find(c => c.name === "PublicityScreen")!;
@@ -132,6 +131,8 @@ test("static GLB and manifest preserve the generated physical layout", async () 
   assert.equal(manifest.glbSha256, createHash("sha256").update(bytes).digest("hex"));
   assert.equal(manifest.layout.spec.vehicleClearWidthM, s.vehicleClearWidthM);
   assert.deepEqual(manifest.layout.bodyXs, e.bodyXs);
+  assert.deepEqual(manifest.layout.guard, e.guard);
+  assert.equal(manifest.objects.find(o => o.name === "GuardSouthSill")?.size[0], s.guardRoomWidthM);
   assert.deepEqual(manifest.layout.planter, e.planter);
   assert.deepEqual(manifest.layout.boundary, e.boundary);
   assert.equal(manifest.objects.find(o => o.name === "SchoolNameLetters")?.text, "第二中学");

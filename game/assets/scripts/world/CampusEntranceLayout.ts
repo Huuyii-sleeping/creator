@@ -8,6 +8,7 @@ export const ENTRANCE_SPEC = {
   wallHeightM: 0.45,
   wallThicknessM: 0.2,
   planterTrimWestM: 12.5,
+  planterExtensionEastM: 16,
   courtSideGapM: 0.2,
   stepHeightM: 0.15,
   stepWidthM: 0.9,
@@ -15,11 +16,11 @@ export const ENTRANCE_SPEC = {
   signPanelBottomM: 0.6,
   signFrameTopM: 2.55,
   signBayLengthM: 1.4,
-  vehicleClearWidthM: 6,
+  vehicleClearWidthM: 10,
   vehiclePackedWidthM: 0.9,
   vehicleHeightM: 1.5,
   vehicleDepthM: 0.35,
-  vehicleSegments: 12,
+  vehicleSegments: 20,
   gateBodyWidthM: 0.4,
   gateBodyHeightM: 1.05,
   gateBodyDepthM: 1.6,
@@ -27,8 +28,8 @@ export const ENTRANCE_SPEC = {
   terminalHeightM: 1.55,
   barrierBottomM: 0.3,
   barrierHeightM: 0.7,
-  guardRoomWidthM: 4,
-  guardRoomDepthM: 3,
+  guardRoomWidthM: 6,
+  guardRoomDepthM: 4.5,
   guardRoomHeightM: 3.2,
   guardWallThicknessM: 0.15,
   guardDoorWidthM: 1.2,
@@ -89,10 +90,14 @@ export function createCampusEntranceLayout(court: CourtLayoutModel = createCourt
     {x: x + 35.3, z: gate.max + 6.9},
   ];
   const trimmedCurve = trimEntranceCurveWest(originalCurve, originalCurve[0].x + ENTRANCE_SPEC.planterTrimWestM);
-  // Keep the reduced bed size and attach the entire entrance group to the
-  // court's east boundary. Do not leave the deleted strip as a wide gap.
+  // Anchor the bed at the court and widen it eastward to shift the gate axis.
   const shiftWestM = trimmedCurve[0].x + 0.05 - x - ENTRANCE_SPEC.courtSideGapM;
-  const curve = trimmedCurve.map(p => ({x: p.x - shiftWestM, z: p.z}));
+  const curveWest = trimmedCurve[0].x - shiftWestM;
+  const curveWidth = trimmedCurve[3].x - trimmedCurve[0].x;
+  const curve = trimmedCurve.map(p => ({
+    x: curveWest + (p.x - trimmedCurve[0].x) * (curveWidth + ENTRANCE_SPEC.planterExtensionEastM) / curveWidth,
+    z: p.z,
+  }));
   const end = curve[3];
   const gateZ = gate.center + 28.55;
   const vehicleWest = end.x + 1;
@@ -198,6 +203,8 @@ function trimEntranceCurveWest(curve: readonly {x: number; z: number}[], west: n
 }
 
 export const CAMPUS_ENTRANCE_LAYOUT = createCampusEntranceLayout();
+// Centre of the complete school entrance approach, including vehicle and student lanes.
+export const CAMPUS_ENTRANCE_AXIS_X = (CAMPUS_ENTRANCE_LAYOUT.signs[0].east + CAMPUS_ENTRANCE_LAYOUT.signs[1].west) / 2;
 
 export function isInsideEntrancePlanter(x: number, z: number, margin = 0): boolean {
   const p = CAMPUS_ENTRANCE_LAYOUT.planter;

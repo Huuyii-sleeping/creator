@@ -12,14 +12,18 @@ const {CAMPUS_ENTRANCE_LAYOUT: e, entranceCurvePoint} = await import("../assets/
 const {createCourtLayout} = await import("../assets/scripts/world/CourtLayout.ts");
 const {createMapDestinations, isWithinMapWorld} = await import("../assets/scripts/world/CampusMapModel.ts");
 
-test("20m round planter moves north and keeps both car passages as wide as the gate", () => {
+test("30m round planter keeps its approved centre and apron independently of lawn radius", () => {
   assert.equal(l.center.x, (e.signs[0].east + e.signs[1].west) / 2);
-  assert.equal(l.center.z + s.radiusM, createCourtLayout().entrances.find(p => p.id === "northeast-wheeled-gate")!.center + 6.5 - 2.6);
-  assert.equal(s.radiusM, 20); assert.equal(s.heightM, .5);
+  assert.equal(l.center.z + s.siteAnchorRadiusM, createCourtLayout().entrances.find(p => p.id === "northeast-wheeled-gate")!.center + s.southEdgeOffsetZ);
+  assert.equal(s.radiusM, 30); assert.equal(s.heightM, .5);
+  assert.ok(Math.abs(l.center.z+58.6)<1e-8,"C and D building positions must stay anchored");
+  assert.ok(Math.abs(l.center.x - 77.7) < 1e-8);
+  assert.ok(Math.abs(l.extensionGround.west - 33.678) < 1e-8, "existing pool garden must remain anchored");
   assert.equal(s.sidePassageWidthM, e.vehicle.east - e.vehicle.west);
-  assert.ok(Math.abs(l.stone.z + 24.2) < 1e-8); assert.ok(Math.abs(l.pond.z + 22.25) < 1e-8);
-  assert.ok(Math.abs(l.center.x - s.radiusM - s.tileOuterProjectionM - l.extensionGround.west - s.sidePassageWidthM) < 1e-8);
-  assert.ok(Math.abs(l.extensionGround.east - l.center.x - s.radiusM - s.tileOuterProjectionM - s.sidePassageWidthM) < 1e-8);
+  assert.ok(Math.abs(l.stone.z - (l.center.z + s.stoneOffsetZ)) < 1e-8);
+  assert.ok(Math.abs(l.pond.z - (l.center.z + s.pondOffsetZ)) < 1e-8);
+  assert.ok(Math.abs(l.center.x - s.siteAnchorRadiusM - s.tileOuterProjectionM - l.extensionGround.west - s.sidePassageWidthM) < 1e-8);
+  assert.ok(Math.abs(l.extensionGround.east - l.center.x - s.siteAnchorRadiusM - s.tileOuterProjectionM - s.sidePassageWidthM) < 1e-8);
 });
 test("enlarged circle retains vehicle clearance beside the original flowerbed and signs", () => {
   for (let i = 0; i <= 1000; i++) {
@@ -39,11 +43,11 @@ test("north and east paving cover bypasses without overlapping the old ground su
   }
   assert.equal(overlap(l.groundSections[0], l.groundSections[1]), 0);
   assert.equal(overlap(l.groundSections[0], createCourtLayout().outerBounds), 0);
-  // The complete six-metre ring, including both turns, must stay on paving.
+  // The complete gate-width ring, including both turns, must stay on paving.
   for (let i = 0; i < 720; i++) for (const width of [.05, 3, s.sidePassageWidthM - .05]) {
     const r = s.radiusM + s.tileOuterProjectionM + width, a = i * Math.PI / 360;
     const x = l.center.x + Math.cos(a) * r, z = l.center.z + Math.sin(a) * r;
-    assert.ok([e.ground, ...l.groundSections].some(b => x >= b.west && x <= b.east && z >= b.north && z <= b.south), `six-metre passage leaves paving at ${x},${z}`);
+    assert.ok([e.ground, ...l.groundSections].some(b => x >= b.west && x <= b.east && z >= b.north && z <= b.south), `gate-width passage leaves paving at ${x},${z}`);
   }
   for (const d of createMapDestinations(createCourtLayout()).filter(p => p.group === "圆台景观")) {
     assert.ok([e.ground, ...l.groundSections].some(b => d.position.x >= b.west && d.position.x <= b.east && d.position.z >= b.north && d.position.z <= b.south));
@@ -108,7 +112,7 @@ test("generated round asset matches the common geometry and keeps the inscriptio
   assert.deepEqual(manifest.layout.layout, l);
   assert.equal(manifest.inscription, "blank at user request");
   assert.ok(manifest.meshBatches.length <= 13);
-  assert.ok(bytes.length < 20 * 1024 * 1024, "40m-wide landscaping asset exceeds the Web loading budget");
+  assert.ok(bytes.length < 20 * 1024 * 1024, "landscaping asset exceeds the Web loading budget");
   assert.ok(manifest.meshBatches.reduce((sum: number, m: {triangles: number}) => sum + m.triangles, 0) < 250000,
     "repeated bamboo details exceed the geometry budget");
 });

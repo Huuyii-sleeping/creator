@@ -88,7 +88,7 @@
       "name": "RoundGrassBladesMesh.mesh",
       "userData": {
         "gltfIndex": 1,
-        "triangleCount": 10089
+        "triangleCount": 10197
       },
       "ver": "1.1.1",
       "imported": true,
@@ -106,7 +106,7 @@
       "name": "RoundBambooStemsMesh.mesh",
       "userData": {
         "gltfIndex": 2,
-        "triangleCount": 66348
+        "triangleCount": 52212
       },
       "ver": "1.1.1",
       "imported": true,
@@ -124,7 +124,7 @@
       "name": "RoundBambooNodeBandsMesh.mesh",
       "userData": {
         "gltfIndex": 3,
-        "triangleCount": 34560
+        "triangleCount": 27090
       },
       "ver": "1.1.1",
       "imported": true,
@@ -142,7 +142,7 @@
       "name": "RoundBambooLeaves_leafMesh.mesh",
       "userData": {
         "gltfIndex": 4,
-        "triangleCount": 77306
+        "triangleCount": 61030
       },
       "ver": "1.1.1",
       "imported": true,
@@ -160,7 +160,7 @@
       "name": "RoundBambooLeaves_leafLightMesh.mesh",
       "userData": {
         "gltfIndex": 5,
-        "triangleCount": 12900
+        "triangleCount": 10178
       },
       "ver": "1.1.1",
       "imported": true,
@@ -214,7 +214,7 @@
       "name": "RoundWhiteWallTileMesh.mesh",
       "userData": {
         "gltfIndex": 9,
-        "triangleCount": 11340
+        "triangleCount": 16992
       },
       "ver": "1.1.1",
       "imported": true,

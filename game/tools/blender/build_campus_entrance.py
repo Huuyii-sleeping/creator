@@ -238,12 +238,13 @@ def build_guard_room(root, mats):
             mat = mats['roof'] if c['name'] == 'GuardFlatRoof' else mats['terminal'] if c['name'] == 'GuardOpenNorthDoor' else mats['guardWall']
             box(root, c['name'], c['position'], c['size'], mat, .01)
     t = SPEC['guardWallThicknessM']; h = SPEC['guardRoomHeightM']; z = g['south'] - t / 2
-    width, sill, window_h = 2.6, 1.0, 1.15
-    box(root, 'GuardSouthSill', (gx, sill / 2, z), (4, sill, t), mats['guardWall'])
+    room_width = SPEC['guardRoomWidthM']
+    width, sill, window_h = 3.8, 1.0, 1.15
+    box(root, 'GuardSouthSill', (gx, sill / 2, z), (room_width, sill, t), mats['guardWall'])
     top = sill + window_h
-    box(root, 'GuardSouthWindowLintel', (gx, (top + h) / 2, z), (4, h - top, t), mats['guardWall'])
+    box(root, 'GuardSouthWindowLintel', (gx, (top + h) / 2, z), (room_width, h - top, t), mats['guardWall'])
     for side in [-1, 1]:
-        jamb = (4 - width) / 2
+        jamb = (room_width - width) / 2
         box(root, 'GuardSouthWindowJamb', (gx + side * (width / 2 + jamb / 2), (sill + top) / 2, z), (jamb, window_h, t), mats['guardWall'])
     box(root, 'EntranceWindowGlass', (gx, sill + window_h / 2, z + .05), (width, window_h, .015), mats['glass'], 0)
     for y in [sill, top]:

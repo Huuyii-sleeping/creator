@@ -72,7 +72,7 @@
       "name": "Cube.286.mesh",
       "userData": {
         "gltfIndex": 1,
-        "triangleCount": 62232
+        "triangleCount": 107592
       },
       "ver": "1.1.1",
       "imported": true,
@@ -252,7 +252,7 @@
       "name": "EntranceLowShrubs_shrub.mesh",
       "userData": {
         "gltfIndex": 11,
-        "triangleCount": 69312
+        "triangleCount": 128592
       },
       "ver": "1.1.1",
       "imported": true,
@@ -270,7 +270,7 @@
       "name": "EntranceLowShrubs_shrubLight.mesh",
       "userData": {
         "gltfIndex": 12,
-        "triangleCount": 34656
+        "triangleCount": 64296
       },
       "ver": "1.1.1",
       "imported": true,

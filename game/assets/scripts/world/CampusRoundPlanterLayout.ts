@@ -1,15 +1,18 @@
-import {CAMPUS_ENTRANCE_LAYOUT as entrance, ENTRANCE_SPEC} from "./CampusEntranceLayout";
+import {CAMPUS_ENTRANCE_LAYOUT as entrance, CAMPUS_ENTRANCE_AXIS_X, ENTRANCE_SPEC} from "./CampusEntranceLayout";
 import {createCourtLayout, type Bounds2D} from "./CourtLayout";
 
-// User-approved placement and delegated metre-based sizes, 2026-10-28.
-const radiusM = 20;
+// Keep the approved campus axis, north/south anchor and existing apron fixed
+// independently of lawn radius so neighbouring buildings do not move.
+const radiusM = 30;
+const siteAnchorRadiusM = 34;
 const plantingScale = radiusM / 6.5;
 export const ROUND_PLANTER_SPEC = {
   radiusM, heightM: .5, tileRingWidthM: .3, tileOuterProjectionM: .022,
+  siteAnchorRadiusM,
   sidePassageWidthM: ENTRANCE_SPEC.vehicleClearWidthM,
   // Move north enough for gate-width clearance beside the existing flowerbed.
-  northAdjustmentM: 2.6, southEdgeOffsetZ: 6.5 - 2.6,
-  bambooHeightM: 2.8, bambooSpacingM: 1, bambooCrownRadiusM: .45,
+  northAdjustmentM: 6.6, southEdgeOffsetZ: 6.5 - 6.6,
+  bambooHeightM: 2.8, bambooSpacingM: 1.75, bambooCrownRadiusM: .45,
   bambooStartOffsetZ: 1.25 * plantingScale,
   arcEndOffsetZ: 2.4 * plantingScale, arcControlOffsetZ: -.6 * plantingScale,
   stoneWidthM: 2.6, stoneDepthM: 1.1, stoneHeightM: 1.2, stoneOffsetZ: radiusM - 3.6,
@@ -24,9 +27,9 @@ export const ROUND_PLANTER_SPEC = {
 
 const s = ROUND_PLANTER_SPEC;
 const gate = createCourtLayout().entrances.find(e => e.id === "northeast-wheeled-gate")!;
-const center = {x: (entrance.signs[0].east + entrance.signs[1].west) / 2,
-  z: gate.center + s.southEdgeOffsetZ - s.radiusM};
-const pavedRadius = s.radiusM + s.tileOuterProjectionM + s.sidePassageWidthM;
+const center = {x: CAMPUS_ENTRANCE_AXIS_X,
+  z: gate.center + s.southEdgeOffsetZ - s.siteAnchorRadiusM};
+const pavedRadius = s.siteAnchorRadiusM + s.tileOuterProjectionM + s.sidePassageWidthM;
 const extensionGround: Bounds2D = {west: Math.min(entrance.ground.west, center.x - pavedRadius),
   east: Math.max(entrance.ground.east, center.x + pavedRadius),
   north: center.z - pavedRadius, south: center.z + pavedRadius};
@@ -92,13 +95,23 @@ export interface RoundMesh {name: string; positions: number[]; indices: number[]
 interface Ellipse {x: number; z: number; rx: number; rz: number;}
 function quad(indices: number[], a: number, b: number, c: number, d: number): void {indices.push(a, b, c, a, c, d);}
 
-// Nested rings remain inside one another even with the off-centre pond hole.
+// Match rings along rays from the inner centre so an off-centre hole cannot
+// fold the top triangles when the outer bed grows.
 export function annulusMesh(name: string, outer: Ellipse, inner: Ellipse, bottom: number, top: number, steps = 96): RoundMesh {
   const positions: number[] = [], indices: number[] = [];
   for (const [ring, y] of [[outer, bottom], [outer, top], [inner, bottom], [inner, top]] as const) {
     for (let i = 0; i < steps; i++) {
       const a = i * Math.PI * 2 / steps;
-      positions.push(ring.x + ring.rx * Math.cos(a), y, ring.z + ring.rz * Math.sin(a));
+      const dx = inner.rx * Math.cos(a), dz = inner.rz * Math.sin(a);
+      let scale = 1;
+      if (ring === outer) {
+        const ox = inner.x - outer.x, oz = inner.z - outer.z;
+        const aa = (dx / outer.rx) ** 2 + (dz / outer.rz) ** 2;
+        const bb = 2 * (ox * dx / outer.rx ** 2 + oz * dz / outer.rz ** 2);
+        const cc = (ox / outer.rx) ** 2 + (oz / outer.rz) ** 2 - 1;
+        scale = (-bb + Math.sqrt(bb * bb - 4 * aa * cc)) / (2 * aa);
+      }
+      positions.push(inner.x + dx * scale, y, inner.z + dz * scale);
     }
   }
   for (let i = 0; i < steps; i++) {

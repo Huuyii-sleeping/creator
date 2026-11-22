@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_campus_scene as shared
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT.parent / 'output/campus-round-planter-6m-passages-20261028'
+OUT = ROOT.parent / 'output/campus-round-planter-axis-20261113'
 GLB = ROOT / 'assets/resources/models/CampusRoundPlanterVisual.glb'
 DATA = json.loads(subprocess.run(['node', '--experimental-strip-types', str(ROOT / 'tools/export_round_planter_layout.mts')],
     capture_output=True, text=True, check=True).stdout)
@@ -221,7 +221,8 @@ def build_foliage(root,m):
     mesh_object(root,'RoundBambooNodeBands',node_vertices,node_faces,m['bambooNode'],True)
     for key,(vertices,faces) in leaf_batches.items(): mesh_object(root,'RoundBambooLeaves_'+key,vertices,faces,m[key])
     vertices=[];faces=[]
-    grass_step=.48
+    # Retain the established detail budget as the lawn's footprint grows.
+    grass_step=.48 * max(1, S['radiusM'] / 20)
     grass_count=math.ceil(INNER*2/grass_step)
     for ix in range(grass_count):
         x=CX-INNER+.1+ix*grass_step
