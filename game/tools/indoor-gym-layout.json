@@ -1,0 +1,1411 @@
+{
+  "spec": {
+    "widthM": 19.6,
+    "lengthM": 70,
+    "buildingNorthM": 4,
+    "floorY": 1.05,
+    "eaveHeightM": 8,
+    "ridgeHeightM": 10.4,
+    "courtWidthM": 12,
+    "courtLengthM": 26,
+    "courtCenterX": 11,
+    "courtNorths": [
+      9,
+      40
+    ],
+    "roomDepthM": 2.6,
+    "roomSpans": [
+      [
+        10,
+        18
+      ],
+      [
+        28,
+        36
+      ],
+      [
+        48,
+        56
+      ]
+    ],
+    "benchX": 18.75,
+    "benchZs": [
+      14,
+      23,
+      31,
+      45,
+      54,
+      62
+    ],
+    "benchWidthM": 0.48,
+    "benchLengthM": 1.8,
+    "northDoor": {
+      "x": 9.8,
+      "z": 4,
+      "widthM": 4.4,
+      "heightM": 4.4
+    },
+    "southDoor": {
+      "x": 17.8,
+      "z": 69.85,
+      "widthM": 2.4,
+      "heightM": 2.5,
+      "interactive": false
+    },
+    "stairs": {
+      "count": 7,
+      "riseM": 0.15,
+      "treadM": 0.3,
+      "landingWest": 7,
+      "landingEast": 12.6,
+      "north": 1.5,
+      "south": 4
+    },
+    "colors": {
+      "wall": "#e9e7db",
+      "wood": "#c59660",
+      "wood2": "#d7ae78",
+      "wood3": "#b88755",
+      "steel": "#465252",
+      "black": "#1e2329",
+      "frame": "#6b7778",
+      "glass": "#adcdd4",
+      "white": "#f6f4df",
+      "orange": "#d97638",
+      "paint": "#566f73",
+      "concrete": "#b9bdb6",
+      "roof": "#8b9998",
+      "blue": "#6b95a9",
+      "mat": "#608593",
+      "ball": "#bb6331"
+    }
+  },
+  "bounds": {
+    "west": -249.7949210480692,
+    "east": -230.1949210480692,
+    "north": -35.380548620105955,
+    "south": 34.619451379894045
+  },
+  "origin": {
+    "x": -249.7949210480692,
+    "z": -35.380548620105955
+  },
+  "collisions": [
+    {
+      "name": "Gym-Floor",
+      "position": [
+        9.8,
+        0.9,
+        37
+      ],
+      "size": [
+        19.6,
+        0.3,
+        66
+      ],
+      "material": "wood"
+    },
+    {
+      "name": "Gym-WestWall",
+      "position": [
+        0.15,
+        5.05,
+        37
+      ],
+      "size": [
+        0.3,
+        8,
+        66
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-EastWindowWall",
+      "position": [
+        19.45,
+        5.05,
+        37
+      ],
+      "size": [
+        0.3,
+        8,
+        66
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "Gym-NorthWestWall",
+      "position": [
+        3.8,
+        5.05,
+        4
+      ],
+      "size": [
+        7.6,
+        8,
+        0.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-NorthEastWall",
+      "position": [
+        15.8,
+        5.05,
+        4
+      ],
+      "size": [
+        7.6,
+        8,
+        0.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-NorthLintel",
+      "position": [
+        9.8,
+        7.25,
+        4
+      ],
+      "size": [
+        4.4,
+        3.6,
+        0.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-SouthWall",
+      "position": [
+        9.8,
+        5.05,
+        69.85
+      ],
+      "size": [
+        19.6,
+        8,
+        0.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-SouthClosedDoor",
+      "position": [
+        17.8,
+        2.3,
+        69.66
+      ],
+      "size": [
+        2.4,
+        2.5,
+        0.12
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-NorthLanding",
+      "position": [
+        9.8,
+        0.525,
+        2.75
+      ],
+      "size": [
+        5.6,
+        1.05,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-0",
+      "position": [
+        5.050000000000001,
+        0.075,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.15,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-1",
+      "position": [
+        5.3500000000000005,
+        0.15,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.3,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-2",
+      "position": [
+        5.65,
+        0.22499999999999998,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.44999999999999996,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-3",
+      "position": [
+        5.950000000000001,
+        0.3,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.6,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-4",
+      "position": [
+        6.250000000000001,
+        0.375,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.75,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-5",
+      "position": [
+        6.550000000000001,
+        0.44999999999999996,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.8999999999999999,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair--1-6",
+      "position": [
+        6.850000000000001,
+        0.525,
+        2.75
+      ],
+      "size": [
+        0.3,
+        1.05,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-0",
+      "position": [
+        6.850000000000001,
+        1.5,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-1",
+      "position": [
+        6.550000000000001,
+        1.35,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-2",
+      "position": [
+        6.250000000000001,
+        1.2,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-3",
+      "position": [
+        5.950000000000001,
+        1.05,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-4",
+      "position": [
+        5.65,
+        0.9000000000000001,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-5",
+      "position": [
+        5.3500000000000005,
+        0.75,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-1.5-6",
+      "position": [
+        5.050000000000001,
+        0.6000000000000001,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-0",
+      "position": [
+        6.850000000000001,
+        1.5,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-1",
+      "position": [
+        6.550000000000001,
+        1.35,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-2",
+      "position": [
+        6.250000000000001,
+        1.2,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-3",
+      "position": [
+        5.950000000000001,
+        1.05,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-4",
+      "position": [
+        5.65,
+        0.9000000000000001,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-5",
+      "position": [
+        5.3500000000000005,
+        0.75,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail--1-4-6",
+      "position": [
+        5.050000000000001,
+        0.6000000000000001,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Stair-1-0",
+      "position": [
+        14.55,
+        0.075,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.15,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-1",
+      "position": [
+        14.25,
+        0.15,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.3,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-2",
+      "position": [
+        13.950000000000001,
+        0.22499999999999998,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.44999999999999996,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-3",
+      "position": [
+        13.65,
+        0.3,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.6,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-4",
+      "position": [
+        13.350000000000001,
+        0.375,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.75,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-5",
+      "position": [
+        13.05,
+        0.44999999999999996,
+        2.75
+      ],
+      "size": [
+        0.3,
+        0.8999999999999999,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-Stair-1-6",
+      "position": [
+        12.75,
+        0.525,
+        2.75
+      ],
+      "size": [
+        0.3,
+        1.05,
+        2.5
+      ],
+      "material": "concrete"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-0",
+      "position": [
+        12.75,
+        1.5,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-1",
+      "position": [
+        13.05,
+        1.35,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-2",
+      "position": [
+        13.350000000000001,
+        1.2,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-3",
+      "position": [
+        13.65,
+        1.05,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-4",
+      "position": [
+        13.950000000000001,
+        0.9000000000000001,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-5",
+      "position": [
+        14.25,
+        0.75,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-1.5-6",
+      "position": [
+        14.55,
+        0.6000000000000001,
+        1.5
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-0",
+      "position": [
+        12.75,
+        1.5,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-1",
+      "position": [
+        13.05,
+        1.35,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-2",
+      "position": [
+        13.350000000000001,
+        1.2,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-3",
+      "position": [
+        13.65,
+        1.05,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-4",
+      "position": [
+        13.950000000000001,
+        0.9000000000000001,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-5",
+      "position": [
+        14.25,
+        0.75,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-StairRail-1-4-6",
+      "position": [
+        14.55,
+        0.6000000000000001,
+        4
+      ],
+      "size": [
+        0.3,
+        0.9,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-LandingFrontRail",
+      "position": [
+        9.8,
+        1.53,
+        1.5
+      ],
+      "size": [
+        5.6,
+        0.96,
+        0.07
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-0-Divider-10",
+      "position": [
+        1.55,
+        2.55,
+        10
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Divider-18",
+      "position": [
+        1.55,
+        2.55,
+        18
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Front-10",
+      "position": [
+        2.95,
+        2.55,
+        11.675
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3499999999999996
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Front-14.65",
+      "position": [
+        2.95,
+        2.55,
+        16.325
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3499999999999996
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Header",
+      "position": [
+        2.95,
+        3.7,
+        14
+      ],
+      "size": [
+        0.14,
+        0.7,
+        1.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Ceiling",
+      "position": [
+        1.55,
+        4.11,
+        14
+      ],
+      "size": [
+        2.9,
+        0.12,
+        8
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-0-Shelf-11.3",
+      "position": [
+        1,
+        2.05,
+        11.3
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-0-Shelf-16.6",
+      "position": [
+        1,
+        2.05,
+        16.6
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-0-Mats",
+      "position": [
+        1.05,
+        1.4500000000000002,
+        14
+      ],
+      "size": [
+        1.2,
+        0.8,
+        1.9
+      ],
+      "material": "mat"
+    },
+    {
+      "name": "Gym-Room-1-Divider-28",
+      "position": [
+        1.55,
+        2.55,
+        28
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Divider-36",
+      "position": [
+        1.55,
+        2.55,
+        36
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Front-28",
+      "position": [
+        2.95,
+        2.55,
+        29.675
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3500000000000014
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Front-32.65",
+      "position": [
+        2.95,
+        2.55,
+        34.325
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3500000000000014
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Header",
+      "position": [
+        2.95,
+        3.7,
+        32
+      ],
+      "size": [
+        0.14,
+        0.7,
+        1.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Ceiling",
+      "position": [
+        1.55,
+        4.11,
+        32
+      ],
+      "size": [
+        2.9,
+        0.12,
+        8
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-1-Shelf-29.3",
+      "position": [
+        1,
+        2.05,
+        29.3
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-1-Shelf-34.6",
+      "position": [
+        1,
+        2.05,
+        34.6
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-1-Mats",
+      "position": [
+        1.05,
+        1.4500000000000002,
+        32
+      ],
+      "size": [
+        1.2,
+        0.8,
+        1.9
+      ],
+      "material": "mat"
+    },
+    {
+      "name": "Gym-Room-2-Divider-48",
+      "position": [
+        1.55,
+        2.55,
+        48
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Divider-56",
+      "position": [
+        1.55,
+        2.55,
+        56
+      ],
+      "size": [
+        2.9,
+        3,
+        0.15
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Front-48",
+      "position": [
+        2.95,
+        2.55,
+        49.675
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3500000000000014
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Front-52.65",
+      "position": [
+        2.95,
+        2.55,
+        54.325
+      ],
+      "size": [
+        0.14,
+        3,
+        3.3500000000000014
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Header",
+      "position": [
+        2.95,
+        3.7,
+        52
+      ],
+      "size": [
+        0.14,
+        0.7,
+        1.3
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Ceiling",
+      "position": [
+        1.55,
+        4.11,
+        52
+      ],
+      "size": [
+        2.9,
+        0.12,
+        8
+      ],
+      "material": "wall"
+    },
+    {
+      "name": "Gym-Room-2-Shelf-49.3",
+      "position": [
+        1,
+        2.05,
+        49.3
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-2-Shelf-54.6",
+      "position": [
+        1,
+        2.05,
+        54.6
+      ],
+      "size": [
+        1.2,
+        2,
+        1.9
+      ],
+      "material": "steel"
+    },
+    {
+      "name": "Gym-Room-2-Mats",
+      "position": [
+        1.05,
+        1.4500000000000002,
+        52
+      ],
+      "size": [
+        1.2,
+        0.8,
+        1.9
+      ],
+      "material": "mat"
+    },
+    {
+      "name": "Gym-Bench-14",
+      "position": [
+        18.75,
+        1.3,
+        14
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-Bench-23",
+      "position": [
+        18.75,
+        1.3,
+        23
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-Bench-31",
+      "position": [
+        18.75,
+        1.3,
+        31
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-Bench-45",
+      "position": [
+        18.75,
+        1.3,
+        45
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-Bench-54",
+      "position": [
+        18.75,
+        1.3,
+        54
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-Bench-62",
+      "position": [
+        18.75,
+        1.3,
+        62
+      ],
+      "size": [
+        0.48,
+        0.5,
+        1.8
+      ],
+      "material": "wood2"
+    },
+    {
+      "name": "Gym-HoopBase-9",
+      "position": [
+        11,
+        1.55,
+        7.55
+      ],
+      "size": [
+        1.35,
+        1,
+        1.85
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopSupport-9",
+      "position": [
+        11,
+        3.0999999999999996,
+        7.7
+      ],
+      "size": [
+        0.32,
+        3.1,
+        0.6
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopBase-35",
+      "position": [
+        11,
+        1.55,
+        36.45
+      ],
+      "size": [
+        1.35,
+        1,
+        1.85
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopSupport-35",
+      "position": [
+        11,
+        3.0999999999999996,
+        36.3
+      ],
+      "size": [
+        0.32,
+        3.1,
+        0.6
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopBase-40",
+      "position": [
+        11,
+        1.55,
+        38.55
+      ],
+      "size": [
+        1.35,
+        1,
+        1.85
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopSupport-40",
+      "position": [
+        11,
+        3.0999999999999996,
+        38.7
+      ],
+      "size": [
+        0.32,
+        3.1,
+        0.6
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopBase-66",
+      "position": [
+        11,
+        1.55,
+        67.45
+      ],
+      "size": [
+        1.35,
+        1,
+        1.85
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-HoopSupport-66",
+      "position": [
+        11,
+        3.0999999999999996,
+        67.3
+      ],
+      "size": [
+        0.32,
+        3.1,
+        0.6
+      ],
+      "material": "black"
+    },
+    {
+      "name": "Gym-Ceiling",
+      "position": [
+        9.8,
+        11.450000000000001,
+        37
+      ],
+      "size": [
+        19.6,
+        0.25,
+        66
+      ],
+      "material": "roof"
+    }
+  ]
+}
