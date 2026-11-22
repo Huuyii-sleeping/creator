@@ -16,6 +16,14 @@ const {CAMPUS_MAP_REFERENCE: ref} = await import("../assets/scripts/world/Campus
 const {PLAYGROUND_LAYOUT} = await import("../assets/scripts/world/PlaygroundLayout.ts");
 const {CAMPUS_WORLD_BOUNDS} = await import("../assets/scripts/world/CampusWorldBounds.ts");
 const {createMapDestinations, mapToWorld, worldToMap, isWithinMapWorld, mapCollisionOutline, MAP_BODY_OFFSET_M} = await import("../assets/scripts/world/CampusMapModel.ts");
+const {TEACHING_A_SHAPES,TEACHING_A_ORIGIN}=await import("../assets/scripts/world/CampusTeachingALayout.ts");
+const awaitBLayout=await import("../assets/scripts/world/CampusTeachingBLayout.ts");
+const cLayout=await import("../assets/scripts/world/CampusTeachingCLayout.ts");
+const cPhysics=JSON.parse(await readFile("assets/resources/layouts/TeachingCPhysics.json","utf8"));
+const bPhysics=JSON.parse(await readFile("assets/resources/layouts/TeachingBPhysics.json","utf8"));
+const dLayout=await import("../assets/scripts/world/CampusOfficeDLayout.ts");
+const {INDOOR_GYM_ORIGIN,createIndoorGymCollisions}=await import("../assets/scripts/world/CampusIndoorGymLayout.ts");
+const dPhysics=JSON.parse(await readFile("assets/resources/layouts/OfficeDPhysics.json","utf8"));
 const court = createCourtLayout();
 
 test("map footprints and palette come from the current approved scene", async () => {
@@ -60,12 +68,51 @@ test("destinations cover six courts, four portals, three stands and all training
 test("raised destinations land on the actual generated decks, not on roofs or ground below", () => {
   for (const p of createMapDestinations(court).filter(p => p.position.y > 1.5 && p.group !== "宿舍区")) {
     const foot = p.position.y - MAP_BODY_OFFSET_M;
+    if(p.group === "室内篮球馆") {
+      const x=p.position.x-INDOOR_GYM_ORIGIN.x,z=p.position.z-INDOOR_GYM_ORIGIN.z;
+      assert.ok(createIndoorGymCollisions().some(c=>
+        Math.abs(c.position[1]+c.size[1]/2-foot)<1e-8 &&
+        Math.abs(x-c.position[0])<c.size[0]/2 && Math.abs(z-c.position[2])<c.size[2]/2),
+        `${p.label}: no gym deck at ${foot}m`);
+      continue;
+    }
     if(p.group === "食堂") {
       const local = canteenLocal(p.position.x,p.position.z);
       assert.ok(CANTEEN_SHAPES.some(s=>s.collision && s.kind === "box" &&
         Math.abs(s.position[1]+s.size[1]/2-foot)<1e-8 && Math.abs(local.x-s.position[0])<=s.size[0]/2 &&
         Math.abs(local.z-s.position[2])<=s.size[2]/2),`${p.label}: no canteen deck at ${foot}m`);
       continue;
+    }
+    if(p.group === "教学B楼" || p.group === "教学C楼" || p.group === "办公D楼") {
+      const {TEACHING_B_ORIGIN}=awaitBLayout;
+      const isC=p.group==="教学C楼",isD=p.group==="办公D楼";
+      const x=isD?p.position.x-dLayout.OFFICE_D_ORIGIN.x:isC?p.position.z-cLayout.TEACHING_C_ORIGIN.z:p.position.x-TEACHING_B_ORIGIN.x,
+        z=isD?p.position.z-dLayout.OFFICE_D_ORIGIN.z:isC?cLayout.TEACHING_C_ORIGIN.x-p.position.x:p.position.z-TEACHING_B_ORIGIN.z;
+      assert.ok((isD?dPhysics:isC?cPhysics:bPhysics).batches.some((b:any)=>{
+        for(let i=0;i<b.indices.length;i+=3){const [a,c,d]=b.indices.slice(i,i+3).map((n:number)=>b.positions.slice(n*3,n*3+3));
+          if(![a,c,d].every(v=>Math.abs(v[1]-foot)<1e-5))continue;
+          const det=(c[2]-d[2])*(a[0]-d[0])+(d[0]-c[0])*(a[2]-d[2]);if(Math.abs(det)<1e-9)continue;
+          const u=((c[2]-d[2])*(x-d[0])+(d[0]-c[0])*(z-d[2]))/det,v=((d[2]-a[2])*(x-d[0])+(a[0]-d[0])*(z-d[2]))/det;
+          if(u>=-1e-6&&v>=-1e-6&&u+v<=1+1e-6)return true;
+        }return false;
+      }),`${p.label}: no B deck at ${foot}m`);continue;
+    }
+    if(p.group === "教学A楼") {
+      const x=p.position.x-TEACHING_A_ORIGIN.x,z=p.position.z-TEACHING_A_ORIGIN.z;
+      const support=TEACHING_A_SHAPES.some(s=>{
+        if(!s.collision||s.role!=="shell")return false;
+        const m=s.mesh;
+        for(let i=0;i<m.indices.length;i+=3){
+          const [a,b,c]=m.indices.slice(i,i+3).map(n=>m.positions.slice(n*3,n*3+3));
+          if(![a,b,c].every(v=>Math.abs(v[1]-foot)<1e-6))continue;
+          const det=(b[2]-c[2])*(a[0]-c[0])+(c[0]-b[0])*(a[2]-c[2]);
+          if(Math.abs(det)<1e-8)continue;
+          const u=((b[2]-c[2])*(x-c[0])+(c[0]-b[0])*(z-c[2]))/det;
+          const v=((c[2]-a[2])*(x-c[0])+(a[0]-c[0])*(z-c[2]))/det;
+          if(u>=-1e-6&&v>=-1e-6&&u+v<=1+1e-6)return true;
+        }return false;
+      });
+      assert.ok(support,`${p.label}: no teaching deck at ${foot}m`);continue;
     }
     const support = PLAYGROUND_LAYOUT.collisions.some(c => c.rotation.every(r => r === 0) &&
       Math.abs(c.position[1] + c.size[1] / 2 - foot) < 1e-8 &&

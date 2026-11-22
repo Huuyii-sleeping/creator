@@ -1,3 +1,13 @@
+import {createIndoorGymMapElements,createIndoorGymCollisions,INDOOR_GYM_ORIGIN} from "./CampusIndoorGymLayout";
+import {createBuildingPlanterMapElements} from "./CampusBuildingPlanterLayout";
+import {createStaffParkingPlantingMapElements,createStaffParkingPlantingCollisions} from "./CampusStaffParkingPlantingLayout";
+import {createEastBoundaryMapElements,createEastBoundaryWall,createNorthBoundaryMapElements,createNorthBoundaryWall,createWestBoundaryMapElements,createWestBoundaryWalls} from "./CampusEastBoundaryLayout";
+import {createStaffParkingMapElements,createStaffParkingCollisions,STAFF_PARKING_BOUNDS} from "./CampusStaffParkingLayout";
+import {createOfficeDMapElements} from "./CampusOfficeDLayout";
+import {createOfficeDGardenMapElements} from "./CampusOfficeDGardenLayout";
+import {createTeachingCLandscapeMapElements} from "./CampusTeachingCLandscapeLayout";
+import {createTeachingCMapElements} from "./CampusTeachingCLayout";
+import {createTeachingBMapElements} from "./CampusTeachingBLayout";
 import { type Bounds2D, type CourtLayoutModel } from "./CourtLayout";
 import { CAMPUS_MAP_REFERENCE as ref } from "./CampusMapReference";
 import { PLAYGROUND_LAYOUT } from "./PlaygroundLayout";
@@ -10,9 +20,11 @@ import {MAIN_AVENUE_LAYOUT as avenue, MAIN_AVENUE_SPEC as avenueSpec, MAIN_AVENU
 import {DORMITORY_BUILDINGS, DORMITORY_PATHS, DORMITORY_SPEC as dormSpec, dormWorldPoint} from "./CampusDormitoryLayout";
 import {CAMPUS_GROUND_BOUNDS,CAMPUS_GROUND_COLOR} from "./CampusGroundLayout";
 import {DORMITORY_BAMBOO_AREAS,DORMITORY_BAMBOO_GROUND_REGIONS,DORMITORY_DRYING_AREAS,DORMITORY_DRYING_LINES,DORMITORY_DRYING_PLANTERS,DORMITORY_DRYING_ENTRANCES,DORMITORY_YARD_SPEC} from "./CampusDormitoryYardLayout";
-import {CANTEEN_BOUNDS,CANTEEN_ORIGIN,CANTEEN_SPEC,CANTEEN_STAIRS,CANTEEN_DOORS,CANTEEN_BOOTHS,CANTEEN_SHOP,CANTEEN_CONNECTIONS,
+import {CANTEEN_BOUNDS,CANTEEN_ORIGIN,CANTEEN_SPEC,CANTEEN_ENTRANCE_STEPS,CANTEEN_STAIRS,CANTEEN_DOORS,CANTEEN_BOOTHS,CANTEEN_SHOP,CANTEEN_CONNECTIONS,
   CANTEEN_TEACHER,CANTEEN_A_PLANTER,CANTEEN_A_PLANTER_NORTH,CANTEEN_THERMOS_RACK,CANTEEN_HOT_WATER_BAYS} from "./CampusCanteenLayout";
-import {CANTEEN_EAST_BOILER,CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,CANTEEN_EAST_DOORS,CANTEEN_EAST_WINDOWS,CANTEEN_EAST_PATHS,CANTEEN_EAST_SPEC} from "./CampusCanteenEastLayout";
+import {CANTEEN_EAST_BOILER,CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,CANTEEN_EAST_DOORS,CANTEEN_EAST_WINDOWS,CANTEEN_EAST_PATHS,CANTEEN_EAST_SPEC,CANTEEN_EAST_PLANTERS} from "./CampusCanteenEastLayout";
+
+import {createTeachingAMapElements} from "./CampusTeachingAMapDrawing";
 
 export const MAP_VIEW_BOUNDS: Bounds2D = {
   west: CAMPUS_WORLD_BOUNDS.west - 5,
@@ -87,12 +99,14 @@ export function createCampusMapSvg(court: CourtLayoutModel, destinations: readon
   label(CANTEEN_ORIGIN.x+10,CANTEEN_ORIGIN.z+30,"后勤区",2.8,"#4a4534");
   label(CANTEEN_ORIGIN.x+19,CANTEEN_ORIGIN.z+44,"老师食堂",2.4,"#4a4534");
   rect(CANTEEN_EAST_ROAD,CAMPUS_GROUND_COLOR,"#969e98");
+  for(const step of CANTEEN_ENTRANCE_STEPS)rect(cb(step.bounds),CANTEEN_SPEC.colors.tile,"#828e87");
+  for(const bed of CANTEEN_EAST_PLANTERS)rect(bed,CANTEEN_SPEC.colors.leaf,CANTEEN_SPEC.colors.planterGreen);
   rect(CANTEEN_EAST_BOILER,CANTEEN_SPEC.colors.wall,"#8e774a");
   for(const d of CANTEEN_EAST_DOORS)line(d.x-(d.axis==="x"?d.width/2:0),d.z-(d.axis==="z"?d.width/2:0),d.x+(d.axis==="x"?d.width/2:0),d.z+(d.axis==="z"?d.width/2:0),"#f7f5e9",.6);
   for(const w of CANTEEN_EAST_WINDOWS)line(w.axis==="x"?w.center-w.width/2:w.at,w.axis==="z"?w.center-w.width/2:w.at,w.axis==="x"?w.center+w.width/2:w.at,w.axis==="z"?w.center+w.width/2:w.at,"#aec8cc",.35);
   rect(CANTEEN_EAST_GARDEN,CANTEEN_SPEC.colors.seatGreen);
   for(const p of CANTEEN_EAST_PATHS)shapes.push(`<path d="${p.points.map(([x,z],i)=>`${i?"L":"M"}${x},${z}`).join(" ")}" fill="none" stroke="${CAMPUS_GROUND_COLOR}" stroke-width="${CANTEEN_EAST_SPEC.pathWidth}" stroke-linecap="round" stroke-linejoin="round"/>`);
-  label(-25,-170,"锅炉房",2.2,"#4a4534");label(-25,-119,"小花园",2.2,"#334f53");label(3,-149,"宽道路",2.2,"#334f53");
+  label(-25,-170,"锅炉房",2.2,"#4a4534");label(-25,-119,"小花园",2.2,"#334f53");label((CANTEEN_EAST_ROAD.west+CANTEEN_EAST_ROAD.east)/2,-149,"宽道路",2.2,"#334f53");
   ref.grounds.forEach(b => rect(b, ref.colors.rubber));
   for (const e of ref.entrances) rect({west: e.x - e.width / 2, east: e.x + e.width / 2, north: e.z, south: ref.grounds[0].north}, ref.colors.rubber);
   const {x, z} = ref.track.trackCenter;
@@ -205,7 +219,11 @@ export function createCampusMapSvg(court: CourtLayoutModel, destinations: readon
   label(0, court.outerBounds.north - 2, "篮球场 · 六个全场", 3.3, "#334f53");
   for (const f of ref.fences) line(f.start.x, f.start.z, f.end.x, f.end.z, f.type === "basketball-mesh" ? "#286350" : "#657684", .7);
   court.fences.forEach(f => line(f.centerX - (f.axis === "x" ? f.length / 2 : 0), f.centerZ - (f.axis === "z" ? f.length / 2 : 0), f.centerX + (f.axis === "x" ? f.length / 2 : 0), f.centerZ + (f.axis === "z" ? f.length / 2 : 0), "#286350", .7));
-  const collisionShapes = mini ? "" : [...PLAYGROUND_LAYOUT.collisions, ...entrance.collisions, ...createGardenCollisionBoxes().map(b => ({...b, rotation: b.rotation ?? [0, 0, 0]})), ...MAIN_AVENUE_BOXES.filter(b => b.material !== "soil").map(b => ({...b, rotation: [0, 0, 0]}))].filter(c => !/Ground|apron|Extension|RoomFloor/.test(c.name)).map(c => `<polygon points="${mapCollisionOutline(c).map(p => `${p.x},${p.z}`).join(" ")}"/>`).join("") + `<circle cx="${c.x}" cy="${c.z}" r="${roundSpec.radiusM}"/><circle cx="${gc.x}" cy="${gc.z}" r="20.2"/>`;
+  // Buildings and their planting beds sit above the broad surrounding ground fills.
+  shapes.push(createStaffParkingMapElements(),createStaffParkingPlantingMapElements(),createOfficeDMapElements(),createOfficeDGardenMapElements(),createTeachingAMapElements(),createTeachingBMapElements(),createTeachingCMapElements(),createTeachingCLandscapeMapElements(),createBuildingPlanterMapElements());
+  shapes.push(createEastBoundaryMapElements(CAMPUS_WORLD_BOUNDS),createNorthBoundaryMapElements(CAMPUS_WORLD_BOUNDS),createWestBoundaryMapElements(CAMPUS_WORLD_BOUNDS));
+  shapes.push(createIndoorGymMapElements());
+  const collisionShapes = mini ? "" : [...createIndoorGymCollisions().map(c=>({...c,position:[c.position[0]+INDOOR_GYM_ORIGIN.x,c.position[1],c.position[2]+INDOOR_GYM_ORIGIN.z],rotation:[0,0,0]})),createEastBoundaryWall(CAMPUS_WORLD_BOUNDS),createNorthBoundaryWall(CAMPUS_WORLD_BOUNDS),...createWestBoundaryWalls(CAMPUS_WORLD_BOUNDS),...[...createStaffParkingCollisions(),...createStaffParkingPlantingCollisions()].map(c=>({...c,position:[c.position[0]+STAFF_PARKING_BOUNDS.west,c.position[1],c.position[2]+STAFF_PARKING_BOUNDS.north] as [number,number,number]})),...PLAYGROUND_LAYOUT.collisions, ...entrance.collisions, ...createGardenCollisionBoxes().map(b => ({...b, rotation: b.rotation ?? [0, 0, 0]})), ...MAIN_AVENUE_BOXES.filter(b => b.material !== "soil").map(b => ({...b, rotation: [0, 0, 0]}))].filter(c => !/Ground|apron|Extension|RoomFloor/.test(c.name)).map(c => `<polygon points="${mapCollisionOutline(c).map(p => `${p.x},${p.z}`).join(" ")}"/>`).join("") + `<circle cx="${c.x}" cy="${c.z}" r="${roundSpec.radiusM}"/><circle cx="${gc.x}" cy="${gc.z}" r="20.2"/>`;
   const pins = mini ? "" : destinations.map((d, i) => `<g class="map-pin" data-destination="${d.id}" role="button" tabindex="0" aria-label="定位：${escapeMapText(d.label)}" transform="translate(${d.position.x},${d.position.z})"><title>${escapeMapText(d.label)}</title><circle r="2.05" fill="#fff9ed" stroke="#476768" stroke-width=".35"/><text text-anchor="middle" y=".9" fill="#294f53" font-size="2.6" font-weight="700">${i + 1}</text></g>`).join("");
   const grid: string[] = [];
   if (!mini) {

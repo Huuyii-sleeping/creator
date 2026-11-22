@@ -1,3 +1,10 @@
+import {INDOOR_GYM_DESTINATIONS,indoorGymWorld} from "./CampusIndoorGymLayout";
+import {STAFF_PARKING_ENTRANCES,staffParkingWorld} from "./CampusStaffParkingLayout";
+import {OFFICE_D_DESTINATIONS,officeDWorld} from "./CampusOfficeDLayout";
+import {officeDGardenWorld} from "./CampusOfficeDGardenLayout";
+import {TEACHING_C_LANDSCAPE_DESTINATIONS} from "./CampusTeachingCLandscapeLayout";
+import {TEACHING_C_DESTINATIONS,teachingCWorld} from "./CampusTeachingCLayout";
+import {TEACHING_B_DESTINATIONS,teachingBWorld} from "./CampusTeachingBLayout";
 import { type Bounds2D, type CourtLayoutModel, type SpawnPlacement } from "./CourtLayout";
 import { CAMPUS_MAP_REFERENCE } from "./CampusMapReference";
 import { PLAYGROUND_LAYOUT } from "./PlaygroundLayout";
@@ -12,7 +19,9 @@ import {DORMITORY_BUILDINGS, DORMITORY_ROOMS, DORMITORY_STAIRS, DORMITORY_SPEC a
 import {CANTEEN_MAP_POINTS,canteenWorld} from "./CampusCanteenLayout";
 import {CANTEEN_EAST_MAP_POINTS} from "./CampusCanteenEastLayout";
 
-export const MAP_GROUPS = ["篮球场", "操场", "入口", "看台与楼梯", "专项与器械", "校门与花池", "圆台景观", "水池与走廊", "主干道与木廊", "宿舍区","食堂","食堂东侧"] as const;
+import {TEACHING_A_DESTINATIONS,teachingWorld} from "./CampusTeachingALayout";
+
+export const MAP_GROUPS = ["篮球场", "操场", "入口", "看台与楼梯", "专项与器械", "校门与花池", "圆台景观", "水池与走廊", "主干道与木廊", "宿舍区","食堂","食堂东侧","教学A楼","教学B楼","教学C楼","C楼周边","办公D楼","D楼周边","教师停车区","室内篮球馆"] as const;
 export type MapGroup = typeof MAP_GROUPS[number];
 
 export interface MapDestination {
@@ -141,6 +150,18 @@ export function createMapDestinations(court: CourtLayoutModel): MapDestination[]
   add("wood-ab-south-exit","62木廊南口 · 平路穿行","宿舍区",avenue.dormAccessX,avenue.corridor.south+1.1,0,0);
   for(const p of CANTEEN_MAP_POINTS){const w=canteenWorld(p.x,p.z,p.y);add(`canteen-${p.id}`,p.label,"食堂",w.x,w.z,w.y,p.yaw);}
   for(const p of CANTEEN_EAST_MAP_POINTS)add(`canteen-east-${p.id}`,p.label,"食堂东侧",p.x,p.z,p.y,p.yaw);
+  for(const p of TEACHING_A_DESTINATIONS){const [x,y,z]=teachingWorld([p.x,p.y,p.z]);add(`teaching-a-${p.id}`,p.label,"教学A楼",x,z,y,p.yaw);}
+  for(const p of TEACHING_B_DESTINATIONS){const w=teachingBWorld(p);add(`teaching-b-${p.id}`,p.label,"教学B楼",w.x,w.z,w.y,p.yaw);}
+  for(const p of TEACHING_C_DESTINATIONS){const w=teachingCWorld(p);add(`teaching-c-${p.id}`,p.label,"教学C楼",w.x,w.z,w.y,p.yaw);}
+  for(const p of TEACHING_C_LANDSCAPE_DESTINATIONS)add(`teaching-c-landscape-${p.id}`,p.label,"C楼周边",p.x,p.z,0,p.yaw);
+  for(const p of OFFICE_D_DESTINATIONS){const w=officeDWorld(p);add(`office-d-${p.id}`,p.label,"办公D楼",w.x,w.z,w.y,p.yaw);}
+  const gardenPoint=officeDGardenWorld([3.6,10.5]);
+  add("office-d-west-garden","D楼西侧 · 鹅卵石路小花园","D楼周边",gardenPoint.x,gardenPoint.z,0,0);
+  for(const entry of STAFF_PARKING_ENTRANCES){const p=staffParkingWorld((entry.west+entry.east)/2,-1.5);
+    add(`staff-parking-${entry.id}`,`教师车棚 · 北侧${entry.id==="west"?"西":"东"}入口`,"教师停车区",p.x,p.z,0,180);}
+  const parkingAisle=staffParkingWorld(14,7.6);
+  add("staff-parking-aisle","教师车棚 · 中央通道","教师停车区",parkingAisle.x,parkingAisle.z,0,90);
+  for(const p of INDOOR_GYM_DESTINATIONS){const w=indoorGymWorld(p.x,p.y,p.z);add(`indoor-gym-${p.id}`,p.label,"室内篮球馆",w.x,w.z,w.y,p.yaw);}
   return items;
 }
 

@@ -1,3 +1,15 @@
+import {CampusIndoorGymBuilder} from "../world/CampusIndoorGymBuilder";
+import {CampusIndoorGymDiagnostics} from "../world/CampusIndoorGymDiagnostics";
+import {CampusBuildingPlanterDiagnostics} from "../world/CampusBuildingPlanterDiagnostics";
+import {CampusBuildingPlanterBuilder} from "../world/CampusBuildingPlanterBuilder";
+import {CampusStaffParkingBuilder} from "../world/CampusStaffParkingBuilder";
+import {CampusEastBoundaryBuilder} from "../world/CampusEastBoundaryBuilder";
+import {CampusStaffParkingDiagnostics} from "../world/CampusStaffParkingDiagnostics";
+import {CampusOfficeDBuilder} from "../world/CampusOfficeDBuilder";
+import {CampusOfficeDGardenBuilder} from "../world/CampusOfficeDGardenBuilder";
+import {CampusOfficeDGardenDiagnostics} from "../world/CampusOfficeDGardenDiagnostics";
+import {CampusOfficeDDiagnostics} from "../world/CampusOfficeDDiagnostics";
+import {CampusTeachingCLandscapeBuilder} from "../world/CampusTeachingCLandscapeBuilder";
 import {
   _decorator,
   Camera,
@@ -12,6 +24,7 @@ import {
   Node,
   PhysicsSystem,
   Prefab,
+  JsonAsset,
   profiler,
   resources,
   SkeletalAnimation,
@@ -42,6 +55,12 @@ import {CampusCanteenBuilder} from "../world/CampusCanteenBuilder";
 import {CampusCanteenDiagnostics} from "../world/CampusCanteenDiagnostics";
 import {CANTEEN_EAST_SHAPES,CANTEEN_EAST_DOORS} from "../world/CampusCanteenEastLayout";
 import {createCanteenEastBatches} from "../world/CampusCanteenEastGeometry";
+import {CampusTeachingBBuilder,type TeachingBPhysics} from "../world/CampusTeachingBBuilder";
+import {CampusTeachingCBuilder} from "../world/CampusTeachingCBuilder";
+import {CampusTeachingCDiagnostics} from "../world/CampusTeachingCDiagnostics";
+import {CampusTeachingBDiagnostics} from "../world/CampusTeachingBDiagnostics";
+import {CampusTeachingABuilder} from "../world/CampusTeachingABuilder";
+import {CampusTeachingADiagnostics} from "../world/CampusTeachingADiagnostics";
 import {CampusGroundBuilder} from "../world/CampusGroundBuilder";
 import {RoadSurfaceAppearance} from "../world/RoadSurfaceAppearance";
 import { CAMPUS_WORLD_BOUNDS } from "../world/CampusWorldBounds";
@@ -151,12 +170,40 @@ export class GameBootstrap extends Component {
       resources.load("models/CampusCanteenEastVisual/CampusCanteenEastVisual",Prefab,(eastError,eastPrefab)=>{
         if(!this.isValid)return;
         if(eastError||!eastPrefab?.validate())warn("CampusCanteenEastVisual failed to load; using the procedural fallback.",eastError);
-        this.initializeGame(court,playground,entrance,round,garden,avenue,dorm,canteen,eastError||!eastPrefab?.validate()?null:eastPrefab);
+        resources.load("models/CampusTeachingAVisual/CampusTeachingAVisual",Prefab,(teachingError,teachingPrefab)=>{
+          if(!this.isValid)return;
+          if(teachingError||!teachingPrefab?.validate())warn("CampusTeachingAVisual failed to load; using the procedural fallback.",teachingError);
+          resources.load("layouts/TeachingBPhysics",JsonAsset,(physicsError,physics)=>{
+            if(!this.isValid)return;
+            if(physicsError)warn("Teaching B physics failed to load; B is unavailable.",physicsError);
+            resources.load("models/CampusTeachingBVisual/CampusTeachingBVisual",Prefab,(bError,bPrefab)=>{
+              if(!this.isValid)return;
+              if(bError||!bPrefab?.validate())warn("Teaching B visual failed to load; using its exported physics geometry.",bError);
+              resources.load("layouts/TeachingCPhysics",JsonAsset,(cPhysicsError,cPhysics)=>{
+                if(!this.isValid)return;
+                if(cPhysicsError)warn("Teaching C physics failed to load; C is unavailable.",cPhysicsError);
+                resources.load("models/CampusTeachingCVisual/CampusTeachingCVisual",Prefab,(cError,cPrefab)=>{
+                  if(!this.isValid)return;
+                  if(cError||!cPrefab?.validate())warn("Teaching C visual failed to load; using its exported physics geometry.",cError);
+                  resources.load("layouts/OfficeDPhysics",JsonAsset,(dPhysicsError,dPhysics)=>{
+                    if(!this.isValid)return;
+                    if(dPhysicsError)warn("Office D physics failed to load; D is unavailable.",dPhysicsError);
+                    resources.load("models/CampusOfficeDVisual/CampusOfficeDVisual",Prefab,(dError,dPrefab)=>{
+                      if(!this.isValid)return;
+                      if(dError||!dPrefab?.validate())warn("Office D visual failed to load; using its exported geometry.",dError);
+                      this.initializeGame(court,playground,entrance,round,garden,avenue,dorm,canteen,eastError||!eastPrefab?.validate()?null:eastPrefab,teachingError||!teachingPrefab?.validate()?null:teachingPrefab,bError||!bPrefab?.validate()?null:bPrefab,physicsError?null:physics.json as TeachingBPhysics,cError||!cPrefab?.validate()?null:cPrefab,cPhysicsError?null:cPhysics.json as TeachingBPhysics,dError||!dPrefab?.validate()?null:dPrefab,dPhysicsError?null:dPhysics.json as TeachingBPhysics);
+                    });
+                  });
+                });
+              });
+            });
+          });
+        });
       });
     });
   }
 
-  private initializeGame(courtVisualPrefab: Prefab | null, playgroundVisualPrefab: Prefab | null, entranceVisualPrefab: Prefab | null, roundVisualPrefab: Prefab | null, gardenVisualPrefab: Prefab | null, avenueVisualPrefab: Prefab | null, dormitoryVisualPrefab: Prefab | null,canteenVisualPrefab:Prefab|null,eastVisualPrefab:Prefab|null): void {
+  private initializeGame(courtVisualPrefab: Prefab | null, playgroundVisualPrefab: Prefab | null, entranceVisualPrefab: Prefab | null, roundVisualPrefab: Prefab | null, gardenVisualPrefab: Prefab | null, avenueVisualPrefab: Prefab | null, dormitoryVisualPrefab: Prefab | null,canteenVisualPrefab:Prefab|null,eastVisualPrefab:Prefab|null,teachingVisualPrefab:Prefab|null,teachingBVisualPrefab:Prefab|null,teachingBPhysics:TeachingBPhysics|null,teachingCVisualPrefab:Prefab|null,teachingCPhysics:TeachingBPhysics|null,officeDVisualPrefab:Prefab|null,officeDPhysics:TeachingBPhysics|null): void {
     PhysicsSystem.instance.gravity = new Vec3(0, -9.81, 0);
     const layout = createCourtLayout();
     const scene = this.node.scene;
@@ -201,6 +248,7 @@ export class GameBootstrap extends Component {
     if (roundVisualPrefab) {
       const visual = instantiate(roundVisualPrefab); visual.name = "CampusRoundPlanterVisual";
       roundRoot.addChild(visual); this.configureVisualShadows(visual);
+      roundBuilder.replaceApronVisual(visual);
     } else roundBuilder.buildFallback();
 
     const gardenRoot = new Node("CampusPoolGardenRoot"); scene.addChild(gardenRoot);
@@ -229,7 +277,22 @@ export class GameBootstrap extends Component {
     eastBuilder.build(eastVisualPrefab,{origin:{x:0,z:0},shapes:CANTEEN_EAST_SHAPES,doors:CANTEEN_EAST_DOORS,
       visualBatches:eastVisualPrefab?undefined:createCanteenEastBatches(),lightPositions:[[-25,3.8,-174],[-25,3.8,-165]],
       lightBounds:{west:-34,east:-16,north:-182,south:-157}});
+    const teachingRoot=new Node("CampusTeachingARoot");scene.addChild(teachingRoot);
+    const teachingBuilder=teachingRoot.addComponent(CampusTeachingABuilder);teachingBuilder.build(teachingVisualPrefab);
+    const teachingCRoot=new Node("CampusTeachingCRoot");scene.addChild(teachingCRoot);
+    const teachingCBuilder=teachingCRoot.addComponent(CampusTeachingCBuilder);if(teachingCPhysics)teachingCBuilder.build(teachingCVisualPrefab,teachingCPhysics);
+    const teachingBRoot=new Node("CampusTeachingBRoot");scene.addChild(teachingBRoot);
+    const teachingBBuilder=teachingBRoot.addComponent(CampusTeachingBBuilder);if(teachingBPhysics)teachingBBuilder.build(teachingBVisualPrefab,teachingBPhysics);
+    const officeDRoot=new Node("CampusOfficeDRoot");scene.addChild(officeDRoot);
+    const officeDBuilder=officeDRoot.addComponent(CampusOfficeDBuilder);if(officeDPhysics)officeDBuilder.build(officeDVisualPrefab,officeDPhysics);
+    const officeDGarden=new Node("CampusOfficeDGardenRoot");scene.addChild(officeDGarden);officeDGarden.addComponent(CampusOfficeDGardenBuilder).build();
+    const buildingPlanters=new Node("CampusBuildingPlantersRoot");scene.addChild(buildingPlanters);buildingPlanters.addComponent(CampusBuildingPlanterBuilder).build();
+    const cLandscape=new Node("CampusTeachingCLandscapeRoot");scene.addChild(cLandscape);cLandscape.addComponent(CampusTeachingCLandscapeBuilder).build();
+    const staffParking=new Node("CampusStaffParkingRoot");scene.addChild(staffParking);staffParking.addComponent(CampusStaffParkingBuilder).build();
+    const indoorGymRoot=new Node("CampusIndoorGymRoot");scene.addChild(indoorGymRoot);
+    const indoorGymBuilder=indoorGymRoot.addComponent(CampusIndoorGymBuilder);indoorGymBuilder.build();
     const groundRoot=new Node("CampusContinuousGround");scene.addChild(groundRoot);groundRoot.addComponent(CampusGroundBuilder).build();
+    const eastBoundary=new Node("CampusEastBoundaryRoot");scene.addChild(eastBoundary);eastBoundary.addComponent(CampusEastBoundaryBuilder).build();
     groundRoot.addComponent(RoadSurfaceAppearance).apply(scene);
 
     const inputNode = new Node("WebInput");
@@ -292,6 +355,11 @@ export class GameBootstrap extends Component {
     dormBuilder.bindPlayer(playerNode, playerController);
     canteenBuilder.bindPlayer(playerNode,playerController);
     eastBuilder.bindPlayer(playerNode,playerController);
+    teachingBuilder.bindPlayer(playerNode,playerController);
+    teachingBBuilder.bindPlayer(playerNode,playerController);
+    teachingCBuilder.bindPlayer(playerNode,playerController);
+    officeDBuilder.bindPlayer(playerNode,playerController);
+    indoorGymBuilder.bindPlayer(playerNode,playerController);
 
     const gameSession = this.node.addComponent(GameSession);
     gameSession.initialize(
@@ -320,6 +388,17 @@ export class GameBootstrap extends Component {
     if (DEBUG && typeof window !== "undefined" && new URLSearchParams(window.location.search).get("qa") === "dormitory") {
       this.node.addComponent(CampusDormitoryDiagnostics).begin();
     }
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="indoor-gym")this.node.addComponent(CampusIndoorGymDiagnostics).begin(indoorGymBuilder);
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="building-planters")this.node.addComponent(CampusBuildingPlanterDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="office-d")this.node.addComponent(CampusOfficeDDiagnostics).begin(officeDPhysics);
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="staff-parking")this.node.addComponent(CampusStaffParkingDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="east-boundary")this.node.addComponent(CampusStaffParkingDiagnostics).begin("east");
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="north-boundary")this.node.addComponent(CampusStaffParkingDiagnostics).begin("north");
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="west-boundary")this.node.addComponent(CampusStaffParkingDiagnostics).begin("west");
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="office-d-garden")this.node.addComponent(CampusOfficeDGardenDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-c")this.node.addComponent(CampusTeachingCDiagnostics).begin(teachingCPhysics);
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-b")this.node.addComponent(CampusTeachingBDiagnostics).begin(teachingBPhysics);
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-a")this.node.addComponent(CampusTeachingADiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="canteen")this.node.addComponent(CampusCanteenDiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="canteen-east")this.node.addComponent(CampusCanteenDiagnostics).beginEast();
   }
