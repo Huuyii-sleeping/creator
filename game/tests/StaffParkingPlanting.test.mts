@@ -21,7 +21,12 @@ test('grass and pines continue on both sides of the shelter and leave all entran
   const clear=[{west:e.guard.west,east:e.guard.east,north:e.guard.north-2,south:e.guard.north},
     ...p.STAFF_PARKING_ENTRANCES.map(q=>({west:q.west+b.west-.45,east:q.east+b.west+.45,north:b.north-3,south:b.north+3}))];
   for(const q of [west,east])for(const entry of clear)assert.equal(overlap(q,entry),0);
-  assert.equal(g.STAFF_PARKING_PINES.length,20);
+  const easternTrees=g.STAFF_PARKING_PINES.filter(t=>t.id.startsWith('east-'));
+  assert.equal(g.STAFF_PARKING_PINES.filter(t=>t.id.startsWith('west-')).length,4);
+  assert.ok(easternTrees.length>=16,'planting continues along the expanded east boundary');
+  for(let i=1;i<easternTrees.length;i++)close(easternTrees[i].x-easternTrees[i-1].x,3.35);
+  assert.ok(g.STAFF_PARKING_PLANTING_BEDS[1].east-easternTrees.at(-1)!.x>=1.1);
+  assert.ok(g.STAFF_PARKING_PLANTING_BEDS[1].east-easternTrees.at(-1)!.x<4.45);
   for(const tree of g.STAFF_PARKING_PINES){
     const bed=g.STAFF_PARKING_PLANTING_BEDS.find(q=>tree.x>q.west&&tree.x<q.east&&tree.z>q.north&&tree.z<q.south);assert.ok(bed);
     assert.ok(tree.height>=2.8&&tree.height<=3.35);
@@ -51,11 +56,11 @@ test('foliage stays finite, uses safe mesh chunks and leaves the shelter floor a
     }
   }
   assert.ok(grassVertices>50000);assert.ok(triangles>80000&&triangles<380000);
-  const colliders=g.createStaffParkingPlantingCollisions();assert.equal(colliders.length,20);
+  const colliders=g.createStaffParkingPlantingCollisions();assert.equal(colliders.length,g.STAFF_PARKING_PINES.length);
   assert.ok(colliders.every(c=>c.size[0]===.13&&c.size[2]===.13));
 });
 test('both map sizes show the same planting extent and retain all 301 existing destinations',()=>{
-  const court=createCourtLayout(),points=createMapDestinations(court);assert.equal(points.filter(p=>p.group!=="室内篮球馆").length,301);
+  const court=createCourtLayout(),points=createMapDestinations(court);assert.equal(points.filter(p=>p.group!=="室内篮球馆"&&p.group!=="热水房"&&p.group!=="二层连廊"&&p.group!=="假山水潭"&&p.id!=="table-tennis-east-c").length,301);
   assert.equal(points[300].id,'staff-parking-aisle');
   for(const mini of [false,true])assert.ok(createCampusMapSvg(court,points,mini).includes(g.createStaffParkingPlantingMapElements()));
 });

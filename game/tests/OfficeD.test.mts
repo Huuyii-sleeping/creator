@@ -22,9 +22,10 @@ function contains(mesh:any,x:number,z:number,y:number):boolean {
     if(u>=-1e-6&&v>=-1e-6&&u+v<=1+1e-6)return true;
   }return false;
 }
-test('D follows the approved site south of C, faces west and owns level ground once',()=>{
+test('D follows C east, preserves its round-lawn position, faces west and owns ground once',()=>{
   assert.equal(d.OFFICE_D_ORIGIN.x,c.TEACHING_C_ORIGIN.x);
-  assert.ok(Math.abs(d.OFFICE_D_NORTH-(c.TEACHING_C_ORIGIN.z+c.TEACHING_C_SPEC.straightLengthM/2+24)-8)<1e-8);
+  assert.ok(Math.abs(d.OFFICE_D_NORTH-(c.TEACHING_C_ORIGIN.z+c.TEACHING_C_SPEC.straightLengthM/2+24)-16)<1e-8);
+  assert.ok(Math.abs(d.OFFICE_D_ORIGIN.z+29.6)<1e-8);
   assert.equal(data.spec.mainEntrance,'west center');assert.equal(data.spec.floors,3);
   assert.ok(CAMPUS_GROUND_REGIONS.every(r=>!overlap(r,d.OFFICE_D_GROUND_BOUNDS)));
   assert.ok(d.OFFICE_D_SITE_REGIONS.every(r=>!overlap(r,d.OFFICE_D_FOOTPRINT)));

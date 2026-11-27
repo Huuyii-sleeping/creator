@@ -6,12 +6,14 @@ import {createRuntimeBox,createRuntimeBoxCollider,createRuntimeCylinder,createRu
 import {groundSurfaceMeshData,tileGroundRegions} from "./GroundSurfaceGeometry";
 import {splitIndexedGeometry,type IndexedGeometry} from "./MeshGeometryChunks";
 import {meshNormals} from "./CampusRoundPlanterLayout";
+import {appendEntranceShrub} from "./CampusTeachingCEntranceFoliage";
+import {TEACHING_C_ORIGIN} from "./CampusTeachingCSiteLayout";
 const {ccclass}=_decorator;
 type ColorKey=keyof typeof s.colors;
 
 @ccclass("CampusTeachingCLandscapeBuilder")
 export class CampusTeachingCLandscapeBuilder extends Component {
-  private meshes:Mesh[]=[];private materials=new Map<ColorKey,Material>();
+  private meshes:Mesh[]=[];private materials=new Map<ColorKey,Material>();private entranceMaterials:Material[]=[];
   public build():void {
     const surfaces=createTeachingCLandscapeSurfaces();
     for(const key of Object.keys(surfaces) as Array<keyof typeof surfaces>)
@@ -21,6 +23,8 @@ export class CampusTeachingCLandscapeBuilder extends Component {
     const mesh=utils.createMesh(groundSurfaceMeshData(tileGroundRegions([TEACHING_C_PLAZA],5)),undefined,{calculateBounds:true});
     this.meshes.push(mesh);const collider=n.addComponent(MeshCollider);collider.convex=false;collider.mesh=mesh;
     const foliage:IndexedGeometry[]=Array.from({length:3},()=>({positions:[],indices:[]}));
+    const entranceFoliage:IndexedGeometry[]=Array.from({length:3},()=>({positions:[],indices:[]}));
+    const entranceArt=typeof window==="undefined"||new URLSearchParams(window.location.search).get("art")!=="baseline";
     for(const [i,p]of TEACHING_C_PLANTERS.entries()){
       const w=s.planterWallM,h=s.planterHeightM;
       const box=(name:string,x:number,z:number,width:number,depth:number,height:number,key:ColorKey)=>createRuntimeBox({
@@ -40,6 +44,10 @@ export class CampusTeachingCLandscapeBuilder extends Component {
         const x=p.west+margin+(p.east-p.west-2*margin)*ix/nx,z=p.north+margin+(p.south-p.north-2*margin)*iz/nz;
         const seed=(ix*71+iz*43+i*19)%101,top=s.plantTopM-.055*(seed%5)/4;
         const px=x+Math.sin(seed*13.7)*.09,pz=z+Math.cos(seed*7.3)*.09;
+        if(entranceArt&&i<2&&Math.abs(pz-TEACHING_C_ORIGIN.z)<14){
+          appendEntranceShrub(entranceFoliage,px,(h+top)/2,pz,.42,(top-h)/2,seed);
+          continue;
+        }
         this.shrub(foliage[seed%3],px,pz,(h+top)/2,.42,(top-h)/2,seed);
         // Small leaf faces break up the clumps, including their exposed sides.
         for(let j=0;j<12;j++){
@@ -69,6 +77,16 @@ export class CampusTeachingCLandscapeBuilder extends Component {
       this.shrub(foliage[seed%3],x,z,(s.planterHeightM+top)/2,.42,(top-s.planterHeightM)/2,seed);
     }
     for(const [i,key]of (["leaf","leafLight","leafDark"] as ColorKey[]).entries())this.render(`TeachingCPlanterFoliage-${i}`,foliage[i],key,true);
+    for(const [i,key]of (["leaf","leafLight","leafDark"] as ColorKey[]).entries()){
+      if(!entranceFoliage[i].indices.length)continue;
+      const first=this.node.children.length;
+      this.render(`TeachingCEntranceLeaves-${i}`,entranceFoliage[i],key,true);
+      const hex=["#496337","#5d7746","#38522d"][i];
+      const material=createRuntimeMaterial({name:`TeachingCEntranceLeaf-${i}`,roughness:.62,color:new Color(
+        parseInt(hex.slice(1,3),16),parseInt(hex.slice(3,5),16),parseInt(hex.slice(5,7),16))});
+      this.entranceMaterials.push(material);
+      for(const child of this.node.children.slice(first))child.getComponent(MeshRenderer)!.material=material;
+    }
     const crowns:IndexedGeometry[]=Array.from({length:3},()=>({positions:[],indices:[]}));
     for(const [i,tree]of TEACHING_C_PLAZA_TREES.entries()){
       const {x,z,heightM:h}=tree;
@@ -112,5 +130,5 @@ export class CampusTeachingCLandscapeBuilder extends Component {
       renderer.shadowCastingMode=shadow?MeshRenderer.ShadowCastingMode.ON:MeshRenderer.ShadowCastingMode.OFF;
     }
   }
-  protected onDestroy():void {this.meshes.forEach(m=>m.destroy());this.materials.forEach(m=>m.destroy());}
+  protected onDestroy():void {this.meshes.forEach(m=>m.destroy());this.materials.forEach(m=>m.destroy());this.entranceMaterials.forEach(m=>m.destroy());}
 }

@@ -8,7 +8,7 @@ import {TEACHING_C_SPEC,TEACHING_C_NORTH,TEACHING_C_WEST,TEACHING_C_ORIGIN} from
 export {TEACHING_C_SPEC,TEACHING_C_NORTH,TEACHING_C_WEST,TEACHING_C_ORIGIN} from "./CampusTeachingCSiteLayout";
 const s=TEACHING_C_SPEC;
 export const TEACHING_C_GROUND_BOUNDS={west:TEACHING_C_WEST-6,east:TEACHING_C_ORIGIN.x+s.outerRadiusM+6,
-  north:TEACHING_C_NORTH-6,south:ROUND_PLANTER_LAYOUT.center.z+6};
+  north:TEACHING_C_NORTH-6,south:TEACHING_C_ORIGIN.z+s.straightLengthM/2+s.outerRadiusM+6};
 // Existing A/B and round-planter aprons own their shared boundaries.
 export const TEACHING_C_SITE_REGIONS=subtractGroundRegions([TEACHING_C_GROUND_BOUNDS],
   [TEACHING_C_PLAZA,TEACHING_A_GROUND_BOUNDS,TEACHING_B_GROUND_BOUNDS,...ROUND_PLANTER_LAYOUT.groundSections,CAMPUS_ENTRANCE_LAYOUT.ground]);

@@ -53,8 +53,8 @@ const octagon=(r:number):PlanterPoint[]=>[[-1,-Math.SQRT2+1],[-Math.SQRT2+1,-1],
 const bi=octagon(TEACHING_B_OUTER_APOTHEM+.1),bo=octagon(TEACHING_B_OUTER_APOTHEM+1.6);
 for(let i=0;i<8;i++){
   const j=(i+1)%8,len=Math.hypot(bi[j][0]-bi[i][0],bi[j][1]-bi[i][1]);
-  // South grand stair includes its existing planted side walls; the southwest is the sole level passage.
-  const half=i===5?11:i===6?2.95:0;
+  // South grand stair includes its existing planted side walls; the west edge is the sole level passage.
+  const half=i===5?11:i===7?2.95:0;
   edge('B',bi[i],bi[j],bo[i],bo[j],half?[[len/2-half,len/2+half]]:[]);
 }
 // Approved separate beds beside the lower grand stair. Keep the upper underpass open.
@@ -69,7 +69,7 @@ export const TEACHING_B_STAIR_SIDE_PLANTERS=[-1,1].map(sign=>{
 segments.push(...TEACHING_B_STAIR_SIDE_PLANTERS);
 BUILDING_PLANTER_ENTRANCES.push(
   {id:'B-grand',building:'B',center:[b.x,b.z+32],tangent:[1,0],outward:[0,1],halfWidth:7.2,outside:18,inside:0,insideY:3.75},
-  {id:'B-passage',building:'B',center:[b.x-32/Math.SQRT2,b.z+32/Math.SQRT2],tangent:[Math.SQRT1_2,Math.SQRT1_2],outward:[-Math.SQRT1_2,Math.SQRT1_2],halfWidth:2.95,outside:4,inside:7,insideY:0});
+  {id:'B-passage',building:'B',center:[b.x-32,b.z],tangent:[0,1],outward:[-1,0],halfWidth:2.95,outside:4,inside:7,insideY:0});
 const dx=OFFICE_D_SPEC.widthM/2+.12,dz=OFFICE_D_SPEC.depthM/2+.12;
 const rectangle=(offset:number):PlanterPoint[]=>[[-dx-offset,-dz-offset],[dx+offset,-dz-offset],[dx+offset,dz+offset],[-dx-offset,dz+offset]].map(([x,z])=>[d.x+x,d.z+z]);
 const di=rectangle(0),doo=rectangle(1.5);

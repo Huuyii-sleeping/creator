@@ -4,6 +4,7 @@ import {ThirdPersonCamera} from "../player/ThirdPersonCamera";
 import {CampusTeachingBBuilder,type TeachingBPhysics} from "./CampusTeachingBBuilder";
 import {TEACHING_B_DESTINATIONS,TEACHING_B_ORIGIN,TEACHING_B_STAIR_UNDERPASS,teachingBStairUnderside,teachingBWorld} from "./CampusTeachingBLayout";
 import {TEACHING_A_ORIGIN,TEACHING_A_DESTINATIONS} from "./CampusTeachingALayout";
+import {TEACHING_C_WEST,TEACHING_C_ORIGIN} from "./CampusTeachingCSiteLayout";
 import {ROUND_PLANTER_LAYOUT,ROUND_PLANTER_SPEC} from "./CampusRoundPlanterLayout";
 const {ccclass}=_decorator;
 type TeachingVec=[number,number,number];
@@ -32,15 +33,17 @@ export class CampusTeachingBDiagnostics extends Component {
       const points=[world(-10,0,z),world(10,0,z)];
       this.scenarios.push({name:`underpass-${id}-east`,points},{name:`underpass-${id}-west`,points:[...points].reverse()});
     }
-    const passage=[world(-25,0,25),world(-18,0,18),world(-10,0,10)];
-    this.scenarios.push({name:"southwest-in",points:passage},{name:"southwest-out",points:[...passage].reverse()});
+    const passage=[world(-36,0,0),world(-26,0,0),world(-15,0,0)];
+    this.scenarios.push({name:"west-passage-in",points:passage},{name:"west-passage-out",points:[...passage].reverse()});
     const roundApproach=ROUND_PLANTER_LAYOUT.center.z-ROUND_PLANTER_SPEC.radiusM-4;
     const axisToRound=[world(0,0,50),[TEACHING_B_ORIGIN.x,0,roundApproach] as TeachingVec];
     this.scenarios.push({name:"site-axis-south",points:axisToRound},{name:"site-axis-north",points:[...axisToRound].reverse()});
     const aSide=[world(-25,0,25),world(-15,0,35),world(-15,0,60),world(0,0,65)];
     this.scenarios.push({name:"site-between-buildings",points:aSide},{name:"site-between-buildings-reverse",points:[...aSide].reverse()});
     const aFront=TEACHING_A_DESTINATIONS.find(p=>p.id==="front-outside")!;
-    const frontToFront:TeachingVec[]=[[TEACHING_A_ORIGIN.x+aFront.x,0,TEACHING_A_ORIGIN.z+aFront.z],world(0,0,50)];
+    // The relocated stair-side beds require the approach to pass their southern edge.
+    const frontToFront:TeachingVec[]=[[TEACHING_A_ORIGIN.x+aFront.x,0,TEACHING_A_ORIGIN.z+aFront.z],
+      [TEACHING_A_ORIGIN.x+aFront.x,0,TEACHING_B_ORIGIN.z+50.2],world(0,0,50.2),world(0,0,50)];
     this.scenarios.push({name:"site-front-markers",points:frontToFront},{name:"site-front-markers-reverse",points:[...frontToFront].reverse()});
     const groups=new Map<string,typeof data.doors>();
     for(const leaf of data.doors){const leaves=groups.get(leaf.label)??[];leaves.push(leaf);groups.set(leaf.label,leaves);}
@@ -49,19 +52,48 @@ export class CampusTeachingBDiagnostics extends Component {
       const nx=-leaf.center[2]/len,nz=leaf.center[0]/len;
       const x=leaves.reduce((n,l)=>n+(l.position[0]+l.center[0])/leaves.length,0),z=leaves.reduce((n,l)=>n+(l.position[2]+l.center[2])/leaves.length,0);
       const points=[world(x-nx*1.1,leaf.position[1],z-nz*1.1),world(x+nx*1.1,leaf.position[1],z+nz*1.1)];
-      if(/^Classroom_[1-4]01$/.test(label)||label.startsWith("Courtyard_")||label.startsWith("SouthwestCorridor_")||label==="SouthUpperGlass_2")this.scenarios.push(
+      if(/^Classroom_[1-4]01$/.test(label)||label.startsWith("Courtyard_")||label.startsWith("WestCorridor_")||label==="SouthUpperGlass_2")this.scenarios.push(
         {name:label+"-closed",points,door:label,open:false,blocked:true},
         {name:label+"-open",points,door:label,open:true},
         {name:label+"-reverse",points:[...points].reverse(),door:label,open:true});
     }
+    // Swept 2.5m-wide ordinary vehicle envelopes, tested against the actual scene colliders.
+    const vehicleLanes=[
+      {id:"ab",x:(TEACHING_A_ORIGIN.x+29.6+TEACHING_B_ORIGIN.x-33.6)/2,north:TEACHING_A_ORIGIN.z-38,south:TEACHING_A_ORIGIN.z+45},
+      {id:"bc",x:(TEACHING_B_ORIGIN.x+33.6+TEACHING_C_WEST-1.59)/2,north:TEACHING_A_ORIGIN.z-38,south:TEACHING_C_ORIGIN.z+60},
+    ];
+    for(const lane of vehicleLanes){
+      const points:TeachingVec[]=[[lane.x,0,lane.north],[lane.x,0,lane.south]];
+      this.scenarios.push({name:`site-vehicle-${lane.id}`,points},{name:`site-vehicle-${lane.id}-return`,points:[...points].reverse()});
+    }
+    this.scenarios.push({name:"former-southwest-closed",points:[world(-26,0,26),world(-23,0,23)],blocked:true});
     const subset=new URLSearchParams(window.location.search).get("subset");
+    if(subset==="west-passage")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("west-passage-")||s.name.startsWith("former-southwest-")||s.name.startsWith("WestCorridor_")||s.name.startsWith("Courtyard_5_"));
+    if(subset==="alignment")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-vehicle-"));
     if(subset==="underpass")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("underpass-")||s.name.startsWith("grand-"));
-    if(subset==="site")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-")||s.name.startsWith("southwest-"));
+    if(subset==="site")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-")||s.name.startsWith("west-passage-"));
     if(subset==="stairs")this.scenarios=this.scenarios.filter(s=>/^inner-|^grand-/.test(s.name));
     if(subset==="access")this.scenarios=this.scenarios.filter(s=>!s.name.startsWith("inner-"));
     this.publish();
     this.scheduleOnce(()=>{
       PhysicsSystem.instance.syncSceneToPhysics();
+      if(subset==="west-passage")for(const u of [-1.5,0,1.5])for(const y of [1.8,2.5]){
+        // Above the restored planting bed, probe the former opening's solid masonry itself.
+        const start=world(-26+u*Math.SQRT1_2,y,26+u*Math.SQRT1_2);
+        const hit=PhysicsSystem.instance.raycastClosest(new geometry.Ray(start[0],start[1],start[2],Math.SQRT1_2,0,-Math.SQRT1_2),1,8,false);
+        this.results.push({name:`former-southwest-wall-${u}-${y}`,passed:hit});
+      }
+      if(subset==="alignment")for(const lane of vehicleLanes){
+        for(const dx of [-1.25,-.75,0,.75,1.25])for(const y of [.2,.9,1.8,2.4]){
+          const hit=PhysicsSystem.instance.raycastClosest(new geometry.Ray(lane.x+dx,y,lane.north,0,0,1),1,lane.south-lane.north,false);
+          this.results.push({name:`vehicle-envelope-${lane.id}-${dx}-${y}`,passed:!hit,
+            detail:hit?PhysicsSystem.instance.raycastClosestResult.collider.node.name:undefined});
+        }
+        for(let z=lane.north;z<=lane.south;z+=2)for(const dx of [-1.25,0,1.25]){
+          const hit=PhysicsSystem.instance.raycastClosest(new geometry.Ray(lane.x+dx,.3,z,0,-1,0),1,.6,false);
+          this.results.push({name:`vehicle-floor-${lane.id}-${dx}-${z.toFixed(1)}`,passed:hit&&Math.abs(PhysicsSystem.instance.raycastClosestResult.hitPoint.y)<.02});
+        }
+      }
       if(subset==="underpass"){
         // Probe beneath the roof span; the side approaches are open to the sky.
         for(const x of [-5.5,-3,0,3,5.5])for(const z of [tunnel.northZ+.2,(tunnel.northZ+tunnel.southZ)/2,tunnel.southZ-.2]){
@@ -95,6 +127,14 @@ export class CampusTeachingBDiagnostics extends Component {
   }
   private next():void {
     this.index++;this.leg=1;this.elapsed=0;this.arrival=0;this.settle=.6;this.publish();if(this.index>=this.scenarios.length){
+      if(new URLSearchParams(window.location.search).get("subset")==="west-passage"){
+        const cam=find("Main Camera",this.node.scene)!;
+        cam.setWorldPosition(TEACHING_B_ORIGIN.x-40,5.2,TEACHING_B_ORIGIN.z+5);cam.lookAt(new Vec3(TEACHING_B_ORIGIN.x-24,1.4,TEACHING_B_ORIGIN.z));
+      }
+      if(new URLSearchParams(window.location.search).get("subset")==="alignment"){
+        const cam=find("Main Camera",this.node.scene)!;
+        cam.setWorldPosition(80,155,-20);cam.lookAt(new Vec3(80,0,TEACHING_A_ORIGIN.z+5));
+      }
       if(new URLSearchParams(window.location.search).get("subset")==="underpass"){
         const cam=find("Main Camera",this.node.scene)!;
         cam.setWorldPosition(TEACHING_B_ORIGIN.x+23,4.7,TEACHING_B_ORIGIN.z+42);cam.lookAt(new Vec3(TEACHING_B_ORIGIN.x,1.8,TEACHING_B_ORIGIN.z+40));

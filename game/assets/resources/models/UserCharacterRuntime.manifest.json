@@ -1,0 +1,17 @@
+{
+  "source": "UserCharacter.glb",
+  "sourceSha256": "0785a20557d5b45f93112b3a20fac8ee2713d0cb0e664a1019cdc1bb778ea6e6",
+  "runtimeSha256": "3445966ae57b794f76efc7249224cbdab4de5c10b7d6199ec366ac21d09de1ea",
+  "originalBytes": 93403144,
+  "runtimeBytes": 17916668,
+  "originalTriangles": 1499754,
+  "runtimeTriangles": 97484,
+  "errorLimit": 0.001,
+  "textureMax": 2048,
+  "bones": 22,
+  "animations": [
+    "Idle",
+    "Run",
+    "Walk"
+  ]
+}

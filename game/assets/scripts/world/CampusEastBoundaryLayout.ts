@@ -5,7 +5,7 @@ import {TEACHING_C_GROUND_BOUNDS} from "./CampusTeachingCLayout";
 import {CAMPUS_MAP_REFERENCE} from "./CampusMapReference";
 
 // Reserve an empty, level strip outside the existing eastern building aprons.
-export const EAST_BOUNDARY_SPEC={clearWidthM:15,heightM:2.4,thicknessM:.35,color:"#a7aaa5"} as const;
+export const EAST_BOUNDARY_SPEC={clearWidthM:7.5,heightM:2.4,thicknessM:.35,color:"#a7aaa5"} as const;
 export const EAST_BOUNDARY_STRIP_WEST=Math.max(OFFICE_D_GROUND_BOUNDS.east,TEACHING_C_GROUND_BOUNDS.east);
 export const EAST_BOUNDARY_INNER_X=EAST_BOUNDARY_STRIP_WEST+EAST_BOUNDARY_SPEC.clearWidthM;
 export const EAST_BOUNDARY_OUTER_X=EAST_BOUNDARY_INNER_X+EAST_BOUNDARY_SPEC.thicknessM;

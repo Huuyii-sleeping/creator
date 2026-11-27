@@ -24,6 +24,7 @@ const bPhysics=JSON.parse(await readFile("assets/resources/layouts/TeachingBPhys
 const dLayout=await import("../assets/scripts/world/CampusOfficeDLayout.ts");
 const {INDOOR_GYM_ORIGIN,createIndoorGymCollisions}=await import("../assets/scripts/world/CampusIndoorGymLayout.ts");
 const dPhysics=JSON.parse(await readFile("assets/resources/layouts/OfficeDPhysics.json","utf8"));
+const {createTeachingBridgeShapes}=await import("../assets/scripts/world/CampusTeachingBridgeGeometry.ts");
 const court = createCourtLayout();
 
 test("map footprints and palette come from the current approved scene", async () => {
@@ -68,6 +69,19 @@ test("destinations cover six courts, four portals, three stands and all training
 test("raised destinations land on the actual generated decks, not on roofs or ground below", () => {
   for (const p of createMapDestinations(court).filter(p => p.position.y > 1.5 && p.group !== "宿舍区")) {
     const foot = p.position.y - MAP_BODY_OFFSET_M;
+    if(p.group === "二层连廊") {
+      const x=p.position.x,z=p.position.z;
+      assert.ok(createTeachingBridgeShapes().filter(s=>s.name.includes("Deck")).some(s=>{
+        const m=s.mesh;
+        for(let i=0;i<m.indices.length;i+=3){
+          const [a,b,c]=m.indices.slice(i,i+3).map(k=>m.positions.slice(k*3,k*3+3));
+          const det=(b[2]-c[2])*(a[0]-c[0])+(c[0]-b[0])*(a[2]-c[2]);if(Math.abs(det)<1e-9)continue;
+          const u=((b[2]-c[2])*(x-c[0])+(c[0]-b[0])*(z-c[2]))/det,v=((c[2]-a[2])*(x-c[0])+(a[0]-c[0])*(z-c[2]))/det;
+          if(u>=-1e-6&&v>=-1e-6&&u+v<=1+1e-6&&Math.abs(u*a[1]+v*b[1]+(1-u-v)*c[1]-foot)<1e-5)return true;
+        }return false;
+      }),`${p.label}: missing sloped bridge deck`);
+      continue;
+    }
     if(p.group === "室内篮球馆") {
       const x=p.position.x-INDOOR_GYM_ORIGIN.x,z=p.position.z-INDOOR_GYM_ORIGIN.z;
       assert.ok(createIndoorGymCollisions().some(c=>

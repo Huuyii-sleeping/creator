@@ -18,7 +18,7 @@ test('garden meets the D wall face and leaves the through road beside the round 
   assert.ok(b.south<d.north+21-3.6);
   assert.equal(OFFICE_D_SITE_REGIONS.reduce((sum,q)=>sum+overlap(q,b),0),0);
   assert.ok(g.OFFICE_D_GARDEN_ROUND_PAVING.every(q=>overlap(q,b)===0));
-  assert.ok(Math.abs(r.groundSections.reduce((sum,q)=>sum+area(q),0)-g.OFFICE_D_GARDEN_ROUND_PAVING.reduce((sum,q)=>sum+area(q),0)-area(b))<1e-7);
+  assert.ok(Math.abs(r.groundSections.reduce((sum,q)=>sum+area(q),0)-g.OFFICE_D_GARDEN_ROUND_PAVING.reduce((sum,q)=>sum+area(q),0)-r.groundSections.reduce((sum,q)=>sum+overlap(q,b),0))<1e-7);
 });
 test('grass and pebble bedding partition the whole garden with upward level triangles',()=>{
   const ground=g.createOfficeDGardenGround();let total=0;

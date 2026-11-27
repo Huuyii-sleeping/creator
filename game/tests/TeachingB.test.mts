@@ -20,16 +20,13 @@ test('B visual and physics use the approved standalone asset and all 80 door lea
   assert.ok(data.doors.every((d:any)=>d.width>0.9&&d.width<1.31&&Math.abs(d.angle)===95));
   assert.ok(data.batches.every((v:any)=>!v.name.startsWith('Door_')&&v.name!=='Courtyard_yard'));
 });
-test('B retains its accepted position and gate axis while A moves north',async()=>{
+test('B centre aligns east/west with A with the widened A/B road',async()=>{
   const {CAMPUS_ENTRANCE_AXIS_X,CAMPUS_ENTRANCE_LAYOUT:entrance}=await import('../assets/scripts/world/CampusEntranceLayout.ts');
   const {ROUND_PLANTER_LAYOUT:round}=await import('../assets/scripts/world/CampusRoundPlanterLayout.ts');
-  assert.equal(b.TEACHING_B_ORIGIN.x,CAMPUS_ENTRANCE_AXIS_X);
-  assert.equal(b.TEACHING_B_ORIGIN.x,round.center.x);
+  assert.ok(Math.abs(b.TEACHING_B_ORIGIN.x-82.71)<1e-8);
+  assert.equal(round.center.x,CAMPUS_ENTRANCE_AXIS_X);
   assert.ok(Math.abs(round.center.x-(entrance.vehicle.west+entrance.guard.west)/2)<1e-9);
-  const aFront=a.TEACHING_A_DESTINATIONS.find(p=>p.id==='front-outside')!;
-  const bFront=b.teachingBWorld(b.TEACHING_B_DESTINATIONS.find(p=>p.id==='south-entry')!);
-  assert.ok(Math.abs(b.TEACHING_B_ORIGIN.z+168.37365440327096)<1e-9);
-  assert.ok(Math.abs(bFront.z-(a.TEACHING_A_ORIGIN.z+aFront.z)-12)<1e-9);
+  assert.equal(b.TEACHING_B_ORIGIN.z,a.TEACHING_A_ORIGIN.z);
   const t=Math.SQRT2-1,o=b.TEACHING_B_ORIGIN;
   const polygon=[[-t,-1],[t,-1],[1,-t],[1,t],[t,1],[-t,1],[-1,t],[-1,-t]].map(([x,z])=>[o.x+x*32,o.z+z*32]);
   const distances=polygon.map((p,i)=>{
@@ -94,4 +91,37 @@ test('B grand stair underpass has full-height east/west clearance with continuou
   }
   assert.equal(b.teachingBStairUnderside(40),b.teachingBStairUnderside(42),'middle landing underside is horizontal');
   for(const batch of batches)assert.ok(batch.positions.every(Number.isFinite));
+});
+
+
+test('B west entrance crosses the entire ground-floor ring and former southwest edge is closed',async()=>{
+  const spec=JSON.parse(await readFile('../models/teaching-b/spec.json','utf8'));
+  assert.equal(spec.courtyardPassageSide,6);
+  const ray=(from:number[],to:number[])=>{
+    const delta=to.map((v,k)=>v-from[k]),length=Math.hypot(...delta),d=delta.map(v=>v/length);
+    let nearest=Infinity;
+    const cross=(a:number[],b:number[])=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+    const dot=(a:number[],b:number[])=>a.reduce((n,v,k)=>n+v*b[k],0);
+    for(const batch of data.batches)for(let i=0;i<batch.indices.length;i+=3){
+      const [a,b,c]=batch.indices.slice(i,i+3).map((k:number)=>batch.positions.slice(k*3,k*3+3));
+      const e1=b.map((v:number,k:number)=>v-a[k]),e2=c.map((v:number,k:number)=>v-a[k]),h=cross(d,e2),det=dot(e1,h);
+      if(Math.abs(det)<1e-8)continue;
+      const f=1/det,s=from.map((v,k)=>v-a[k]),u=f*dot(s,h);if(u<0||u>1)continue;
+      const q=cross(s,e1),v=f*dot(d,q);if(v<0||u+v>1)continue;
+      const t=f*dot(e2,q);if(t>=0&&t<=length)nearest=Math.min(nearest,t);
+    }return nearest<Infinity;
+  };
+  // Probe full body height and an ordinary doorway's width, including its flush threshold.
+  for(const z of [-1.7,-.8,0,.8,1.7])for(const y of [.08,.3,.95,1.8,2.5,3.1])
+    assert.equal(ray([-35,y,z],[-18,y,z]),false,`west passage blocked at ${z},${y}`);
+  assert.equal(ray([-35,3.4,0],[-30,3.4,0]),true,'wall above the opening remains');
+  assert.equal(ray([-26,1.2,26],[-20,1.2,20]),true,'former southwest opening restored to wall');
+  assert.ok(data.doors.some((d:any)=>d.label==='WestCorridor_-1'));
+  assert.ok(data.doors.every((d:any)=>!d.label.startsWith('SouthwestCorridor_')));
+  const {BUILDING_PLANTER_ENTRANCES:entries}=await import('../assets/scripts/world/CampusBuildingPlanterLayout.ts');
+  const e=entries.find(p=>p.id==='B-passage')!;
+  assert.deepEqual(e.center,[b.TEACHING_B_ORIGIN.x-32,b.TEACHING_B_ORIGIN.z]);assert.deepEqual(e.outward,[-1,0]);
+  const pin=b.TEACHING_B_DESTINATIONS.find(p=>p.id==='southwest-passage')!;
+  assert.equal(pin.x,-31);assert.equal(pin.z,0);assert.match(pin.label,/西侧/);
+  assert.match(b.createTeachingBMapElements(),/M-34,0H-18/);
 });

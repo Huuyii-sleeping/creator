@@ -1,3 +1,12 @@
+import {CampusTableTennisBuilder} from "../world/CampusTableTennisBuilder";
+import {CampusTableTennisDiagnostics} from "../world/CampusTableTennisDiagnostics";
+import {CampusNorthEastPlantingBuilder} from "../world/CampusNorthEastPlantingBuilder";
+import {CampusRockeryPondBuilder} from "../world/CampusRockeryPondBuilder";
+import {CampusRockeryPondDiagnostics} from "../world/CampusRockeryPondDiagnostics";
+import {CampusTeachingBridgeBuilder} from "../world/CampusTeachingBridgeBuilder";
+import {CampusTeachingBridgeDiagnostics} from "../world/CampusTeachingBridgeDiagnostics";
+import {CampusHotWaterHouseDiagnostics} from "../world/CampusHotWaterHouseDiagnostics";
+import {CampusHotWaterHouseBuilder} from "../world/CampusHotWaterHouseBuilder";
 import {CampusIndoorGymBuilder} from "../world/CampusIndoorGymBuilder";
 import {CampusIndoorGymDiagnostics} from "../world/CampusIndoorGymDiagnostics";
 import {CampusBuildingPlanterDiagnostics} from "../world/CampusBuildingPlanterDiagnostics";
@@ -59,6 +68,7 @@ import {createCanteenEastBatches} from "../world/CampusCanteenEastGeometry";
 import {CampusTeachingBBuilder,type TeachingBPhysics} from "../world/CampusTeachingBBuilder";
 import {CampusTeachingCBuilder} from "../world/CampusTeachingCBuilder";
 import {CampusTeachingCDiagnostics} from "../world/CampusTeachingCDiagnostics";
+import {CampusTeachingCEntranceReview} from "../world/CampusTeachingCEntranceReview";
 import {CampusTeachingBDiagnostics} from "../world/CampusTeachingBDiagnostics";
 import {CampusTeachingABuilder} from "../world/CampusTeachingABuilder";
 import {CampusTeachingADiagnostics} from "../world/CampusTeachingADiagnostics";
@@ -74,6 +84,8 @@ import { installCinematicPostProcess } from "../world/CinematicPostProcess";
 import { GameSession } from "./GameSession";
 import {PlayerLocationPersistence} from "./PlayerLocationPersistence";
 
+import {unpackBuildingPhysics} from "../world/BuildingPhysicsArchive";
+
 import { PHYSICAL_DIMENSIONS } from "../world/PhysicalDimensions";
 
 const { ccclass } = _decorator;
@@ -82,12 +94,58 @@ const { ccclass } = _decorator;
 export class GameBootstrap extends Component {
   protected start(): void {
     profiler.hideStats();
+    if(typeof performance!=="undefined")performance.mark("campus-bootstrap-start");
+    this.setLoadingStatus("正在加载校园与人物…");
+    this.warmPlayerCharacter();
     resources.load("materials/StandardAnchor", Material, (error, anchor) => {
       if (!this.isValid) return;
       if (!error && anchor.validate()) {
         setRuntimeStandardMaterial(anchor);
       }
       this.loadCourtVisual();
+    });
+  }
+
+  private setLoadingStatus(message:string):void {
+    if(typeof document!=="undefined"){
+      const status=document.getElementById("campus-loading-status");if(status)status.textContent=message;
+    }
+  }
+
+  private warmPlayerCharacter():void {
+    // Prepare the small runtime avatar, including texture decoding, while the
+    // ordered campus loads. A download-only preload leaves that work until the
+    // entire campus has finished. Keep the old path for same-build comparison.
+    if(this.startupBaseline)resources.preload(this.avatarResource,Prefab,()=>{});
+    else resources.load(this.avatarResource,Prefab,()=>{});
+  }
+
+  private get startupBaseline():boolean {
+    return typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("startup")==="baseline";
+  }
+
+  private get avatarResource():string {
+    return this.startupBaseline?"models/UserCharacter/UserCharacter":"models/UserCharacterRuntime/UserCharacterRuntime";
+  }
+
+  private loadBuildingPhysics(name:string,done:(error:Error|null,data:TeachingBPhysics|null)=>void):void {
+    const original=()=>resources.load(`layouts/${name}Physics`,JsonAsset,(error,asset)=>{
+      if(this.isValid)done(error,error?null:asset.json as TeachingBPhysics);
+    });
+    if(this.startupBaseline){original();return;}
+    resources.load(`layouts/${name}PhysicsPacked`,JsonAsset,async (error,asset)=>{
+      if(!this.isValid)return;
+      let physics:TeachingBPhysics;
+      try {
+        if(error)throw error;
+        physics=await unpackBuildingPhysics(asset.json) as TeachingBPhysics;
+        if(!this.isValid)return;
+        if(!physics||!Array.isArray(physics.batches)||!Array.isArray(physics.doors))throw new Error("Invalid building physics");
+      } catch(failure) {
+        warn(`${name}: compact physics unavailable; loading original data.`,failure);
+        original();return;
+      }
+      done(null,physics);
     });
   }
 
@@ -174,25 +232,25 @@ export class GameBootstrap extends Component {
         resources.load("models/CampusTeachingAVisual/CampusTeachingAVisual",Prefab,(teachingError,teachingPrefab)=>{
           if(!this.isValid)return;
           if(teachingError||!teachingPrefab?.validate())warn("CampusTeachingAVisual failed to load; using the procedural fallback.",teachingError);
-          resources.load("layouts/TeachingBPhysics",JsonAsset,(physicsError,physics)=>{
+          this.loadBuildingPhysics("TeachingB",(physicsError,physics)=>{
             if(!this.isValid)return;
             if(physicsError)warn("Teaching B physics failed to load; B is unavailable.",physicsError);
             resources.load("models/CampusTeachingBVisual/CampusTeachingBVisual",Prefab,(bError,bPrefab)=>{
               if(!this.isValid)return;
               if(bError||!bPrefab?.validate())warn("Teaching B visual failed to load; using its exported physics geometry.",bError);
-              resources.load("layouts/TeachingCPhysics",JsonAsset,(cPhysicsError,cPhysics)=>{
+              this.loadBuildingPhysics("TeachingC",(cPhysicsError,cPhysics)=>{
                 if(!this.isValid)return;
                 if(cPhysicsError)warn("Teaching C physics failed to load; C is unavailable.",cPhysicsError);
                 resources.load("models/CampusTeachingCVisual/CampusTeachingCVisual",Prefab,(cError,cPrefab)=>{
                   if(!this.isValid)return;
                   if(cError||!cPrefab?.validate())warn("Teaching C visual failed to load; using its exported physics geometry.",cError);
-                  resources.load("layouts/OfficeDPhysics",JsonAsset,(dPhysicsError,dPhysics)=>{
+                  this.loadBuildingPhysics("OfficeD",(dPhysicsError,dPhysics)=>{
                     if(!this.isValid)return;
                     if(dPhysicsError)warn("Office D physics failed to load; D is unavailable.",dPhysicsError);
                     resources.load("models/CampusOfficeDVisual/CampusOfficeDVisual",Prefab,(dError,dPrefab)=>{
                       if(!this.isValid)return;
                       if(dError||!dPrefab?.validate())warn("Office D visual failed to load; using its exported geometry.",dError);
-                      this.initializeGame(court,playground,entrance,round,garden,avenue,dorm,canteen,eastError||!eastPrefab?.validate()?null:eastPrefab,teachingError||!teachingPrefab?.validate()?null:teachingPrefab,bError||!bPrefab?.validate()?null:bPrefab,physicsError?null:physics.json as TeachingBPhysics,cError||!cPrefab?.validate()?null:cPrefab,cPhysicsError?null:cPhysics.json as TeachingBPhysics,dError||!dPrefab?.validate()?null:dPrefab,dPhysicsError?null:dPhysics.json as TeachingBPhysics);
+                      this.initializeGame(court,playground,entrance,round,garden,avenue,dorm,canteen,eastError||!eastPrefab?.validate()?null:eastPrefab,teachingError||!teachingPrefab?.validate()?null:teachingPrefab,bError||!bPrefab?.validate()?null:bPrefab,physics,cError||!cPrefab?.validate()?null:cPrefab,cPhysics,dError||!dPrefab?.validate()?null:dPrefab,dPhysics);
                     });
                   });
                 });
@@ -205,6 +263,8 @@ export class GameBootstrap extends Component {
   }
 
   private initializeGame(courtVisualPrefab: Prefab | null, playgroundVisualPrefab: Prefab | null, entranceVisualPrefab: Prefab | null, roundVisualPrefab: Prefab | null, gardenVisualPrefab: Prefab | null, avenueVisualPrefab: Prefab | null, dormitoryVisualPrefab: Prefab | null,canteenVisualPrefab:Prefab|null,eastVisualPrefab:Prefab|null,teachingVisualPrefab:Prefab|null,teachingBVisualPrefab:Prefab|null,teachingBPhysics:TeachingBPhysics|null,teachingCVisualPrefab:Prefab|null,teachingCPhysics:TeachingBPhysics|null,officeDVisualPrefab:Prefab|null,officeDPhysics:TeachingBPhysics|null): void {
+    if(typeof performance!=="undefined")performance.mark("campus-assets-ready");
+    this.setLoadingStatus("正在准备场景和人物…");
     PhysicsSystem.instance.gravity = new Vec3(0, -9.81, 0);
     const layout = createCourtLayout();
     const scene = this.node.scene;
@@ -284,6 +344,7 @@ export class GameBootstrap extends Component {
     const teachingCBuilder=teachingCRoot.addComponent(CampusTeachingCBuilder);if(teachingCPhysics)teachingCBuilder.build(teachingCVisualPrefab,teachingCPhysics);
     const teachingBRoot=new Node("CampusTeachingBRoot");scene.addChild(teachingBRoot);
     const teachingBBuilder=teachingBRoot.addComponent(CampusTeachingBBuilder);if(teachingBPhysics)teachingBBuilder.build(teachingBVisualPrefab,teachingBPhysics);
+    const bridgeRoot=new Node("CampusTeachingBridgeRoot");scene.addChild(bridgeRoot);bridgeRoot.addComponent(CampusTeachingBridgeBuilder).build();
     const officeDRoot=new Node("CampusOfficeDRoot");scene.addChild(officeDRoot);
     const officeDBuilder=officeDRoot.addComponent(CampusOfficeDBuilder);if(officeDPhysics)officeDBuilder.build(officeDVisualPrefab,officeDPhysics);
     const officeDGarden=new Node("CampusOfficeDGardenRoot");scene.addChild(officeDGarden);officeDGarden.addComponent(CampusOfficeDGardenBuilder).build();
@@ -292,6 +353,10 @@ export class GameBootstrap extends Component {
     const staffParking=new Node("CampusStaffParkingRoot");scene.addChild(staffParking);staffParking.addComponent(CampusStaffParkingBuilder).build();
     const indoorGymRoot=new Node("CampusIndoorGymRoot");scene.addChild(indoorGymRoot);
     const indoorGymBuilder=indoorGymRoot.addComponent(CampusIndoorGymBuilder);indoorGymBuilder.build();
+    const hotWaterHouse=new Node("CampusHotWaterHouseRoot");scene.addChild(hotWaterHouse);hotWaterHouse.addComponent(CampusHotWaterHouseBuilder).build();
+    const rockeryPond=new Node("CampusRockeryPondRoot");scene.addChild(rockeryPond);rockeryPond.addComponent(CampusRockeryPondBuilder).build();
+    const northEastPlanting=new Node("CampusNorthEastPlantingRoot");scene.addChild(northEastPlanting);northEastPlanting.addComponent(CampusNorthEastPlantingBuilder).build();
+    const tableTennis=new Node("CampusTableTennisRoot");scene.addChild(tableTennis);tableTennis.addComponent(CampusTableTennisBuilder).build();
     const groundRoot=new Node("CampusContinuousGround");scene.addChild(groundRoot);groundRoot.addComponent(CampusGroundBuilder).build();
     const eastBoundary=new Node("CampusEastBoundaryRoot");scene.addChild(eastBoundary);eastBoundary.addComponent(CampusEastBoundaryBuilder).build();
     groundRoot.addComponent(RoadSurfaceAppearance).apply(scene);
@@ -389,6 +454,10 @@ export class GameBootstrap extends Component {
     if (DEBUG && typeof window !== "undefined" && new URLSearchParams(window.location.search).get("qa") === "dormitory") {
       this.node.addComponent(CampusDormitoryDiagnostics).begin();
     }
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-bridges")this.node.addComponent(CampusTeachingBridgeDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="table-tennis")this.node.addComponent(CampusTableTennisDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="hot-water-house")this.node.addComponent(CampusHotWaterHouseDiagnostics).begin();
+    if(DEBUG&&typeof window!=="undefined"&&/^(rockery-pond|north-east-planting)$/.test(new URLSearchParams(window.location.search).get("qa")??""))this.node.addComponent(CampusRockeryPondDiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="indoor-gym")this.node.addComponent(CampusIndoorGymDiagnostics).begin(indoorGymBuilder);
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="building-planters")this.node.addComponent(CampusBuildingPlanterDiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="office-d")this.node.addComponent(CampusOfficeDDiagnostics).begin(officeDPhysics);
@@ -398,10 +467,12 @@ export class GameBootstrap extends Component {
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="west-boundary")this.node.addComponent(CampusStaffParkingDiagnostics).begin("west");
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="office-d-garden")this.node.addComponent(CampusOfficeDGardenDiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-c")this.node.addComponent(CampusTeachingCDiagnostics).begin(teachingCPhysics);
+    if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-c-art")this.node.addComponent(CampusTeachingCEntranceReview).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-b")this.node.addComponent(CampusTeachingBDiagnostics).begin(teachingBPhysics);
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="teaching-a")this.node.addComponent(CampusTeachingADiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="canteen")this.node.addComponent(CampusCanteenDiagnostics).begin();
     if(DEBUG&&typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("qa")==="canteen-east")this.node.addComponent(CampusCanteenDiagnostics).beginEast();
+    if(typeof performance!=="undefined")performance.mark("campus-world-ready");
   }
 
   private configureVisualShadows(root: Node): void {
@@ -464,16 +535,27 @@ export class GameBootstrap extends Component {
     visit(root);
   }
 
+  private loadAvatarPrefab(done:(error:Error|null,prefab:Prefab)=>void):void {
+    resources.load(this.avatarResource,Prefab,(error,prefab)=>{
+      if(!this.isValid)return;
+      if((error||!prefab?.validate())&&!this.startupBaseline){
+        warn("Runtime avatar unavailable; loading original character.",error);
+        resources.load("models/UserCharacter/UserCharacter",Prefab,done);
+      }else done(error,prefab);
+    });
+  }
+
   private loadPlayerCharacter(
     playerNode: Node,
     avatarAnimator: PlayerAvatarAnimator,
   ): void {
-    resources.load("models/UserCharacter/UserCharacter", Prefab, (error, prefab) => {
+    this.loadAvatarPrefab((error, prefab) => {
       if (!this.isValid || !playerNode.isValid) {
         return;
       }
       if (error || !prefab?.validate()) {
         warn("User character could not be loaded.", error);
+        this.setLoadingStatus("人物加载失败，请刷新重试。");
         return;
       }
       const character = instantiate(prefab);
@@ -490,6 +572,7 @@ export class GameBootstrap extends Component {
       const animation = character.getComponent(SkeletalAnimation);
       if (!animation) {
         warn("User character prefab is missing its skeletal animation component.");
+        this.setLoadingStatus("人物动画未能加载，请刷新重试。");
         character.destroy();
         return;
       }
@@ -500,6 +583,11 @@ export class GameBootstrap extends Component {
       this.configureVisualShadows(character);
       animation.clips = [...animation.clips];
       avatarAnimator.initialize(animation);
+      if(typeof performance!=="undefined")performance.mark("campus-avatar-ready");
+      // Wait until the next frame so the character has been submitted to render.
+      this.scheduleOnce(()=>{
+        if(typeof document!=="undefined")document.getElementById("campus-loading")?.remove();
+      },0);
     });
   }
 }

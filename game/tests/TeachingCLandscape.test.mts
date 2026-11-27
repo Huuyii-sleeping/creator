@@ -91,7 +91,7 @@ test("C perimeter planters follow both straight walls and curved ends while all 
 });
 
 test("new C landscape destinations append after the existing C classrooms and land on open, level paving",()=>{
-  const all=createMapDestinations(createCourtLayout()),points=all.filter(p=>p.group==="C楼周边");
+  const all=createMapDestinations(createCourtLayout()),points=all.filter(p=>p.id.startsWith("teaching-c-landscape-"));
   assert.equal(all.findIndex(p=>p.group==="C楼周边"),284);assert.equal(points.length,2);
   for(const p of points){
     assert.ok(isWithinMapWorld(p.position));assert.equal(p.position.y,.98);

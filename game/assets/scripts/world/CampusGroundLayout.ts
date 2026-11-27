@@ -15,12 +15,13 @@ import {CANTEEN_BOUNDS} from "./CampusCanteenLayout";
 import {CANTEEN_EAST_BOILER,CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD} from "./CampusCanteenEastLayout";
 
 import {TEACHING_A_GROUND_BOUNDS} from "./CampusTeachingALayout";
+import {ROCKERY_POND_BOUNDS} from "./CampusRockeryPondLayout";
 
 export const CAMPUS_GROUND_COLOR="#b9bcb5";
 // A complete dry ground surface around authored areas; no surface spans the recessed pool.
 export const CAMPUS_GROUND_BOUNDS:Bounds2D={...CAMPUS_WORLD_BOUNDS};
 const court=createCourtLayout();
-const exclusions:Bounds2D[]=[OFFICE_D_GROUND_BOUNDS,TEACHING_C_PLAZA,TEACHING_C_GROUND_BOUNDS,TEACHING_B_GROUND_BOUNDS,TEACHING_A_GROUND_BOUNDS,CANTEEN_BOUNDS,CANTEEN_EAST_BOILER,CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,court.outerBounds,MAIN_AVENUE_LAYOUT.ground,MAIN_AVENUE_LAYOUT.corridorExtensionGround,CAMPUS_ENTRANCE_LAYOUT.ground,
+const exclusions:Bounds2D[]=[ROCKERY_POND_BOUNDS,OFFICE_D_GROUND_BOUNDS,TEACHING_C_PLAZA,TEACHING_C_GROUND_BOUNDS,TEACHING_B_GROUND_BOUNDS,TEACHING_A_GROUND_BOUNDS,CANTEEN_BOUNDS,CANTEEN_EAST_BOILER,CANTEEN_EAST_GARDEN,CANTEEN_EAST_ROAD,court.outerBounds,MAIN_AVENUE_LAYOUT.ground,MAIN_AVENUE_LAYOUT.corridorExtensionGround,CAMPUS_ENTRANCE_LAYOUT.ground,
   POOL_GARDEN_LAYOUT.site,...ROUND_PLANTER_LAYOUT.groundSections,...CAMPUS_MAP_REFERENCE.grounds,...DORMITORY_BUILDINGS,
   ...PLAYGROUND_LAYOUT.collisions.filter(b=>/Ground/.test(b.name)&&b.rotation.every(a=>a===0)).map(b=>({
     west:b.position[0]-b.size[0]/2,east:b.position[0]+b.size[0]/2,north:b.position[2]-b.size[2]/2,south:b.position[2]+b.size[2]/2})),

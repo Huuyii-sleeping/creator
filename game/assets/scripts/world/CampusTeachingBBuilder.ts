@@ -1,3 +1,5 @@
+import {subtractMeshBoxes} from "./MeshBoxCut";
+import {teachingBridgeCuts,teachingBridgeDoorRemoved,type BridgeBuilding} from "./CampusTeachingBridgeLayout";
 import {_decorator,Color,Component,EventKeyboard,game,gfx,input,Input,KeyCode,Material,Mesh,MeshCollider,MeshRenderer,Node,Prefab,instantiate,sys,utils} from "cc";
 import {type PlayerController} from "../player/PlayerController";
 import {createRuntimeMaterial} from "./RuntimeAssets";
@@ -6,12 +8,14 @@ import {groundSurfaceMeshData,tileGroundRegions} from "./GroundSurfaceGeometry";
 const {ccclass}=_decorator;
 export interface TeachingBMesh {name:string;material:string;positions:number[];normals:number[];indices:number[];collision?:boolean;}
 export interface TeachingBDoor {id:string;label:string;floor:number;position:number[];center:number[];width:number;angle:number;parts:TeachingBMesh[];}
-export interface TeachingBuildingPlacement {origin:{x:number;z:number};yawDeg:number;label:string;siteGround:{positions:number[];normals:number[];indices:number[]};hideCourtyard:boolean;}
+export interface TeachingBuildingPlacement {origin:{x:number;z:number};yawDeg:number;label:string;siteGround:{positions:number[];normals:number[];indices:number[]};hideCourtyard:boolean;bridgeBuilding?:BridgeBuilding;}
 export interface TeachingBPhysics {sourceSha256:string;colors:Record<string,string>;batches:TeachingBMesh[];doors:TeachingBDoor[];}
 interface DoorGroup {label:string;floor:number;x:number;y:number;z:number;width:number;normalX:number;normalZ:number;open:boolean;progress:number;direction:number;leaves:Array<{pivot:Node;angle:number}>;}
 @ccclass("CampusTeachingBBuilder")
 export class CampusTeachingBBuilder extends Component {
   private meshes:Mesh[]=[];
+  private replacedBatches=new Set<string>();
+  private removedDoors=new Set<string>();
   private materials=new Map<string,Material>();
   private doors:DoorGroup[]=[];
   private actor:Node|null=null;
@@ -47,13 +51,19 @@ export class CampusTeachingBBuilder extends Component {
     const ground=placement?.siteGround??groundSurfaceMeshData(tileGroundRegions(TEACHING_B_SITE_REGIONS).map(b=>({west:b.west-TEACHING_B_ORIGIN.x,east:b.east-TEACHING_B_ORIGIN.x,north:b.north-TEACHING_B_ORIGIN.z,south:b.south-TEACHING_B_ORIGIN.z})));
     this.addMesh(this.node,{name:"TeachingBSiteGround",material:"concrete",...ground},true,true);
     const modelRoot=new Node("BuildingGeometry");this.node.addChild(modelRoot);modelRoot.setRotationFromEuler(0,this.yawDeg,0);
+    const bridgeBuilding=placement?placement.bridgeBuilding:"B",cuts=bridgeBuilding?teachingBridgeCuts(bridgeBuilding):[];
+    const adapted=data.batches.map(batch=>subtractMeshBoxes(batch,cuts));
+    adapted.forEach((batch,i)=>{if(batch!==data.batches[i])this.replacedBatches.add(batch.name);});
+    if(bridgeBuilding)for(const leaf of data.doors){
+      if(teachingBridgeDoorRemoved(bridgeBuilding,[leaf.position[0]+leaf.center[0],leaf.position[1]+1.2,leaf.position[2]+leaf.center[2]]))this.removedDoors.add(leaf.id);
+    }
     let visual:Node|null=null;
     const pivots=new Map<string,Node>();
     if(prefab){visual=instantiate(prefab);modelRoot.addChild(visual);this.configure(visual,pivots);}
     // Physics is exported from the same GLB, with long horizontal triangles subdivided.
-    for(const batch of data.batches)if(batch.collision!==false||!visual)this.addMesh(modelRoot,batch,batch.collision!==false,!visual);
+    for(const batch of adapted)if(batch.indices.length&&(batch.collision!==false||!visual||this.replacedBatches.has(batch.name)))this.addMesh(modelRoot,batch,batch.collision!==false,!visual||this.replacedBatches.has(batch.name));
     const groups=new Map<string,TeachingBDoor[]>();
-    for(const leaf of data.doors){const group=groups.get(leaf.label)??[];group.push(leaf);groups.set(leaf.label,group);}
+    for(const leaf of data.doors){if(this.removedDoors.has(leaf.id))continue;const group=groups.get(leaf.label)??[];group.push(leaf);groups.set(leaf.label,group);}
     for(const [label,leaves]of groups){
       const first=leaves[0],len=Math.hypot(first.center[0],first.center[2]);
       const d:DoorGroup={label,floor:first.floor,x:0,y:first.position[1],z:0,width:0,normalX:-first.center[2]/len,normalZ:first.center[0]/len,open:false,progress:0,direction:1,leaves:[]};
@@ -75,6 +85,8 @@ export class CampusTeachingBBuilder extends Component {
     if(visible){const r=n.addComponent(MeshRenderer);r.mesh=mesh;r.material=this.material(data.material);r.shadowCastingMode=/glass|floor|yard|concrete/.test(data.material)?MeshRenderer.ShadowCastingMode.OFF:MeshRenderer.ShadowCastingMode.ON;r.receiveShadow=MeshRenderer.ShadowReceivingMode.ON;}
   }
   private configure(n:Node,pivots:Map<string,Node>):void {
+    if(this.removedDoors.has(n.name)){n.active=false;return;}
+    if(this.replacedBatches.has(n.name)){const r=n.getComponent(MeshRenderer);if(r)r.enabled=false;}
     if(this.hideCourtyard&&n.name==="Courtyard_yard"){n.active=false;return;}
     if(n.name.startsWith("Door_"))pivots.set(n.name,n);
     const r=n.getComponent(MeshRenderer);

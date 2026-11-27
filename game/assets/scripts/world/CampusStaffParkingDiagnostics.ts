@@ -1,3 +1,4 @@
+import {NORTH_EAST_PLANTING_EAST_RETURN} from "./CampusNorthEastPlantingLayout";
 import {STAFF_PARKING_PINES,STAFF_PARKING_PLANTING_BEDS} from "./CampusStaffParkingPlantingLayout";
 import {_decorator,CapsuleCharacterController,Component,find,geometry,PhysicsSystem,Vec3} from "cc";
 import {PlayerController} from "../player/PlayerController";
@@ -80,12 +81,12 @@ export class CampusStaffParkingDiagnostics extends Component {
       return;
     }
     if(boundary==="east"){
-      const bounds=CAMPUS_WORLD_BOUNDS,x=EAST_BOUNDARY_INNER_X,zs=[bounds.north+12,(bounds.north+CAMPUS_ENTRANCE_LAYOUT.guard.north)/2,-2];
+      const bounds=CAMPUS_WORLD_BOUNDS,x=EAST_BOUNDARY_INNER_X,zs=[NORTH_EAST_PLANTING_EAST_RETURN.south+6,(bounds.north+CAMPUS_ENTRANCE_LAYOUT.guard.north)/2,-2];
       for(const [i,z]of zs.entries()){
         this.scenarios.push({name:`east-wall-${i}-blocks`,points:[[x-1.5,z],[x+.8,z]],blocked:true});
         const route:Point[]=[[x-2,z-4],[x-2,z+4]];
         this.scenarios.push({name:`east-strip-${i}-walk`,points:route},{name:`east-strip-${i}-reverse`,points:[...route].reverse()},
-          {name:`east-strip-${i}-cross`,points:[[x-1.5,z],[x-14,z]]});
+          {name:`east-strip-${i}-cross`,points:[[x-1.5,z],[x-EAST_BOUNDARY_SPEC.clearWidthM+1,z]]});
       }
       this.scheduleOnce(()=>{
         PhysicsSystem.instance.syncSceneToPhysics();
@@ -93,7 +94,7 @@ export class CampusStaffParkingDiagnostics extends Component {
         for(const [i,z]of zs.entries()){
           const hit=PhysicsSystem.instance.raycastClosest(new geometry.Ray(x-1,1.4,z,1,0,0),1,2,false);
           this.results.push({name:`east-wall-ray-${i}`,passed:hit&&PhysicsSystem.instance.raycastClosestResult.collider.node.name.startsWith(wall.name)});
-          const ground=PhysicsSystem.instance.raycastClosest(new geometry.Ray(x-7,.5,z,0,-1,0),1,2,false);
+          const ground=PhysicsSystem.instance.raycastClosest(new geometry.Ray(x-EAST_BOUNDARY_SPEC.clearWidthM/2,.5,z,0,-1,0),1,2,false);
           const y=ground?PhysicsSystem.instance.raycastClosestResult.hitPoint.y:null;
           this.results.push({name:`east-strip-level-${i}`,passed:ground&&Math.abs(y!)<.01,detail:y});
         }

@@ -12,9 +12,9 @@ const {createMapDestinations}=await import('../assets/scripts/world/CampusMapMod
 const {createCampusMapSvg}=await import('../assets/scripts/world/CampusMapDrawing.ts');
 const close=(a:number,b:number)=>assert.ok(Math.abs(a-b)<1e-7,`${a} vs ${b}`);
 test('east boundary reserves level ground and the planting ends beside the fence junction',()=>{
-  close(e.EAST_BOUNDARY_INNER_X-e.EAST_BOUNDARY_STRIP_WEST,15);
+  close(e.EAST_BOUNDARY_INNER_X-e.EAST_BOUNDARY_STRIP_WEST,7.5);
   const area=CAMPUS_GROUND_REGIONS.reduce((n,q)=>n+Math.max(0,Math.min(q.east,e.EAST_BOUNDARY_INNER_X)-Math.max(q.west,e.EAST_BOUNDARY_STRIP_WEST))*(q.south-q.north),0);
-  close(area,15*(b.south-b.north));
+  close(area,7.5*(b.south-b.north));
   close(STAFF_PARKING_PLANTING_WORLD_BEDS[1].east,e.EAST_BOUNDARY_INNER_X-.12);
   assert.ok(STAFF_PARKING_PLANTING_WORLD_BEDS.every(q=>q.north>0));
   assert.ok(STAFF_PARKING_PINES.every(p=>p.x+STAFF_PARKING_BOUNDS.west+1<e.EAST_BOUNDARY_INNER_X));
@@ -31,7 +31,7 @@ test('solid concrete wall spans the east boundary, joins the fence and appears o
   assert.ok(boxes.every(c=>c.position[2]+c.size[2]/2<=e.EAST_BOUNDARY_SOUTH+1e-7));
   close(STAFF_PARKING_BOUNDARY_POINTS.at(-1)![0]+STAFF_PARKING_BOUNDS.west,e.EAST_BOUNDARY_INNER_X);
   const court=createCourtLayout(),points=createMapDestinations(court);
-  assert.equal(points.filter(p=>p.group!=="室内篮球馆").length,301);
+  assert.equal(points.filter(p=>p.group!=="室内篮球馆"&&p.group!=="热水房"&&p.group!=="二层连廊"&&p.group!=="假山水潭"&&p.id!=="table-tennis-east-c").length,301);
   for(const mini of [false,true])assert.ok(createCampusMapSvg(court,points,mini).includes(e.createEastBoundaryMapElements(b)));
 });
 test('north concrete wall joins the east wall beyond the complete existing northern road',async()=>{

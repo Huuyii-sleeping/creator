@@ -18,6 +18,7 @@ BASE = S['groundStepM']
 WALL = S['wallM']
 SLAB = S['slabM']
 TAN = math.tan(math.pi / 8)
+PASSAGE_SIDE = S['courtyardPassageSide']
 FACES = [(0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (3, 7, 6, 2), (0, 4, 7, 3), (1, 2, 6, 5)]
 CORNERS = [(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]
 BATCHES = {}
@@ -191,12 +192,12 @@ def door(group, floor, side, u, normal, base, width, height, name, glass=True, d
     box(group,'frame',(u,base+height+.04,normal),(width+.15,.08,.12),side)
 
 
-def ring_slab(group, y, southwest_gap=False, mat='slab'):
+def ring_slab(group, y, passage_gap=False, mat='slab'):
     for side in range(8):
         t,n=side_basis(side)
         def point(u,v):
             return (t[0]*u+n[0]*v,t[1]*u+n[1]*v)
-        if side==5 and southwest_gap:
+        if side==PASSAGE_SIDE and passage_gap:
             gap=S['passageWidthM']/2
             sections=[[-A*TAN,-C*TAN,-gap,-gap],[gap,gap,A*TAN,C*TAN]]
             for outer_left,inner_left,outer_right,inner_right in sections:
@@ -426,7 +427,7 @@ def make_floor(floor):
                     door(group,floor,side,u,A+.015,y,2,2.95,f'SouthUpperGlass_{index+1}')
             else:
                 outer_holes=[(u,4.2,.95,1.70) for u in (-8,-2.7,2.7,8)]
-        elif side==5 and floor==0:
+        elif side==PASSAGE_SIDE and floor==0:
             outer_holes=[(0,S['passageWidthM'],0,3.08),(-6,4.5,.95,1.70),(6,4.5,.95,1.70)]
         else:
             outer_holes=[(-4.5,6.2,.95,1.70),(4.5,6.2,.95,1.70)]
@@ -438,7 +439,7 @@ def make_floor(floor):
         if side==4:
             clear_half,_,_=stair_enclosure_dimensions()
             inner_holes=[(0,2*clear_half,0,height),(-6.65,2.4,.9,1.65),(6.65,2.4,.9,1.65)]
-        elif side==5 and floor==0:
+        elif side==PASSAGE_SIDE and floor==0:
             inner_holes=[(0,S['passageWidthM'],0,3.08),(-5.8,3.5,.90,1.65),(5.8,3.5,.90,1.65)]
         elif floor==0:
             door_width=S['courtyardDoorWidthM']
@@ -451,7 +452,14 @@ def make_floor(floor):
             if sill>0:
                 window(group,side,u,C-.012,y,w,clear,sill)
         # Floor bands and columns expose four distinct storeys.
-        box(group,'slab',(0,y+.10,A+.11),(2*A*TAN+.12,.20,.25),side)
+        if side==PASSAGE_SIDE and floor==0:
+            # Keep the opening at campus grade, without a continuous raised facade band.
+            gap=S['passageWidthM']/2
+            span=A*TAN+.06-gap
+            for sign in (-1,1):
+                box(group,'slab',(sign*(gap+span/2),y+.10,A+.11),(span,.20,.25),side)
+        else:
+            box(group,'slab',(0,y+.10,A+.11),(2*A*TAN+.12,.20,.25),side)
         for sign in (-1,1):
             box(group,'inside',(sign*(2*A*TAN/2-.22),y+height/2,A+.12),(.22,height,.24),side)
         if side==4:
@@ -461,7 +469,7 @@ def make_floor(floor):
         for index,sign in enumerate((-1,1)):
             u=sign*4.5
             rw=room_width
-            if side==5 and floor==0:
+            if side==PASSAGE_SIDE and floor==0:
                 rw=7.0
                 u=sign*(S['passageWidthM']/2+rw/2+.10)
             number=f'{floor+1}{side*2+index+1:02d}'
@@ -476,8 +484,8 @@ def make_floor(floor):
             door(group,floor,side,u,front-.012,y,dw,S['roomDoorHeightM'],f'Classroom_{number}',glass=False,double=False)
             ROOMS.append({'name':number,'floor':floor,'side':side,'centerM':uv_point(side,u,y,front+S['roomDepthM']/2),
                           'nominalWidthM':rw,'nominalDepthM':S['roomDepthM'],'shape':'rectangle'})
-        if side==5 and floor==0:
-            # The sole southwest passage crosses the entire ring at courtyard level.
+        if side==PASSAGE_SIDE and floor==0:
+            # The sole west passage crosses the entire ring at courtyard level.
             gap=S['passageWidthM']/2
             depth=A-C
             gate_center=C+1.65
@@ -488,7 +496,7 @@ def make_floor(floor):
                 box(group,'inside',(sign*gap,y+2.7+(height-2.7)/2,gate_center),(WALL,height-2.7,gate_width),side)
                 wall_side=(side+2*sign)%8
                 gate_u=-sign*gate_center
-                door(group,floor,wall_side,gate_u,gap-.015,y,gate_width,2.7,f'SouthwestCorridor_{sign}')
+                door(group,floor,wall_side,gate_u,gap-.015,y,gate_width,2.7,f'WestCorridor_{sign}')
                 box('Courtyard','floor',(sign*(gap-.25),BASE/2,gate_center),(.50,BASE,gate_width),side)
             poly=[uv_point(side,u,0,v) for u,v in [(-gap,C),(gap,C),(gap,A),(-gap,A)]]
             prism('Courtyard','yard',[(p[0],p[2]) for p in poly],-.15,0)
@@ -649,7 +657,7 @@ def main():
     root['source']='Original local geometry from user-described teaching B, 2026-11-04'
     root['status']='standalone draft; no campus integration'
     root['units']='metres'
-    root['courtyardEntrance']='southwest only'
+    root['courtyardEntrance']='west only'
     for f in range(S['floors']):
         name=f'Floor_{f+1:02d}'
         GROUPS[name]=empty(name,root)
@@ -690,7 +698,7 @@ def main():
     build_grand_stair()
     # One-step thresholds from the level courtyard into its seven ground-floor doors.
     for side in range(8):
-        if side in (4,5):
+        if side in (4,PASSAGE_SIDE):
             continue
         width=4.0 if side==4 else S['courtyardDoorWidthM']
         box('Courtyard','floor',(0,BASE/2,C-.28),(width+.16,BASE,.55),side)

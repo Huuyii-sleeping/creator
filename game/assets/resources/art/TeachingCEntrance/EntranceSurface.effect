@@ -1,0 +1,178 @@
+// Uses Cocos Creator's standard PBR surface hooks (engine MIT license).
+// Metre-space mapping keeps the original GLB and collision geometry intact.
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: entrance-vs
+      frag: entrance-fs
+      properties: &props
+        mainColor: { value: [1, 1, 1, 1], target: albedo, linear: true, editor: { type: color } }
+        origin: { value: [0, 0, 0, 0] }
+        surface: { value: [0, 0.9, 0, 0.3] }
+        facadeMap: { value: white }
+        detailMap: { value: grey }
+    - vert: entrance-vs
+      frag: entrance-fs
+      phase: forward-add
+      propertyIndex: 0
+      embeddedMacros: { CC_FORWARD_ADD: true }
+      depthStencilState: { depthFunc: equal, depthTest: true, depthWrite: false }
+      blendState:
+        targets:
+        - { blend: true, blendSrc: one, blendDst: one, blendSrcAlpha: zero, blendDstAlpha: one }
+    - vert: entrance-shadow-vs
+      frag: entrance-shadow-fs
+      phase: shadow-caster
+      propertyIndex: 0
+      rasterizerState: { cullMode: front }
+  - name: glass
+    passes:
+    - vert: entrance-vs
+      frag: entrance-fs
+      embeddedMacros: { CC_FORCE_FORWARD_SHADING: true }
+      depthStencilState: { depthTest: true, depthWrite: false }
+      rasterizerState: { cullMode: none }
+      blendState:
+        targets:
+        - { blend: true, blendSrc: src_alpha, blendDst: one_minus_src_alpha, blendDstAlpha: one_minus_src_alpha }
+      properties: *props
+}%
+
+CCProgram entrance-parameters %{
+  uniform EntranceParameters {
+    vec4 albedo;
+    vec4 origin;
+    // kind, roughness, metallic, specular intensity
+    vec4 surface;
+  };
+}%
+
+CCProgram entrance-surface %{
+  uniform sampler2D facadeMap;
+  uniform sampler2D detailMap;
+
+  vec3 campusLocal() {
+    return vec3(FSInput_worldPos.z - origin.z, FSInput_worldPos.y,
+                origin.x - FSInput_worldPos.x);
+  }
+  float campusMask(vec3 p) {
+    float front = smoothstep(13.0, 16.0, p.z);
+    float sides = 1.0 - smoothstep(13.0, 15.5, abs(p.x));
+    return front * sides;
+  }
+  vec2 campusDetailUV() {
+    vec3 p = campusLocal();
+    vec3 n = abs(FSInput_worldNormal);
+    // One texture lookup on the dominant face, in metres, without UV edits.
+    if (n.y > 0.6) return p.xz * 3.0;
+    if (n.z > n.x) return p.zy * 3.0;
+    return p.xy * 3.0;
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    vec3 p = campusLocal();
+    float mask = campusMask(p);
+    float grain = texture(detailMap, campusDetailUV()).r;
+    vec3 color = albedo.rgb;
+    if (surface.x > 6.5) {
+      vec3 viewDir = normalize(cc_cameraPos.xyz-FSInput_worldPos);
+      float fresnel = pow(1.0-abs(dot(normalize(FSInput_worldNormal),viewDir)),5.0);
+      float alpha = mix(albedo.a,0.09+0.72*fresnel,mask);
+      return vec4(mix(color,SRGBToLinear(vec3(0.77,0.83,0.79)),mask),alpha);
+    }
+    if (surface.x < 0.5) {
+      vec2 uv = vec2((p.x+16.0)/32.0, 1.0-p.y/16.0);
+      vec3 pigment = SRGBToLinear(texture(facadeMap, clamp(uv, vec2(0.001), vec2(0.999))).rgb);
+      mask *= smoothstep(23.3, 23.9, p.z);
+      color = mix(color, pigment, mask);
+    } else if (surface.x < 1.5) {
+      color = mix(color, SRGBToLinear(vec3(0.38,0.43,0.36)), mask);
+      color = mix(color,SRGBToLinear(vec3(0.40,0.40,0.37)),mask*smoothstep(0.72,0.80,grain)*0.4);
+    } else if (surface.x < 2.5) {
+      color = mix(color, SRGBToLinear(vec3(0.74,0.75,0.67)), mask);
+    } else if (surface.x < 3.5) {
+      float laneDistance = (abs(p.x)-1.05)/0.65;
+      float lane = exp(-laneDistance*laneDistance);
+      color = SRGBToLinear(mix(vec3(0.53,0.55,0.51),vec3(0.41,0.43,0.40),lane*0.45));
+    } else if (surface.x < 4.5) {
+      color = mix(color, SRGBToLinear(vec3(0.86,0.85,0.80)), mask);
+    } else if (surface.x < 5.5) {
+      color = mix(color, SRGBToLinear(vec3(0.67,0.69,0.65)), mask);
+    } else {
+      vec3 paving = SRGBToLinear(vec3(0.65,0.67,0.62));
+      // Fine flush concrete expansion joints; no raised collision overlays.
+      vec2 grid = abs(fract(p.xz/3.0+0.5)-0.5)*3.0;
+      vec2 width = max(fwidth(p.xz)*1.2,vec2(0.005));
+      float joint = 1.0-min(smoothstep(0.0,width.x,grid.x),smoothstep(0.0,width.y,grid.y));
+      paving *= 1.0-joint*0.18;
+      color = mix(color,paving,mask);
+    }
+    color *= 1.0+(grain-0.5)*0.15*mask;
+    return vec4(color,albedo.a);
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal() {
+    vec3 n = normalize(FSInput_worldNormal);
+    if (surface.x > 6.5) return n;
+    float height = texture(detailMap,campusDetailUV()).r * 0.00065;
+    vec3 dx = dFdx(FSInput_worldPos), dy = dFdy(FSInput_worldPos);
+    vec3 r1 = cross(dy,n), r2 = cross(n,dx);
+    float det = dot(dx,r1);
+    vec3 gradient = sign(det)*(dFdx(height)*r1+dFdy(height)*r2);
+    return normalize(max(abs(det),0.000001)*n-gradient*campusMask(campusLocal()));
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() {
+    float grain = texture(detailMap,campusDetailUV()).r;
+    return vec4(1.0,clamp(surface.y+(grain-0.5)*0.12,0.05,1.0),surface.z,surface.w);
+  }
+}%
+
+CCProgram entrance-daylight %{
+  #include <surfaces/data-structures/standard>
+  #include <lighting-models/includes/common>
+  // Portal attenuation is an interim ambient approximation, not baked light.
+  // It scales the current sky illumination, so it follows future time changes.
+  #define CC_SURFACES_LIGHTING_MODIFY_FINAL_RESULT
+  void SurfacesLightingModifyFinalResult(inout LightingResult result,
+    in LightingIntermediateData lightingData, in SurfacesMaterialData surfaceData, in LightingMiscData miscData) {
+    #if !CC_FORWARD_ADD
+      vec3 p = campusLocal();
+      float room = campusMask(p)*(1.0-smoothstep(23.2,24.0,p.z));
+      float daylight = 0.5+0.65*exp(-max(24.0-p.z,0.0)*0.15);
+      if (surface.x > 1.5 && surface.x < 6.5) result.environmentDiffuse *= mix(1.0,daylight,room);
+    #endif
+  }
+}%
+
+CCProgram entrance-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+CCProgram entrance-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  #include <entrance-parameters>
+  #include <entrance-surface>
+  #include <entrance-daylight>
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%
+CCProgram entrance-shadow-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-vs>
+  #include <shading-entries/main-functions/render-to-shadowmap/vs>
+}%
+CCProgram entrance-shadow-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-fs>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-shadowmap/fs>
+}%

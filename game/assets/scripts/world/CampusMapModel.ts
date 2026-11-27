@@ -1,3 +1,7 @@
+import {TABLE_TENNIS_DESTINATION} from "./CampusTableTennisLayout";
+import {ROCKERY_POND_DESTINATIONS,rockeryPondWorld} from "./CampusRockeryPondLayout";
+import {TEACHING_BRIDGE_DESTINATIONS} from "./CampusTeachingBridgeLayout";
+import {HOT_WATER_HOUSE_DESTINATIONS,hotWaterHouseWorld} from "./CampusHotWaterHouseLayout";
 import {INDOOR_GYM_DESTINATIONS,indoorGymWorld} from "./CampusIndoorGymLayout";
 import {STAFF_PARKING_ENTRANCES,staffParkingWorld} from "./CampusStaffParkingLayout";
 import {OFFICE_D_DESTINATIONS,officeDWorld} from "./CampusOfficeDLayout";
@@ -21,7 +25,7 @@ import {CANTEEN_EAST_MAP_POINTS} from "./CampusCanteenEastLayout";
 
 import {TEACHING_A_DESTINATIONS,teachingWorld} from "./CampusTeachingALayout";
 
-export const MAP_GROUPS = ["篮球场", "操场", "入口", "看台与楼梯", "专项与器械", "校门与花池", "圆台景观", "水池与走廊", "主干道与木廊", "宿舍区","食堂","食堂东侧","教学A楼","教学B楼","教学C楼","C楼周边","办公D楼","D楼周边","教师停车区","室内篮球馆"] as const;
+export const MAP_GROUPS = ["篮球场", "操场", "入口", "看台与楼梯", "专项与器械", "校门与花池", "圆台景观", "水池与走廊", "主干道与木廊", "宿舍区","食堂","食堂东侧","教学A楼","教学B楼","教学C楼","C楼周边","办公D楼","D楼周边","教师停车区","室内篮球馆","热水房","二层连廊","假山水潭"] as const;
 export type MapGroup = typeof MAP_GROUPS[number];
 
 export interface MapDestination {
@@ -162,6 +166,10 @@ export function createMapDestinations(court: CourtLayoutModel): MapDestination[]
   const parkingAisle=staffParkingWorld(14,7.6);
   add("staff-parking-aisle","教师车棚 · 中央通道","教师停车区",parkingAisle.x,parkingAisle.z,0,90);
   for(const p of INDOOR_GYM_DESTINATIONS){const w=indoorGymWorld(p.x,p.y,p.z);add(`indoor-gym-${p.id}`,p.label,"室内篮球馆",w.x,w.z,w.y,p.yaw);}
+  for(const p of HOT_WATER_HOUSE_DESTINATIONS){const w=hotWaterHouseWorld(p);add(`hot-water-house-${p.id}`,p.label,"热水房",w.x,w.z,w.y,p.yaw);}
+  for(const p of TEACHING_BRIDGE_DESTINATIONS)add(`teaching-bridge-${p.id}`,p.label,"二层连廊",p.x,p.z,p.y,p.yaw);
+  for(const p of ROCKERY_POND_DESTINATIONS){const w=rockeryPondWorld([p.x,p.z]);add(`rockery-pond-${p.id}`,p.label,"假山水潭",w.x,w.z,0,0);}
+  {const p=TABLE_TENNIS_DESTINATION;add(p.id,p.label,"C楼周边",p.x,p.z,0,p.yaw);}
   return items;
 }
 

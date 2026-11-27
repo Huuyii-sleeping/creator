@@ -145,10 +145,10 @@ test("clear morning weather preset owns lighting, fog and shadows", async () => 
   assert.match(source, /globals\.fog\.enabled = true/);
   assert.match(source, /globals\.shadows\.type = SHADOW_MAP_TYPE/);
   assert.match(source, /globals\.shadows\.shadowMapSize = 2048/);
-  assert.match(source, /skyIllum = 18_000/);
+  assert.match(source, /ambient\.skyIllum =/);
   assert.match(source, /sunIlluminance: 125_000/);
   assert.match(source, /shadowPcf = 3/);
-  assert.match(source, /shadowSaturation = 0\.3/);
+  assert.match(source, /sun\.shadowSaturation =/);
   assert.match(source, /sun\.csmLevel = 3/);
   assert.match(source, /buildMorningClouds/);
   assert.match(

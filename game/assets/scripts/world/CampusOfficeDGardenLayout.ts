@@ -1,24 +1,18 @@
 import {type Bounds2D} from "./CourtLayout";
-import {OFFICE_D_FOOTPRINT} from "./CampusOfficeDLayout";
+import {OFFICE_D_WEST_GARDEN_BOUNDS,OFFICE_D_WEST_GARDEN_SPEC} from "./CampusOfficeDLayout";
 import {ROUND_PLANTER_LAYOUT} from "./CampusRoundPlanterLayout";
 import {subtractGroundRegions} from "./GroundSurfaceGeometry";
 import {type IndexedGeometry} from "./MeshGeometryChunks";
 
 // Approved narrow garden north of Office D's west entrance. All surfaces stay at grade.
-export const OFFICE_D_GARDEN_SPEC={widthM:7.2,depthM:16,pathWidthM:1.1,wallFaceOffsetM:.12,groundY:0,
+export const OFFICE_D_GARDEN_SPEC={...OFFICE_D_WEST_GARDEN_SPEC,pathWidthM:1.1,groundY:0,
   stoneReliefM:.006,tableHeightM:.78,stoolHeightM:.46,
   colors:{grass:"#829f68",bedding:"#b6b2a3",pebbleGray:"#a7ada5",pebbleLight:"#d3d1c3",
     pebbleBrown:"#b6aa91",pebbleDark:"#7e8981",stone:"#bdc2b5",leaf:"#678951",
     leafLight:"#779b5f",leafDark:"#547844",flowerPink:"#bf8f94",flowerYellow:"#d6bc74"}};
 const s=OFFICE_D_GARDEN_SPEC;
-const gardenNorth=OFFICE_D_FOOTPRINT.north+.8;
-// User's red/green annotation: plant right up to D's exterior wall face;
-// keep the through road on the west, between the garden and the round planter.
-// The footprint follows wall centres, so .12m accounts for its masonry thickness.
-const gardenEast=OFFICE_D_FOOTPRINT.west-s.wallFaceOffsetM;
-const gardenWest=gardenEast-s.widthM;
-export const OFFICE_D_GARDEN_BOUNDS:Bounds2D={west:gardenWest,east:gardenWest+s.widthM,
-  north:gardenNorth,south:gardenNorth+s.depthM};
+// Follow D's west wall, reserving the same site in both D and round-lawn paving.
+export const OFFICE_D_GARDEN_BOUNDS:Bounds2D=OFFICE_D_WEST_GARDEN_BOUNDS;
 export const OFFICE_D_GARDEN_ROUND_PAVING=subtractGroundRegions(ROUND_PLANTER_LAYOUT.groundSections,[OFFICE_D_GARDEN_BOUNDS]);
 export type GardenPoint=[number,number];
 const point=(x:number,z:number):GardenPoint=>[x*s.widthM/7.5,z];

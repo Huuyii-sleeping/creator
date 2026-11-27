@@ -49,7 +49,7 @@ export class CampusTeachingCDiagnostics extends Component {
     }
     // Follow the open west side of both wall-attached beds, clear of the entrance steps.
     const passageX=TEACHING_C_PLANTERS[0].west-2.4;
-    const site:TeachingVec[]=[[passageX,0,TEACHING_B_ORIGIN.z],[passageX,0,-60]];
+    const site:TeachingVec[]=[[passageX,0,TEACHING_B_ORIGIN.z],[passageX,0,TEACHING_C_ORIGIN.z+TEACHING_C_SPEC.straightLengthM/2+TEACHING_C_SPEC.outerRadiusM-1.4]];
     this.scenarios.push({name:"site-west-passage",points:site},{name:"site-west-passage-reverse",points:[...site].reverse()});
     const plaza=TEACHING_C_PLAZA,band=TEACHING_C_LANDSCAPE_SPEC.grassWidthM;
     const nw:TeachingVec[]=[[plaza.west-1,0,plaza.north-1],[plaza.west+band+2,0,plaza.north+band+2]];
@@ -59,9 +59,9 @@ export class CampusTeachingCDiagnostics extends Component {
       [plaza.east-band-1,0,plaza.south-band-1],[plaza.west+band+1,0,plaza.south-band-1],[plaza.west+band+1,0,plaza.north+band+1]];
     for(const [name,points]of [["nw",nw],["se",se],["circuit",circuit]] as Array<[string,TeachingVec[]]>)
       this.scenarios.push({name:`landscape-${name}`,points},{name:`landscape-${name}-reverse`,points:[...points].reverse()});
-    const entrance:TeachingVec[]=[[104,0,TEACHING_C_ORIGIN.z],[115.5,0,TEACHING_C_ORIGIN.z]];
+    const entrance:TeachingVec[]=[[TEACHING_C_PLANTERS[0].west-8,0,TEACHING_C_ORIGIN.z],[TEACHING_C_PLANTERS[0].west-1.3,0,TEACHING_C_ORIGIN.z]];
     this.scenarios.push({name:"landscape-front-clear",points:entrance},{name:"landscape-front-clear-reverse",points:[...entrance].reverse()},
-      {name:"landscape-planter-blocks",points:[[passageX,0,-130],[TEACHING_C_PLANTERS[0].west+.8,0,-130]],blocked:true},
+      {name:"landscape-planter-blocks",points:[[passageX,0,TEACHING_C_ORIGIN.z-15.1],[TEACHING_C_PLANTERS[0].west+.8,0,TEACHING_C_ORIGIN.z-15.1]],blocked:true},
       {name:"landscape-side-passage",points:site},{name:"landscape-side-passage-reverse",points:[...site].reverse()});
     const outer=TEACHING_C_SPEC.outerRadiusM;
     this.scenarios.push({name:"landscape-wrap-east-blocks",points:worldRoute([[outer+3,-4],[outer+.7,-4]]),blocked:true});
@@ -126,6 +126,7 @@ export class CampusTeachingCDiagnostics extends Component {
     if(subset==="landscape-passage")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("landscape-side-passage"));
     if(subset==="corridor-floor1")this.scenarios=this.scenarios.filter(s=>s.name==="corridor-1-circuit");
     if(subset==="site")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-")||s.name.startsWith("entry-"));
+    if(subset==="entrance")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-front-")||s.name.startsWith("entry-MainEntrance-")||s.name.startsWith("MainEntrance-"));
     if(subset==="stairs")this.scenarios=this.scenarios.filter(s=>/^central-|^rear-/.test(s.name));
     if(subset==="access")this.scenarios=this.scenarios.filter(s=>!/^central-|^rear-/.test(s.name));
     this.publish();

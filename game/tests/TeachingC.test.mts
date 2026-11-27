@@ -23,11 +23,12 @@ function contains(mesh:any,x:number,z:number,y=0):boolean {
     if(u>=-1e-6&&v>=-1e-6&&u+v<=1+1e-6)return true;
   }return false;
 }
-test('C retains its accepted site, south reaches the circle centre and main door faces west',()=>{
+test('C northern semicircle aligns with A/B, widens the road and retains its west door',()=>{
   const s=c.TEACHING_C_SPEC,l=s.straightLengthM/2+s.outerRadiusM;
-  assert.ok(Math.abs(c.TEACHING_C_ORIGIN.z-l-(-171.19310242291877))<1e-8);
-  assert.ok(Math.abs(c.TEACHING_C_ORIGIN.z+l-round.center.z)<1e-8);
-  assert.ok(Math.abs(c.TEACHING_C_WEST-(b.TEACHING_B_ORIGIN.x+32)-8.7)<1e-8);
+  assert.equal(c.TEACHING_C_ORIGIN.z-s.straightLengthM/2,a.TEACHING_A_ORIGIN.z);
+  assert.equal(c.TEACHING_C_ORIGIN.z-s.straightLengthM/2,b.TEACHING_B_ORIGIN.z);
+  assert.ok(Math.abs(c.TEACHING_C_ORIGIN.z+l-(round.center.z-8))<1e-8);
+  assert.ok(Math.abs(c.TEACHING_C_WEST-(b.TEACHING_B_ORIGIN.x+32)-11.7)<1e-8);
   const front=c.teachingCWorld({x:0,y:0,z:24});assert.ok(Math.abs(front.x-c.TEACHING_C_WEST)<1e-8);
   assert.equal(s.firstFloorM,data.spec.firstFloorM);assert.equal(s.yawDeg,-90);assert.equal(s.straightLengthM,data.spec.straightLengthM);
 });

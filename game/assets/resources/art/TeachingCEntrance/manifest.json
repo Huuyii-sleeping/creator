@@ -1,0 +1,33 @@
+{
+  "approvedReference": "C entrance v8, approved 2026-11-24",
+  "sourceBlendSha256": "f077c3e2d1b70f386b309e46d0a3b6942175df867b2dd0e7c21d3b13f467ca34",
+  "sourceGeometrySha256": "a27da91c81396fed13add4faf25ff838e5f29cd3b51ac8cee82d53a0ef6e6abf",
+  "albedo": {
+    "file": "FacadeAlbedo.png",
+    "size": [
+      2048,
+      1024
+    ],
+    "colorSpace": "sRGB",
+    "localX": [
+      -16,
+      16
+    ],
+    "height": [
+      0,
+      16
+    ],
+    "lightingBaked": false
+  },
+  "detail": {
+    "file": "MineralDetail.png",
+    "size": [
+      512,
+      512
+    ],
+    "lightingBaked": false
+  },
+  "repairs": 179,
+  "generator": "game/tools/blender/bake_teaching_c_entrance.py",
+  "license": "Original project art, generated locally; no external image service."
+}

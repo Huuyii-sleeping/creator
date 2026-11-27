@@ -20,8 +20,8 @@
 | `game/assets/resources/models/CampusTeachingAVisual.glb` | 23.26 | `79d8039f3c4ab1847602cee3f52e3532cfb6d780bdb78f4a5fdbd2a9c3791265` | 复用下列 A 楼原创基础模型与 Noto Sans SC/OFL 字形；主校园运行副本；四层走廊为通高墙窗围合，运行时裁剪地坪与现有道路、公园和锅炉房的重叠，并用既有公园替代独立包西侧小花池。 |
 | `game/assets/resources/models/UserCharacter.glb` | 89.08 | `0785a20557d5b45f93112b3a20fac8ee2713d0cb0e664a1019cdc1bb778ea6e6` | 用户提供的主角网格与3张贴图；用户提供的Walk/Run动作和CMU待机数据，经原创骨骼绑定及重定向。项目角色；上游上传授权需确认。 |
 | `models/teaching-a/package/assets/resources/models/CampusTeachingAVisual.glb` | 23.26 | `79d8039f3c4ab1847602cee3f52e3532cfb6d780bdb78f4a5fdbd2a9c3791265` | 本会话按用户确认图稿生成的原创教学楼几何；A楼嵌入Noto Sans SC/OFL字形，B/C使用Blender内置字形。独立基础模型。 |
-| `game/assets/resources/models/CampusTeachingBVisual.glb` | 3.84 | `c06e0ee277e0494b307c20c14940c0b1373785ff46705e25042b180987844cc5` | 复用原创教学 B 楼模型，主校园视觉；同源碰撞由 `game/tools/export_teaching_b.py` 导出。 |
-| `models/teaching-b/CampusTeachingBVisual.glb` | 3.84 | `c06e0ee277e0494b307c20c14940c0b1373785ff46705e25042b180987844cc5` | 本会话按用户确认图稿生成的原创教学楼几何；A楼嵌入Noto Sans SC/OFL字形，B/C使用Blender内置字形。独立基础模型。 |
+| `game/assets/resources/models/CampusTeachingBVisual.glb` | 3.84 | `fb22f41e92bda22e3caddc254ab96ff3bd71452a5925702e3715b03cd9076c88` | 复用原创教学 B 楼模型，主校园视觉；同源碰撞由 `game/tools/export_teaching_b.py` 导出。 |
+| `models/teaching-b/CampusTeachingBVisual.glb` | 3.84 | `fb22f41e92bda22e3caddc254ab96ff3bd71452a5925702e3715b03cd9076c88` | 本会话按用户确认图稿生成的原创教学楼几何；A楼嵌入Noto Sans SC/OFL字形，B/C使用Blender内置字形。独立基础模型。 |
 | `game/assets/resources/models/CampusTeachingCVisual.glb` | 31.30 | `a27da91c81396fed13add4faf25ff838e5f29cd3b51ac8cee82d53a0ef6e6abf` | 复用原创教学 C 楼模型，按校园位置缩短直段；主校园视觉；同源碰撞由 `game/tools/export_teaching_c.py` 导出。 |
 | `models/teaching-c/CampusTeachingCVisual.glb` | 31.30 | `a27da91c81396fed13add4faf25ff838e5f29cd3b51ac8cee82d53a0ef6e6abf` | 本会话按用户确认图稿生成的原创教学楼几何；A楼嵌入Noto Sans SC/OFL字形，B/C使用Blender内置字形。独立基础模型。 |
 
@@ -48,3 +48,11 @@ C楼北侧方砖空地、外围草坪与整栋外墙环绕绿叶花池由 `Campu
 A、B、D楼外侧环绕花池由 `CampusBuildingPlanterLayout.ts` / `CampusBuildingPlanterGeometry.ts` / `CampusBuildingPlanterBuilder.ts` 原创程序化生成，沿用C楼花池配色，不增加外部资源。
 
 室内篮球馆由 `game/tools/blender/build_indoor_gym.py` 按用户确认方案原创生成，木地板、篮架、长凳、器材、窗与钢顶均使用程序化几何及纯色材质，无新增第三方资源。主工程 `CampusIndoorGymVisual.glb` 的SHA-256为 `778146e9643e4b7b26ae136657baab7734f578e263152289ea68b5a9fd5b0c05`；布局与模型指纹见 `game/tools/indoor-gym-reference-manifest.json`。
+
+热水房使用 `CampusHotWaterHouseLayout.ts` 与 `CampusHotWaterHouseGeometry.ts` 在运行时按材质合批构建，为依据用户位置与一层、南门、东墙热水龙头要求生成的原创程序几何；无新增外部模型、贴图或字体资产。
+
+C 楼入口写实样板新增 `game/assets/resources/art/TeachingCEntrance/FacadeAlbedo.png`（2048×1024）和 `MineralDetail.png`（512×512），由本机原创 Blender 第八版工程和确定性矿物颗粒生成器提取，不含太阳阴影、不使用付费出图服务或第三方图片。来源、原模型与工程指纹见同目录 `manifest.json`，重建脚本为 `game/tools/blender/bake_teaching_c_entrance.py`。实时材质使用 Cocos Creator 标准 PBR surface hooks；入口叶片为原创批量程序几何。
+
+## 2026-11-24：人物运行衍生版与碰撞档案
+
+`game/assets/resources/models/UserCharacterRuntime.glb` 从既有 `UserCharacter.glb` 本地减面并缩小贴图生成，原始资源不覆盖。22 骨骼、绑定矩阵与 Idle/Walk/Run 轨道保留；来源、工具版本、哈希、预算见同目录 manifest 与 `docs/campus-startup-optimization.md`。三份 `*PhysicsPacked.json` 为既有导出 JSON 的无损 gzip/base64 衍生档案，可通过工具重新生成，不改变碰撞。未使用付费出图或新增外部素材。

@@ -38,7 +38,7 @@ export const CLEAR_MORNING_PRESET: MorningWeatherPreset = {
   skyColor: new Color(154, 208, 247, 255),
   fogColor: new Color(222, 237, 247, 255),
   sunColor: new Color(255, 246, 225, 255),
-  sunEuler: new Vec3(-48, -38, 0),
+  sunEuler: new Vec3(-39.3, -140.5, 0),
   sunIlluminance: 125_000,
 };
 
@@ -56,7 +56,8 @@ export class WeatherSystem extends Component {
     // Bright natural fill and warm reflected ground light keep the campus
     // welcoming while retaining clear forms and soft contact shadows.
     scene.globals.ambient.skyLightingColor = new Color(217, 236, 250, 255);
-    scene.globals.ambient.skyIllum = 18_000;
+    const baseline=typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("art")==="baseline";
+    scene.globals.ambient.skyIllum = baseline?18_000:9_000;
     scene.globals.ambient.groundLightingColor = new Color(218, 213, 196, 255);
     scene.globals.postSettings.toneMappingType =
       renderer.scene.ToneMappingType.DEFAULT;
@@ -76,15 +77,15 @@ export class WeatherSystem extends Component {
 
     if (sun) {
       sun.node.setRotationFromEuler(
-        this.preset.sunEuler.x,
-        this.preset.sunEuler.y,
+        baseline?-48:this.preset.sunEuler.x,
+        baseline?-38:this.preset.sunEuler.y,
         this.preset.sunEuler.z,
       );
       sun.color = this.preset.sunColor;
       sun.illuminance = this.preset.sunIlluminance;
       sun.shadowEnabled = true;
       sun.shadowPcf = 3;
-      sun.shadowSaturation = 0.3;
+      sun.shadowSaturation = baseline?0.3:0.68;
       sun.shadowBias = 0.0003;
       sun.shadowNormalBias = 0.02;
       sun.shadowDistance = 90;

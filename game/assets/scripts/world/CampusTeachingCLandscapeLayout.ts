@@ -1,12 +1,14 @@
 import {type Bounds2D} from "./CourtLayout";
-import {TEACHING_C_WEST,TEACHING_C_ORIGIN,TEACHING_C_SPEC} from "./CampusTeachingCSiteLayout";
+import {TEACHING_C_WEST,TEACHING_C_ORIGIN,TEACHING_C_SPEC,TEACHING_C_NORTH} from "./CampusTeachingCSiteLayout";
 
 export type LandscapePoint = [number, number];
 export type LandscapePolygon = LandscapePoint[];
 export interface LandscapeMesh {positions:number[];normals:number[];indices:number[];}
 
-// World coordinates from the approved C-site plan. All plaza surfaces are at campus grade.
-export const TEACHING_C_PLAZA:Bounds2D={west:119.6,east:165,north:-199.5,south:-175.5};
+// Follow C east, retaining the northern road and the gap to its curved planting bed.
+// Only the southern edge retracts when C moves north; every surface stays at grade.
+export const TEACHING_C_PLAZA:Bounds2D={west:TEACHING_C_ORIGIN.x-22.7,east:TEACHING_C_ORIGIN.x+22.7,
+  north:-199.5,south:TEACHING_C_NORTH-4.3};
 export const TEACHING_C_LANDSCAPE_SPEC={
   groundY:0,grassWidthM:2.4,entranceWidthM:3.6,tileSizeM:1.2,jointWidthM:.018,
   planterWidthM:1.5,wallFaceOffsetM:.09,entranceClearanceM:4.4,planterHeightM:.3,planterWallM:.18,plantTopM:1.35,
@@ -62,8 +64,9 @@ export const TEACHING_C_CURVED_PLANTER_SHRUBS=TEACHING_C_PLANTER_ARCS.reduce<Arr
 const s=TEACHING_C_LANDSCAPE_SPEC,b=TEACHING_C_PLAZA,t=s.grassWidthM,g=s.entranceWidthM,k=g/Math.SQRT2;
 // Human-height saplings grow in the western and southern lawn strips, clear of both entrances.
 export const TEACHING_C_PLAZA_TREES=[
-  ...[-192,-187.5,-183,-178.5].map((z,i)=>({id:`west-${i+1}`,x:b.west+t/2,z,heightM:1.78+i*.035,crownRadiusM:.68})),
-  ...[125.5,130.3,135.1,139.9,144.7,149.5,154.3].map((x,i)=>({id:`south-${i+1}`,x,z:b.south-t/2,heightM:1.77+(i%4)*.04,crownRadiusM:.68})),
+  ...Array.from({length:4},(_,i)=>({id:`west-${i+1}`,x:b.west+t/2,
+    z:b.north+7.5+i*(b.south-b.north-10.5)/3,heightM:1.78+i*.035,crownRadiusM:.68})),
+  ...[5.9,10.7,15.5,20.3,25.1,29.9,34.7].map((dx,i)=>({id:`south-${i+1}`,x:b.west+dx,z:b.south-t/2,heightM:1.77+(i%4)*.04,crownRadiusM:.68})),
 ];
 export const landscapeRectangle=(r:Bounds2D):LandscapePolygon=>[
   [r.west,r.north],[r.east,r.north],[r.east,r.south],[r.west,r.south],
@@ -75,7 +78,7 @@ export const TEACHING_C_PLAZA_ENTRANCES:LandscapePolygon[]=[
 ];
 export const TEACHING_C_LANDSCAPE_DESTINATIONS=[
   {id:"plaza",label:"C楼北侧 · 方砖小空地",x:(b.west+b.east)/2,z:(b.north+b.south)/2,yaw:180},
-  {id:"planters",label:"C楼西侧 · 绿叶花池与正门",x:113,z:-111.6,yaw:90},
+  {id:"planters",label:"C楼西侧 · 绿叶花池与正门",x:TEACHING_C_WEST-5.4,z:TEACHING_C_ORIGIN.z,yaw:90},
 ];
 
 export function landscapePolygonArea(p:LandscapePolygon):number {

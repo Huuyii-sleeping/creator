@@ -7,14 +7,23 @@ import {groundSurfaceMeshData,subtractGroundRegions,tileGroundRegions} from "./G
 // User-approved Office D: square ring of offices, three storeys, glazed atrium.
 export const OFFICE_D_SPEC={widthM:44,depthM:42,floors:3,floorHeightM:3.6,firstFloorM:.08,
   atriumWidthM:22,atriumDepthM:20,corridorWidthM:2.5,neighbourGapM:8,poolSizeM:[5.7,4.4]};
-export const OFFICE_D_NORTH=TEACHING_C_ORIGIN.z+TEACHING_C_SPEC.straightLengthM/2+TEACHING_C_SPEC.outerRadiusM+OFFICE_D_SPEC.neighbourGapM;
+// Follow the east-side shift while retaining D's accepted north/south position by the round lawn.
+export const OFFICE_D_NORTH=Math.max(ROUND_PLANTER_LAYOUT.center.z,
+  TEACHING_C_ORIGIN.z+TEACHING_C_SPEC.straightLengthM/2+TEACHING_C_SPEC.outerRadiusM)+OFFICE_D_SPEC.neighbourGapM;
 export const OFFICE_D_ORIGIN={x:TEACHING_C_ORIGIN.x,z:OFFICE_D_NORTH+OFFICE_D_SPEC.depthM/2};
 export const OFFICE_D_FOOTPRINT:Bounds2D={west:OFFICE_D_ORIGIN.x-22,east:OFFICE_D_ORIGIN.x+22,
   north:OFFICE_D_NORTH,south:OFFICE_D_NORTH+42};
 export const OFFICE_D_GROUND_BOUNDS:Bounds2D={west:OFFICE_D_FOOTPRINT.west-8,east:OFFICE_D_FOOTPRINT.east+6,
   north:OFFICE_D_FOOTPRINT.north-4,south:OFFICE_D_FOOTPRINT.south+4};
+// The garden may extend beyond the round-lawn apron after the east-side shift.
+// Reserve it here too, so its grass and pebbles never overlap D's own paving.
+export const OFFICE_D_WEST_GARDEN_SPEC={widthM:7.2,depthM:16,wallFaceOffsetM:.12,northOffsetM:.8};
+const garden=OFFICE_D_WEST_GARDEN_SPEC;
+export const OFFICE_D_WEST_GARDEN_BOUNDS:Bounds2D={west:OFFICE_D_FOOTPRINT.west-garden.wallFaceOffsetM-garden.widthM,
+  east:OFFICE_D_FOOTPRINT.west-garden.wallFaceOffsetM,north:OFFICE_D_NORTH+garden.northOffsetM,
+  south:OFFICE_D_NORTH+garden.northOffsetM+garden.depthM};
 export const OFFICE_D_SITE_REGIONS=subtractGroundRegions([OFFICE_D_GROUND_BOUNDS],
-  [OFFICE_D_FOOTPRINT,TEACHING_C_GROUND_BOUNDS,...ROUND_PLANTER_LAYOUT.groundSections,CAMPUS_ENTRANCE_LAYOUT.ground]);
+  [OFFICE_D_FOOTPRINT,OFFICE_D_WEST_GARDEN_BOUNDS,TEACHING_C_GROUND_BOUNDS,...ROUND_PLANTER_LAYOUT.groundSections,CAMPUS_ENTRANCE_LAYOUT.ground]);
 export function createOfficeDSiteGround(){
   return groundSurfaceMeshData(tileGroundRegions(OFFICE_D_SITE_REGIONS,5).map(b=>({
     west:b.west-OFFICE_D_ORIGIN.x,east:b.east-OFFICE_D_ORIGIN.x,

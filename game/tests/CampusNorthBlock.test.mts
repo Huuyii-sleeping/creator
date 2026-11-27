@@ -16,15 +16,15 @@ test('selected upper block moves twelve metres north and northern road retains f
   assert.ok(road.z-road.width/2-(bounds.north+.36)>1.5);
   for(const b of buildings)assert.ok(b.north>road.z+road.width/2);
 });
-test('D dormitory and gym follow the corridor north while neighbouring teaching sites stay fixed',async()=>{
+test('D dormitory and gym retain their corridor connection after teaching centre alignment',async()=>{
   const dormD=buildings.find(b=>b.id==='D')!;
   near(dormD.z,-88.12);near(dormD.north-avenue.corridor.south,2.5);
   const {INDOOR_GYM_ORIGIN:gym}=await import('../assets/scripts/world/CampusIndoorGymLayout.ts');
   const {TEACHING_B_ORIGIN:b}=await import('../assets/scripts/world/CampusTeachingBLayout.ts');
   const {TEACHING_C_ORIGIN:c}=await import('../assets/scripts/world/CampusTeachingCLayout.ts');
   const {OFFICE_D_ORIGIN:d}=await import('../assets/scripts/world/CampusOfficeDLayout.ts');
-  near(gym.z,-47.38054862010595);near(gym.z-dormD.south,6.53945137989405);near(b.z,-168.37365440327096);
-  near(c.z,-114.89655121145938);near(d.z,-29.6);
+  near(gym.z,-47.38054862010595);near(gym.z-dormD.south,6.53945137989405);near(b.z,a.z);
+  near(c.z,-122.89655121145938);near(d.z,-29.6);
 });
 test('freed strip becomes continuous at-grade avenue while its southern edge stays fixed',()=>{
   near(avenue.road.south,-98.92);near(avenue.road.south-avenue.road.north,23.2);

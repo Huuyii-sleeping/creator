@@ -1,3 +1,5 @@
+import {subtractMeshBoxes} from "./MeshBoxCut";
+import {teachingBridgeCuts,teachingBridgeDoorRemoved} from "./CampusTeachingBridgeLayout";
 import {_decorator,Color,Component,EventKeyboard,game,input,Input,KeyCode,Material,Mesh,MeshCollider,MeshRenderer,Node,PointLight,Prefab,instantiate,sys,utils} from "cc";
 import {type PlayerController} from "../player/PlayerController";
 import {createRuntimeMaterial} from "./RuntimeAssets";
@@ -34,7 +36,8 @@ export class CampusTeachingABuilder extends Component {
   private readonly up=(event:EventKeyboard):void=>{if(event.keyCode===KeyCode.KEY_E)this.held=false;};
   public build(prefab:Prefab|null):void {
     this.node.setPosition(TEACHING_A_ORIGIN.x,0,TEACHING_A_ORIGIN.z);
-    const buildingShapes=TEACHING_A_SITE_SHAPES;
+    const cuts=teachingBridgeCuts("A");
+    const buildingShapes=TEACHING_A_SITE_SHAPES.map(s=>s.floor===1?{...s,mesh:subtractMeshBoxes(s.mesh,cuts)}:s);
     const groundMesh=utils.createMesh(groundSurfaceMeshData(TEACHING_A_LOCAL_GROUND_TILES),undefined,{calculateBounds:true});
     this.meshes.push(groundMesh);
     const ground=new Node("TeachingASiteGround");this.node.addChild(ground);
@@ -46,7 +49,13 @@ export class CampusTeachingABuilder extends Component {
       const n=new Node(b.name);this.node.addChild(n);const c=n.addComponent(MeshCollider);c.convex=false;c.mesh=mesh;
     }
     if(prefab){
-      const visual=instantiate(prefab);this.node.addChild(visual);this.configure(visual);
+      const visual=instantiate(prefab);this.node.addChild(visual);this.configure(visual,true);
+      // Replace second-floor batches to cut the matching visible and physical passage.
+      for(const batch of createTeachingBatches(buildingShapes.filter(s=>s.floor===1))){
+        const mesh=utils.createMesh(batch,undefined,{calculateBounds:true});this.meshes.push(mesh);
+        const n=new Node("BridgeAdapted-"+batch.name);this.node.addChild(n);
+        const r=n.addComponent(MeshRenderer);r.mesh=mesh;r.material=this.material(batch.material as TeachingMaterial);this.configure(n);
+      }
       // Rebuild the small terrain batches so only the duplicate standalone planter is omitted.
       for(const batch of createTeachingBatches(buildingShapes.filter(s=>s.role==="terrain"))){
         const mesh=utils.createMesh(batch,undefined,{calculateBounds:true});this.meshes.push(mesh);
@@ -65,6 +74,7 @@ export class CampusTeachingABuilder extends Component {
       }
     }
     for(const spec of TEACHING_A_DOORS){
+      if(teachingBridgeDoorRemoved("A",[spec.x,spec.y+1.2,spec.z]))continue;
       const state:DoorState={spec,open:false,progress:0,direction:1,leaves:[]};this.doors.push(state);
       const w=spec.width/(spec.double?2:1),a=spec.yaw*Math.PI/180;
       for(const sign of spec.double?[1,-1]:[1]){
@@ -121,11 +131,11 @@ export class CampusTeachingABuilder extends Component {
     if(!paused)this.messageTime=Math.max(0,this.messageTime-dt);
     if(this.hint){this.hint.style.display=this.nearest&&!paused?"block":"none";if(this.nearest)this.hint.textContent=this.messageTime>0?"请先离开门口，再关门":`E · ${this.nearest.open?"关门":"开门"} · ${this.nearest.spec.label}`;}
   }
-  private configure(root:Node):void {
+  private configure(root:Node,packaged=false):void {
     // Replace packaged terrain with the site ground and retained central planter above.
-    if(/^TeachingA_-1_terrain_/.test(root.name)){root.active=false;return;}
+    if(packaged&&(/^TeachingA_1_(shell|interior)_/.test(root.name)||/^TeachingA_-1_terrain_/.test(root.name))){root.active=false;return;}
     const r=root.getComponent(MeshRenderer);if(r){r.shadowCastingMode=/_glass_|_concrete_|_floor_/.test(root.name)?MeshRenderer.ShadowCastingMode.OFF:MeshRenderer.ShadowCastingMode.ON;r.receiveShadow=MeshRenderer.ShadowReceivingMode.ON;if(/_concrete_/.test(root.name))r.material=this.material("concrete");if(/_glass_/.test(root.name))r.material=this.material("glass");}
-    root.children.forEach(n=>this.configure(n));
+    root.children.forEach(n=>this.configure(n,packaged));
   }
   private material(key:TeachingMaterial):Material {
     const cached=this.palette.get(key);if(cached)return cached;

@@ -95,24 +95,6 @@
       ],
       "subMetas": {}
     },
-    "21483": {
-      "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@21483",
-      "displayName": "",
-      "id": "21483",
-      "name": "Door_SouthwestCorridor_-1_1_metal.mesh",
-      "userData": {
-        "gltfIndex": 86,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "22343": {
       "importer": "gltf-mesh",
       "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@22343",
@@ -255,24 +237,6 @@
       ],
       "subMetas": {}
     },
-    "44207": {
-      "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@44207",
-      "displayName": "",
-      "id": "44207",
-      "name": "Door_SouthwestCorridor_-1_1_frame.mesh",
-      "userData": {
-        "gltfIndex": 84,
-        "triangleCount": 60
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "44243": {
       "importer": "gltf-mesh",
       "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@44243",
@@ -321,24 +285,6 @@
       "ver": "1.0.14",
       "imported": true,
       "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "56441": {
-      "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@56441",
-      "displayName": "",
-      "id": "56441",
-      "name": "Door_SouthwestCorridor_1_1_frame.mesh",
-      "userData": {
-        "gltfIndex": 90,
-        "triangleCount": 60
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
         ".json"
       ],
       "subMetas": {}
@@ -423,7 +369,7 @@
       "name": "Floor_01_slab.mesh",
       "userData": {
         "gltfIndex": 101,
-        "triangleCount": 948
+        "triangleCount": 960
       },
       "ver": "1.1.1",
       "imported": true,
@@ -442,6 +388,24 @@
       "userData": {
         "gltfIndex": 130,
         "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "82286": {
+      "importer": "gltf-mesh",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@82286",
+      "displayName": "",
+      "id": "82286",
+      "name": "Door_Courtyard_5_1_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 72,
+        "triangleCount": 60
       },
       "ver": "1.1.1",
       "imported": true,
@@ -532,6 +496,24 @@
       "userData": {
         "gltfIndex": 280,
         "triangleCount": 300
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "96530": {
+      "importer": "gltf-mesh",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@96530",
+      "displayName": "",
+      "id": "96530",
+      "name": "Door_WestCorridor_1_1_glass.mesh",
+      "userData": {
+        "gltfIndex": 91,
+        "triangleCount": 12
       },
       "ver": "1.1.1",
       "imported": true,
@@ -1675,30 +1657,12 @@
       ],
       "subMetas": {}
     },
-    "8e92e": {
+    "b3a9b": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@8e92e",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@b3a9b",
       "displayName": "",
-      "id": "8e92e",
-      "name": "Door_Courtyard_6_1_1_frame.mesh",
-      "userData": {
-        "gltfIndex": 72,
-        "triangleCount": 60
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "9f62f": {
-      "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@9f62f",
-      "displayName": "",
-      "id": "9f62f",
-      "name": "Door_Courtyard_6_1_1_glass.mesh",
+      "id": "b3a9b",
+      "name": "Door_Courtyard_5_1_1_glass.mesh",
       "userData": {
         "gltfIndex": 73,
         "triangleCount": 12
@@ -1711,12 +1675,12 @@
       ],
       "subMetas": {}
     },
-    "80a09": {
+    "a0d50": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@80a09",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@a0d50",
       "displayName": "",
-      "id": "80a09",
-      "name": "Door_Courtyard_6_1_1_metal.mesh",
+      "id": "a0d50",
+      "name": "Door_Courtyard_5_1_1_metal.mesh",
       "userData": {
         "gltfIndex": 74,
         "triangleCount": 12
@@ -1729,12 +1693,12 @@
       ],
       "subMetas": {}
     },
-    "031cf": {
+    "6806d": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@031cf",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@6806d",
       "displayName": "",
-      "id": "031cf",
-      "name": "Door_Courtyard_6_1_2_frame.mesh",
+      "id": "6806d",
+      "name": "Door_Courtyard_5_1_2_frame.mesh",
       "userData": {
         "gltfIndex": 75,
         "triangleCount": 60
@@ -1747,12 +1711,12 @@
       ],
       "subMetas": {}
     },
-    "c4b44": {
+    "e33c6": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@c4b44",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@e33c6",
       "displayName": "",
-      "id": "c4b44",
-      "name": "Door_Courtyard_6_1_2_glass.mesh",
+      "id": "e33c6",
+      "name": "Door_Courtyard_5_1_2_glass.mesh",
       "userData": {
         "gltfIndex": 76,
         "triangleCount": 12
@@ -1765,12 +1729,12 @@
       ],
       "subMetas": {}
     },
-    "9ec39": {
+    "dc545": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@9ec39",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@dc545",
       "displayName": "",
-      "id": "9ec39",
-      "name": "Door_Courtyard_6_1_2_metal.mesh",
+      "id": "dc545",
+      "name": "Door_Courtyard_5_1_2_metal.mesh",
       "userData": {
         "gltfIndex": 77,
         "triangleCount": 12
@@ -1891,12 +1855,30 @@
       ],
       "subMetas": {}
     },
-    "9f14b": {
+    "55df7": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@9f14b",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@55df7",
       "displayName": "",
-      "id": "9f14b",
-      "name": "Door_SouthwestCorridor_-1_1_glass.mesh",
+      "id": "55df7",
+      "name": "Door_WestCorridor_-1_1_frame.mesh",
+      "userData": {
+        "gltfIndex": 84,
+        "triangleCount": 60
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0712": {
+      "importer": "gltf-mesh",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@e0712",
+      "displayName": "",
+      "id": "e0712",
+      "name": "Door_WestCorridor_-1_1_glass.mesh",
       "userData": {
         "gltfIndex": 85,
         "triangleCount": 12
@@ -1909,12 +1891,30 @@
       ],
       "subMetas": {}
     },
-    "ff97c": {
+    "7ee52": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@ff97c",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@7ee52",
       "displayName": "",
-      "id": "ff97c",
-      "name": "Door_SouthwestCorridor_-1_2_frame.mesh",
+      "id": "7ee52",
+      "name": "Door_WestCorridor_-1_1_metal.mesh",
+      "userData": {
+        "gltfIndex": 86,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bcf7f": {
+      "importer": "gltf-mesh",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@bcf7f",
+      "displayName": "",
+      "id": "bcf7f",
+      "name": "Door_WestCorridor_-1_2_frame.mesh",
       "userData": {
         "gltfIndex": 87,
         "triangleCount": 60
@@ -1927,12 +1927,12 @@
       ],
       "subMetas": {}
     },
-    "c4247": {
+    "f0da2": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@c4247",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@f0da2",
       "displayName": "",
-      "id": "c4247",
-      "name": "Door_SouthwestCorridor_-1_2_glass.mesh",
+      "id": "f0da2",
+      "name": "Door_WestCorridor_-1_2_glass.mesh",
       "userData": {
         "gltfIndex": 88,
         "triangleCount": 12
@@ -1945,12 +1945,12 @@
       ],
       "subMetas": {}
     },
-    "ba6ca": {
+    "47b96": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@ba6ca",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@47b96",
       "displayName": "",
-      "id": "ba6ca",
-      "name": "Door_SouthwestCorridor_-1_2_metal.mesh",
+      "id": "47b96",
+      "name": "Door_WestCorridor_-1_2_metal.mesh",
       "userData": {
         "gltfIndex": 89,
         "triangleCount": 12
@@ -1963,15 +1963,15 @@
       ],
       "subMetas": {}
     },
-    "3c7e4": {
+    "18a30": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@3c7e4",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@18a30",
       "displayName": "",
-      "id": "3c7e4",
-      "name": "Door_SouthwestCorridor_1_1_glass.mesh",
+      "id": "18a30",
+      "name": "Door_WestCorridor_1_1_frame.mesh",
       "userData": {
-        "gltfIndex": 91,
-        "triangleCount": 12
+        "gltfIndex": 90,
+        "triangleCount": 60
       },
       "ver": "1.1.1",
       "imported": true,
@@ -1981,12 +1981,12 @@
       ],
       "subMetas": {}
     },
-    "3ebd6": {
+    "8915b": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@3ebd6",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@8915b",
       "displayName": "",
-      "id": "3ebd6",
-      "name": "Door_SouthwestCorridor_1_1_metal.mesh",
+      "id": "8915b",
+      "name": "Door_WestCorridor_1_1_metal.mesh",
       "userData": {
         "gltfIndex": 92,
         "triangleCount": 12
@@ -1999,12 +1999,12 @@
       ],
       "subMetas": {}
     },
-    "33d19": {
+    "f0a2b": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@33d19",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@f0a2b",
       "displayName": "",
-      "id": "33d19",
-      "name": "Door_SouthwestCorridor_1_2_frame.mesh",
+      "id": "f0a2b",
+      "name": "Door_WestCorridor_1_2_frame.mesh",
       "userData": {
         "gltfIndex": 93,
         "triangleCount": 60
@@ -2017,12 +2017,12 @@
       ],
       "subMetas": {}
     },
-    "366b9": {
+    "a5869": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@366b9",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@a5869",
       "displayName": "",
-      "id": "366b9",
-      "name": "Door_SouthwestCorridor_1_2_glass.mesh",
+      "id": "a5869",
+      "name": "Door_WestCorridor_1_2_glass.mesh",
       "userData": {
         "gltfIndex": 94,
         "triangleCount": 12
@@ -2035,12 +2035,12 @@
       ],
       "subMetas": {}
     },
-    "0c080": {
+    "b92b4": {
       "importer": "gltf-mesh",
-      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@0c080",
+      "uuid": "3bca7f78-0913-45e2-9715-627f4a3764fb@b92b4",
       "displayName": "",
-      "id": "0c080",
-      "name": "Door_SouthwestCorridor_1_2_metal.mesh",
+      "id": "b92b4",
+      "name": "Door_WestCorridor_1_2_metal.mesh",
       "userData": {
         "gltfIndex": 95,
         "triangleCount": 12
@@ -5542,30 +5542,30 @@
         "3bca7f78-0913-45e2-9715-627f4a3764fb@3fc8e",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@b883a",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@7ca4e",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@8e92e",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@9f62f",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@80a09",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@031cf",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@c4b44",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@9ec39",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@82286",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@b3a9b",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@a0d50",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@6806d",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@e33c6",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@dc545",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@c1a97",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@cd3c6",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@4e88f",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@7018c",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@982e5",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@d7f30",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@44207",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@9f14b",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@21483",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@ff97c",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@c4247",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@ba6ca",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@56441",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@3c7e4",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@3ebd6",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@33d19",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@366b9",
-        "3bca7f78-0913-45e2-9715-627f4a3764fb@0c080",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@55df7",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@e0712",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@7ee52",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@bcf7f",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@f0da2",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@47b96",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@18a30",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@96530",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@8915b",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@f0a2b",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@a5869",
+        "3bca7f78-0913-45e2-9715-627f4a3764fb@b92b4",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@ea304",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@828c7",
         "3bca7f78-0913-45e2-9715-627f4a3764fb@4a44a",
