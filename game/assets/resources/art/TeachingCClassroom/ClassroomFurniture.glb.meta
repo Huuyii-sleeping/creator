@@ -1,0 +1,767 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f",
+  "files": [],
+  "subMetas": {
+    "29141": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@29141",
+      "displayName": "",
+      "id": "29141",
+      "name": "aged dark timber blackboard frame Runtime.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "40237": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@40237",
+      "displayName": "",
+      "id": "40237",
+      "name": "Cube.345.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 12656
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72993": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@72993",
+      "displayName": "",
+      "id": "72993",
+      "name": "grey green painted tubular steel Runtime.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9a09": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e9a09",
+      "displayName": "",
+      "id": "e9a09",
+      "name": "Cube.330.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 11902
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c69e6": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c69e6",
+      "displayName": "",
+      "id": "c69e6",
+      "name": "Cylinder.843.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 16560
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6a8dd": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@6a8dd",
+      "displayName": "",
+      "id": "6a8dd",
+      "name": "Cube.331.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 1364
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4d40": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@b4d40",
+      "displayName": "",
+      "id": "b4d40",
+      "name": "Cube.332.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 41008
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d42bd": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@d42bd",
+      "displayName": "",
+      "id": "d42bd",
+      "name": "Cylinder.848.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 11040
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db7d9": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@db7d9",
+      "displayName": "",
+      "id": "db7d9",
+      "name": "Cube.335.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 12798
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e528": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@7e528",
+      "displayName": "",
+      "id": "7e528",
+      "name": "Cube.340.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 13552
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8511": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@f8511",
+      "displayName": "",
+      "id": "f8511",
+      "name": "Cube.480.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 220
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bbbbb": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@bbbbb",
+      "displayName": "",
+      "id": "bbbbb",
+      "name": "V3 chalkboard face.001.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3846e": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@3846e",
+      "displayName": "",
+      "id": "3846e",
+      "name": "Cube.485.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "baccc": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@baccc",
+      "displayName": "",
+      "id": "baccc",
+      "name": "Cube.489.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03a33": {
+      "importer": "gltf-mesh",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@03a33",
+      "displayName": "",
+      "id": "03a33",
+      "name": "Cube.490.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 44
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8d581": {
+      "importer": "gltf-embeded-image",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8d581",
+      "displayName": "",
+      "id": "8d581",
+      "name": "veneer-0.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "b78e6": {
+      "importer": "gltf-embeded-image",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@b78e6",
+      "displayName": "",
+      "id": "b78e6",
+      "name": "veneer-1.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "1b05a": {
+      "importer": "gltf-embeded-image",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@1b05a",
+      "displayName": "",
+      "id": "1b05a",
+      "name": "veneer-2.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "2409f": {
+      "importer": "gltf-embeded-image",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@2409f",
+      "displayName": "",
+      "id": "2409f",
+      "name": "veneer-3.image",
+      "userData": {
+        "gltfIndex": 3,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "8cc1e": {
+      "importer": "gltf-embeded-image",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8cc1e",
+      "displayName": "",
+      "id": "8cc1e",
+      "name": "blank-erased-board.image",
+      "userData": {
+        "gltfIndex": 4,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8d581"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@b78e6"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@1b05a"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b633": {
+      "importer": "texture",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@9b633",
+      "displayName": "",
+      "id": "9b633",
+      "name": "UnnamedTexture-3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@2409f"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b782": {
+      "importer": "texture",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@9b782",
+      "displayName": "",
+      "id": "9b782",
+      "name": "UnnamedTexture-4.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8cc1e"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f1932": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@f1932",
+      "displayName": "",
+      "id": "f1932",
+      "name": "used amber veneer 0 Runtime.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "08c19": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@08c19",
+      "displayName": "",
+      "id": "08c19",
+      "name": "darkened zinc fasteners Runtime.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c9beb": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c9beb",
+      "displayName": "",
+      "id": "c9beb",
+      "name": "shadowed inside desk shelf Runtime.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c0285": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c0285",
+      "displayName": "",
+      "id": "c0285",
+      "name": "retained rubber leg caps Runtime.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6218": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e6218",
+      "displayName": "",
+      "id": "e6218",
+      "name": "used amber veneer 1 Runtime.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd549": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@fd549",
+      "displayName": "",
+      "id": "fd549",
+      "name": "used amber veneer 2 Runtime.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12fdf": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@12fdf",
+      "displayName": "",
+      "id": "12fdf",
+      "name": "used amber veneer 3 Runtime.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "79b7f": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@79b7f",
+      "displayName": "",
+      "id": "79b7f",
+      "name": "blank erased dark green board Runtime.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "711ec": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@711ec",
+      "displayName": "",
+      "id": "711ec",
+      "name": "dull aluminium chalk trough Runtime.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "959c1": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@959c1",
+      "displayName": "",
+      "id": "959c1",
+      "name": "exposed old timber edges Runtime.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ddd26": {
+      "importer": "gltf-material",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@ddd26",
+      "displayName": "",
+      "id": "ddd26",
+      "name": "blackboard eraser felt Runtime.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1e67": {
+      "importer": "gltf-scene",
+      "uuid": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e1e67",
+      "displayName": "",
+      "id": "e1e67",
+      "name": "ClassroomFurniture.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "veneer-0",
+        "uri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8d581"
+      },
+      {
+        "name": "veneer-1",
+        "uri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@b78e6"
+      },
+      {
+        "name": "veneer-2",
+        "uri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@1b05a"
+      },
+      {
+        "name": "veneer-3",
+        "uri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@2409f"
+      },
+      {
+        "name": "blank-erased-board",
+        "uri": "933cb4a4-a285-4202-8fc4-66c45dc85f6f@8cc1e"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e9a09",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c69e6",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@6a8dd",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@b4d40",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@d42bd",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@db7d9",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@7e528",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@40237",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@f8511",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@bbbbb",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@3846e",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@baccc",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@03a33"
+      ],
+      "skeletons": [],
+      "textures": [
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@3effa",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@221a5",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@0089c",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@9b633",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@9b782"
+      ],
+      "materials": [
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@f1932",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@08c19",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c9beb",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@72993",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@c0285",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e6218",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@fd549",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@12fdf",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@29141",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@79b7f",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@711ec",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@959c1",
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@ddd26"
+      ],
+      "scenes": [
+        "933cb4a4-a285-4202-8fc4-66c45dc85f6f@e1e67"
+      ]
+    }
+  }
+}

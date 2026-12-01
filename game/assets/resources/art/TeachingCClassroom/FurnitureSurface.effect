@@ -1,0 +1,141 @@
+// Cocos standard PBR hooks, engine MIT. Pigment textures contain no lighting.
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: furniture-vs
+      frag: furniture-fs
+      properties:
+        mainColor: { value: [1, 1, 1, 1], target: albedo, editor: { type: color } }
+        surface: { value: [0, 0.7, 0, 0.3] }
+        mainTexture: { value: white }
+        origin: { value: [0, 0, 0, 0] }
+        interior: { value: [1, 0, 0, 0] }
+        refinement: { value: [1, 0, 0, 0] }
+        daylight: { value: [0, 0, 0, 0] }
+        transferMap: { value: grey }
+    - vert: furniture-vs
+      frag: furniture-fs
+      phase: forward-add
+      propertyIndex: 0
+      embeddedMacros: { CC_FORWARD_ADD: true }
+      depthStencilState: { depthFunc: equal, depthTest: true, depthWrite: false }
+      blendState:
+        targets:
+        - { blend: true, blendSrc: one, blendDst: one, blendSrcAlpha: zero, blendDstAlpha: one }
+    - vert: furniture-shadow-vs
+      frag: furniture-shadow-fs
+      phase: shadow-caster
+      propertyIndex: 0
+      rasterizerState: { cullMode: front }
+}%
+CCProgram furniture-params %{
+  uniform FurnitureParameters { vec4 albedo; vec4 surface; vec4 origin; vec4 interior; vec4 refinement; vec4 daylight; };
+}%
+CCProgram furniture-pigment %{
+  uniform sampler2D mainTexture;
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    return vec4(albedo.rgb*SRGBToLinear(texture(mainTexture,FSInput_texcoord).rgb),1.0);
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal() {
+    vec3 n=normalize(FSInput_worldNormal);
+    if(surface.x<0.5||surface.x>1.5)return n;
+    float height=texture(mainTexture,FSInput_texcoord).g*0.00013;
+    vec3 dx=dFdx(FSInput_worldPos),dy=dFdy(FSInput_worldPos);
+    vec3 a=cross(dy,n),b=cross(n,dx);float det=dot(dx,a);
+    return normalize(max(abs(det),0.000001)*n-sign(det)*(dFdx(height)*a+dFdy(height)*b));
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() {
+    float grain=texture(mainTexture,FSInput_texcoord).g;
+    return vec4(1.0,clamp(surface.y+(grain-0.5)*0.12,0.1,1.0),surface.z,surface.w);
+  }
+}%
+
+CCProgram campus-sky-transfer %{
+  uniform sampler2D transferMap;
+  // Grid is fixed by DaylightTransfer.manifest.json; atlas slices use 77 columns.
+  vec4 sampleSkySlice(vec3 p,float slice) {
+    vec2 q=clamp(vec2((p.x+57.0)/1.5,(p.z+24.0)/1.5),vec2(0.0),vec2(76.0,32.0));
+    return texture(transferMap,vec2((slice*77.0+q.x+0.5)/924.0,(q.y+0.5)/33.0));
+  }
+  vec4 sampleSkyTransfer(vec3 p) {
+    float f=clamp(floor((p.y-0.3)/3.6),0.0,3.0);
+    float y=clamp((p.y-(0.8+f*3.6))/1.1,0.0,2.0);
+    float low=f*3.0+floor(y),high=f*3.0+min(floor(y)+1.0,2.0);
+    return mix(sampleSkySlice(p,low),sampleSkySlice(p,high),fract(y));
+  }
+  vec3 skyTransferFactor(vec3 p,vec3 worldNormal) {
+    vec3 localNormal=vec3(worldNormal.z,worldNormal.y,-worldNormal.x);
+    vec4 value=sampleSkyTransfer(p+localNormal*0.24);
+    // Geometry-derived one-bounce coefficients modulate, not replace, the
+    // current environment. Keep deep-room readability within the approved range.
+    vec3 moment=value.gba-vec3(0.5);
+    float directional=dot(moment,localNormal);
+    float response=clamp(0.82+value.r*1.25+directional*0.7,0.76,1.35);
+    vec3 bounceTint=mix(vec3(1.025,1.015,0.985),vec3(0.995,1.005,1.015),clamp(value.r*2.0,0.0,1.0));
+    return bounceTint*response;
+  }
+}%
+
+CCProgram furniture-room-light %{
+  #include <surfaces/data-structures/standard>
+  #include <lighting-models/includes/common>
+  // Interim daylight bounce approximation, multiplying the current environment
+  // rather than adding emissive furniture. It follows weather/sky brightness.
+  #define CC_SURFACES_LIGHTING_MODIFY_FINAL_RESULT
+  void SurfacesLightingModifyFinalResult(inout LightingResult result,
+    in LightingIntermediateData lightingData,in SurfacesMaterialData surfaceData,in LightingMiscData miscData) {
+    #if !CC_FORWARD_ADD
+      vec2 local=vec2(FSInput_worldPos.z-origin.z,origin.x-FSInput_worldPos.x);
+      float depth=length(vec2(max(abs(local.x)-32.29655121,0.0),local.y));
+      float fill=1.08+0.92*exp(-max(24.0-depth,0.0)*0.20);
+      float occlusion=1.0;
+      #if USE_CONTACT
+        occlusion=FSInput_vertexColor.r;
+      #endif
+      vec3 n=normalize(FSInput_worldNormal);
+      float orientation=mix(mix(0.72,0.78,refinement.x),1.0,smoothstep(-0.95,0.2,n.y));
+      vec3 bounce=vec3(1.02,1.01,0.97)*fill*occlusion*orientation;
+      result.environmentDiffuse *= mix(vec3(1.65),bounce,interior.x);
+      vec3 originalLocal=vec3(local.x,FSInput_worldPos.y,local.y);
+      result.environmentDiffuse *= mix(vec3(1.0),skyTransferFactor(originalLocal,n),daylight.x*interior.x);
+      result.environmentSpecular *= mix(1.0,occlusion,interior.x);
+    #endif
+  }
+}%
+CCProgram furniture-vs %{
+  precision highp float;
+  #define CC_SURFACES_USE_VERTEX_COLOR USE_CONTACT
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+CCProgram furniture-fs %{
+  precision highp float;
+  #define CC_SURFACES_USE_VERTEX_COLOR USE_CONTACT
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  #include <furniture-params>
+  #include <furniture-pigment>
+  #include <campus-sky-transfer>
+  #include <furniture-room-light>
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%
+CCProgram furniture-shadow-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-vs>
+  #include <shading-entries/main-functions/render-to-shadowmap/vs>
+}%
+CCProgram furniture-shadow-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-fs>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-shadowmap/fs>
+}%

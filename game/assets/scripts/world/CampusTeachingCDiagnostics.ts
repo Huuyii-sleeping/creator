@@ -87,12 +87,13 @@ export class CampusTeachingCDiagnostics extends Component {
     const groups=new Map<string,typeof data.doors>();
     for(const leaf of data.doors){const leaves=groups.get(leaf.label)??[];leaves.push(leaf);groups.set(leaf.label,leaves);}
     for(const [label,leaves]of groups){
+      if(!this.builder.getDoorState(label))continue; // Existing bridge openings have no door.
       const leaf=leaves[0],len=Math.hypot(leaf.center[0],leaf.center[2]);
       const nx=-leaf.center[2]/len,nz=leaf.center[0]/len;
       const x=leaves.reduce((n,l)=>n+(l.position[0]+l.center[0])/leaves.length,0),z=leaves.reduce((n,l)=>n+(l.position[2]+l.center[2])/leaves.length,0);
       const offset=label.startsWith("Classroom_")?1.1:.65;
       const points=[world(x-nx*offset,leaf.position[1],z-nz*offset),world(x+nx*offset,leaf.position[1],z+nz*offset)];
-      if(/^Classroom_[1-4]_(N01|L01)_(Front|Rear)$/.test(label)||!label.startsWith("Classroom_"))this.scenarios.push(
+      if(/^Classroom_[1-4]_(N01|L01|R03)_(Front|Rear)$/.test(label)||!label.startsWith("Classroom_"))this.scenarios.push(
         {name:label+"-closed",points,door:label,open:false,blocked:true},
         {name:label+"-open",points,door:label,open:true},
         {name:label+"-reverse",points:[...points].reverse(),door:label,open:true});
@@ -128,6 +129,7 @@ export class CampusTeachingCDiagnostics extends Component {
     if(subset==="site")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-")||s.name.startsWith("entry-"));
     if(subset==="entrance")this.scenarios=this.scenarios.filter(s=>s.name.startsWith("site-front-")||s.name.startsWith("entry-MainEntrance-")||s.name.startsWith("MainEntrance-"));
     if(subset==="stairs")this.scenarios=this.scenarios.filter(s=>/^central-|^rear-/.test(s.name));
+    if(subset==="oblique-doors")this.scenarios=this.scenarios.filter(s=>/^Classroom_4_R03_/.test(s.name));
     if(subset==="access")this.scenarios=this.scenarios.filter(s=>!/^central-|^rear-/.test(s.name));
     this.publish();
     this.scheduleOnce(()=>{
@@ -144,6 +146,7 @@ export class CampusTeachingCDiagnostics extends Component {
         this.results.push({name:`ground-${p.id}`,passed:hit&&Math.abs(PhysicsSystem.instance.raycastClosestResult.hitPoint.y-w.y)<.025});
         this.results.push({name:`jump-${p.id}`,passed:this.motor.teleportTo({x:w.x,y:w.y+.98,z:w.z,yawDeg:p.yaw})});}
       for(const [label,leaves]of groups){
+        if(!this.builder.getDoorState(label))continue;
         const leaf=leaves[0],len=Math.hypot(leaf.center[0],leaf.center[2]),nx=-leaf.center[2]/len,nz=leaf.center[0]/len;
         const p=teachingCWorld({x:leaves.reduce((n,l)=>n+(l.position[0]+l.center[0])/leaves.length,0),y:0,z:leaves.reduce((n,l)=>n+(l.position[2]+l.center[2])/leaves.length,0)});
         const x=p.x,z=p.z,worldNx=-nz,worldNz=nx;

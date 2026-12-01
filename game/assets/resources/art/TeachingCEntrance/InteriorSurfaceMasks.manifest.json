@@ -1,0 +1,17 @@
+{
+  "generator": "game/tools/blender/generate_interior_surface.py",
+  "seed": 291126,
+  "size": [
+    1024,
+    1024
+  ],
+  "channels": {
+    "R": "fine plaster height",
+    "G": "paint mottling",
+    "B": "terrazzo aggregate",
+    "A": "paint abrasion"
+  },
+  "tileMetres": 2,
+  "lightingBaked": false,
+  "sha256": "2c16088027f741bb3be482087586620be0e822f06708a56f1aecc7b4167cf48e"
+}

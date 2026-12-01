@@ -11,6 +11,14 @@ CCEffect %{
         surface: { value: [0, 0.9, 0, 0.3] }
         facadeMap: { value: white }
         detailMap: { value: grey }
+        classroom: { value: [0, 0, 0, 0] }
+        interiorMap: { value: grey }
+        interior: { value: [1, 0, 0, 0] }
+        refinement: { value: [1, 0, 0, 0] }
+        daylight: { value: [0, 0, 0, 0] }
+        transferMap: { value: grey }
+        reflectionMap: { value: black }
+        reflectionNormalMap: { value: grey }
     - vert: entrance-vs
       frag: entrance-fs
       phase: forward-add
@@ -44,21 +52,44 @@ CCProgram entrance-parameters %{
     vec4 origin;
     // kind, roughness, metallic, specular intensity
     vec4 surface;
+    vec4 classroom;
+    vec4 interior;
+    vec4 refinement;
+    vec4 daylight;
   };
 }%
 
 CCProgram entrance-surface %{
   uniform sampler2D facadeMap;
   uniform sampler2D detailMap;
+  uniform sampler2D interiorMap;
 
   vec3 campusLocal() {
     return vec3(FSInput_worldPos.z - origin.z, FSInput_worldPos.y,
                 origin.x - FSInput_worldPos.x);
   }
-  float campusMask(vec3 p) {
-    float front = smoothstep(13.0, 16.0, p.z);
-    float sides = 1.0 - smoothstep(13.0, 15.5, abs(p.x));
-    return front * sides;
+  float campusRadius(vec3 p) {
+    return length(vec2(max(abs(p.x)-32.29655121,0.0),p.z));
+  }
+  float floorHeight(vec3 p) {
+    return p.y-0.3-clamp(floor((p.y-0.29)/3.6),0.0,3.0)*3.6;
+  }
+  float campusMask(vec3 p) { return 1.0; }
+  float classroomMask(vec3 p) {
+    return classroom.x*step(14.98,campusRadius(p));
+  }
+  float interiorRoute(vec3 p) {
+    float radius=campusRadius(p);
+    float level=step(0.29,p.y)*step(p.y,14.69);
+    // Keep external plaster ochre; the inside face, halls and all four
+    // floors receive the approved ivory/green finish. Courtyard is open.
+    return interior.x*level*step(radius,23.90)*max(step(radius,15.02),classroom.x);
+  }
+  vec2 interiorUV(vec3 p) {
+    vec3 normal=abs(FSInput_worldNormal);
+    if(normal.y>0.6)return p.xz*0.5;
+    if(normal.z>normal.x)return p.zy*0.5;
+    return p.xy*0.5;
   }
   vec2 campusDetailUV() {
     vec3 p = campusLocal();
@@ -72,18 +103,32 @@ CCProgram entrance-surface %{
   vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
     vec3 p = campusLocal();
     float mask = campusMask(p);
+    float route=interiorRoute(p);
     float grain = texture(detailMap, campusDetailUV()).r;
     vec3 color = albedo.rgb;
-    if (surface.x > 6.5) {
+    if (surface.x > 6.5 && surface.x<7.5) {
       vec3 viewDir = normalize(cc_cameraPos.xyz-FSInput_worldPos);
       float fresnel = pow(1.0-abs(dot(normalize(FSInput_worldNormal),viewDir)),5.0);
       float alpha = mix(albedo.a,0.09+0.72*fresnel,mask);
-      return vec4(mix(color,SRGBToLinear(vec3(0.77,0.83,0.79)),mask),alpha);
+      alpha=mix(alpha,0.10+0.65*fresnel,route);
+      alpha=mix(alpha,0.14+0.68*fresnel,refinement.x);
+      vec3 glassTint=mix(vec3(0.77,0.83,0.79),vec3(0.64,0.74,0.70),refinement.x);
+      return vec4(mix(color,SRGBToLinear(glassTint),max(mask,route)),alpha);
     }
-    if (surface.x < 0.5) {
-      vec2 uv = vec2((p.x+16.0)/32.0, 1.0-p.y/16.0);
+    if(surface.x>9.5) {
+      color=SRGBToLinear(vec3(0.13,0.22,0.16));
+    } else if(surface.x>8.5) {
+      color=SRGBToLinear(vec3(0.58,0.43,0.24)*(0.96+0.07*grain));
+    } else if(surface.x>7.5) {
+      color=SRGBToLinear(vec3(0.49,0.55,0.46)*(0.96+0.07*grain));
+    } else if (surface.x < 0.5) {
+      float along=p.x;
+      if(abs(p.x)>32.29655)along=32.29655+atan(p.z,max(abs(p.x)-32.29655,0.001))*24.0;
+      float u=(along+16.0)/32.0;
+      if(u<0.0||u>1.0)u=fract(u);
+      vec2 uv = vec2(u, 1.0-p.y/16.0);
       vec3 pigment = SRGBToLinear(texture(facadeMap, clamp(uv, vec2(0.001), vec2(0.999))).rgb);
-      mask *= smoothstep(23.3, 23.9, p.z);
+
       color = mix(color, pigment, mask);
     } else if (surface.x < 1.5) {
       color = mix(color, SRGBToLinear(vec3(0.38,0.43,0.36)), mask);
@@ -104,8 +149,38 @@ CCProgram entrance-surface %{
       vec2 grid = abs(fract(p.xz/3.0+0.5)-0.5)*3.0;
       vec2 width = max(fwidth(p.xz)*1.2,vec2(0.005));
       float joint = 1.0-min(smoothstep(0.0,width.x,grid.x),smoothstep(0.0,width.y,grid.y));
-      paving *= 1.0-joint*0.18;
+      paving *= 1.0-joint*0.12;
       color = mix(color,paving,mask);
+    }
+    vec4 mineral=texture(interiorMap,interiorUV(p));
+    bool vertical=abs(FSInput_worldNormal.y)<0.6;
+    bool plaster=(surface.x<0.5 || (surface.x>3.5 && surface.x<4.5));
+    if(route>0.5 && vertical && plaster) {
+      float height=floorHeight(p);
+      float lower=1.0-smoothstep(1.108,1.125,height);
+      vec3 pigment=mix(vec3(0.84,0.82,0.75),vec3(0.59,0.65,0.56),lower);
+      vec4 coarse=texture(interiorMap,interiorUV(p)*0.23);
+      pigment*=0.94+0.11*coarse.g;
+      float wear=(1.0-smoothstep(0.15,0.42,height)) +
+        0.35*smoothstep(0.59,0.68,height)*(1.0-smoothstep(0.94,1.04,height));
+      pigment=mix(pigment,vec3(0.70,0.69,0.61),min(wear,1.0)*min(mineral.a*2.6,0.7));
+      float repaintMask=step(0.3,height)*step(height,2.35)*step(0.5,fract(p.x/8.07))*step(fract(p.x/8.07),0.64);
+      pigment=mix(pigment,vec3(0.77,0.77,0.69),repaintMask*0.13);
+      float skirt=1.0-smoothstep(0.06,0.09,height);
+      pigment=mix(pigment,vec3(0.46,0.51,0.44),skirt*0.32);
+      color=SRGBToLinear(pigment);
+    } else if(route>0.5 && FSInput_worldNormal.y>0.6 && surface.x>4.5 && surface.x<5.5) {
+      vec3 terrazzo=mix(vec3(0.47,0.51,0.46),vec3(0.68,0.70,0.63),mineral.b*0.72+0.16);
+      vec2 grid=abs(fract(p.xz/1.2+0.5)-0.5)*1.2;
+      vec2 width=max(fwidth(p.xz)*1.0,vec2(0.0025));
+      float joint=(1.0-min(smoothstep(0.0,width.x,grid.x),smoothstep(0.0,width.y,grid.y)))*(1.0-step(0.15,abs(floorHeight(p))));
+      // Stair treads retain a polished central walking band, without floor tiles.
+      float treadWear=step(0.15,abs(floorHeight(p)))*(0.5+0.5*sin(p.x*0.6))*0.05;
+      color=SRGBToLinear(terrazzo*(1.0-joint*0.12+treadWear));
+    } else if(route>0.5 && !vertical && floorHeight(p)>3.35 && plaster) {
+      color=SRGBToLinear(vec3(0.83,0.82,0.76)*(0.97+0.04*mineral.g));
+    } else if(route>0.5 && surface.x>0.5 && surface.x<1.5) {
+      color=SRGBToLinear(vec3(0.43,0.49,0.42)*(0.95+0.07*mineral.g));
     }
     color *= 1.0+(grain-0.5)*0.15*mask;
     return vec4(color,albedo.a);
@@ -113,18 +188,80 @@ CCProgram entrance-surface %{
   #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
   vec3 SurfacesFragmentModifyWorldNormal() {
     vec3 n = normalize(FSInput_worldNormal);
-    if (surface.x > 6.5) return n;
+    if (surface.x > 6.5 && surface.x<7.5) return n;
+    float route=interiorRoute(campusLocal());
+    if(route>0.5) {
+      float h=texture(interiorMap,interiorUV(campusLocal())).r*0.00018;
+      vec3 dx=dFdx(FSInput_worldPos),dy=dFdy(FSInput_worldPos);
+      vec3 a=cross(dy,n),b=cross(n,dx);float det=dot(dx,a);
+      vec3 gradient=sign(det)*(dFdx(h)*a+dFdy(h)*b);
+      return normalize(max(abs(det),0.000001)*n-gradient);
+    }
     float height = texture(detailMap,campusDetailUV()).r * 0.00065;
     vec3 dx = dFdx(FSInput_worldPos), dy = dFdy(FSInput_worldPos);
     vec3 r1 = cross(dy,n), r2 = cross(n,dx);
     float det = dot(dx,r1);
     vec3 gradient = sign(det)*(dFdx(height)*r1+dFdy(height)*r2);
-    return normalize(max(abs(det),0.000001)*n-gradient*campusMask(campusLocal()));
+    return normalize(max(abs(det),0.000001)*n-gradient*max(campusMask(campusLocal()),classroomMask(campusLocal())));
   }
   #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
   vec4 SurfacesFragmentModifyPBRParams() {
     float grain = texture(detailMap,campusDetailUV()).r;
-    return vec4(1.0,clamp(surface.y+(grain-0.5)*0.12,0.05,1.0),surface.z,surface.w);
+    float rough=surface.y+(grain-0.5)*0.12;
+    if(interiorRoute(campusLocal())>0.5) {
+      rough=(surface.x>4.5&&surface.x<5.5&&FSInput_worldNormal.y>0.6)?0.56+(grain-0.5)*0.10:rough;
+    }
+    return vec4(1.0,clamp(rough,0.05,1.0),surface.z,surface.w);
+  }
+}%
+
+
+CCProgram campus-sky-transfer %{
+  uniform sampler2D transferMap;
+  // Grid is fixed by DaylightTransfer.manifest.json; atlas slices use 77 columns.
+  vec4 sampleSkySlice(vec3 p,float slice) {
+    vec2 q=clamp(vec2((p.x+57.0)/1.5,(p.z+24.0)/1.5),vec2(0.0),vec2(76.0,32.0));
+    return texture(transferMap,vec2((slice*77.0+q.x+0.5)/924.0,(q.y+0.5)/33.0));
+  }
+  vec4 sampleSkyTransfer(vec3 p) {
+    float f=clamp(floor((p.y-0.3)/3.6),0.0,3.0);
+    float y=clamp((p.y-(0.8+f*3.6))/1.1,0.0,2.0);
+    float low=f*3.0+floor(y),high=f*3.0+min(floor(y)+1.0,2.0);
+    return mix(sampleSkySlice(p,low),sampleSkySlice(p,high),fract(y));
+  }
+  vec3 skyTransferFactor(vec3 p,vec3 worldNormal) {
+    vec3 localNormal=vec3(worldNormal.z,worldNormal.y,-worldNormal.x);
+    vec4 value=sampleSkyTransfer(p+localNormal*0.24);
+    // Geometry-derived one-bounce coefficients modulate, not replace, the
+    // current environment. Keep deep-room readability within the approved range.
+    vec3 moment=value.gba-vec3(0.5);
+    float directional=dot(moment,localNormal);
+    float response=clamp(0.82+value.r*1.25+directional*0.7,0.76,1.35);
+    vec3 bounceTint=mix(vec3(1.025,1.015,0.985),vec3(0.995,1.005,1.015),clamp(value.r*2.0,0.0,1.0));
+    return bounceTint*response;
+  }
+}%
+
+CCProgram campus-local-reflection %{
+  uniform sampler2D reflectionMap;
+  uniform sampler2D reflectionNormalMap;
+  vec3 localArchitecturalReflection(vec3 p,vec3 worldNormal,vec3 worldView) {
+    vec3 R=reflect(-worldView,worldNormal);
+    vec3 d=vec3(R.z,R.y,-R.x);
+    float exterior=step(19.5,campusRadius(p));
+    float side=step(0.0,p.z),halfSide=step(0.0,p.x);
+    float column=mix(6.0,4.0,side)+halfSide;
+    column=mix(column,mix(2.0,0.0,side)+halfSide,exterior);
+    column=mix(column,mix(8.0,9.0,halfSide),step(37.0,abs(p.x)));
+    float f=clamp(floor((p.y-0.3)/3.6),0.0,3.0);
+    vec2 uv=vec2(atan(d.z,d.x)/6.28318530718+0.5,asin(clamp(d.y,-1.0,1.0))/3.14159265359+0.5);
+    // Half-texel clamps avoid bleeding between probes and floors.
+    uv=vec2((column+clamp(uv.x,0.002,0.998))/10.0,(f+clamp(uv.y,0.004,0.996))/4.0);
+    vec4 pigment=texture(reflectionMap,uv);
+    vec3 n=normalize(texture(reflectionNormalMap,uv).rgb*2.0-1.0);
+    vec3 ambient=mix(cc_ambientGround.rgb,cc_ambientSky.rgb,n.y*0.5+0.5);
+    vec3 radiance=SRGBToLinear(pigment.rgb)*ambient*cc_ambientSky.w*0.36;
+    return mix(vec3(-1.0),radiance,pigment.a);
   }
 }%
 
@@ -137,10 +274,34 @@ CCProgram entrance-daylight %{
   void SurfacesLightingModifyFinalResult(inout LightingResult result,
     in LightingIntermediateData lightingData, in SurfacesMaterialData surfaceData, in LightingMiscData miscData) {
     #if !CC_FORWARD_ADD
-      vec3 p = campusLocal();
-      float room = campusMask(p)*(1.0-smoothstep(23.2,24.0,p.z));
-      float daylight = 0.5+0.65*exp(-max(24.0-p.z,0.0)*0.15);
-      if (surface.x > 1.5 && surface.x < 6.5) result.environmentDiffuse *= mix(1.0,daylight,room);
+      if(surface.x>6.5 && surface.x<7.5){
+        // Use the existing HDR environment reflection; no painted sky or
+        // fixed daytime highlights, so glass follows the current environment.
+        result.environmentDiffuse *= mix(1.0,0.30,refinement.x);
+        result.environmentSpecular *= mix(1.0,1.65,refinement.x);
+        if(daylight.y>0.5){
+          vec3 nearby=localArchitecturalReflection(campusLocal(),normalize(FSInput_worldNormal),normalize(cc_cameraPos.xyz-FSInput_worldPos));
+          if(nearby.r>=0.0)result.environmentSpecular=mix(result.environmentSpecular,nearby,0.52);
+        }
+        return;
+      }
+      vec3 p=campusLocal();
+      float route=interiorRoute(p),radius=campusRadius(p),height=floorHeight(p);
+      float study=step(15.0,radius);
+      float windowFill=exp(-max(24.0-radius,0.0)*0.20);
+      float courtyardFill=exp(-max(radius-12.0,0.0)*0.26);
+      float lobby=step(abs(p.x),5.1)*step(12.0,p.z);
+      float fill=mix(0.86+0.95*courtyardFill,1.08+0.92*windowFill,study);
+      fill=mix(fill,1.0+0.72*windowFill,lobby);
+      vec3 n=normalize(FSInput_worldNormal);
+      float junction=(1.0-smoothstep(0.02,0.22,height))*0.16+
+        smoothstep(3.18,3.50,height)*0.12;
+      float edgeContact=(1.0-smoothstep(0.0,0.35,abs(radius-24.0)))*step(0.6,abs(n.y))*study*0.10;
+      float architecturalContact=1.0-min(junction+edgeContact,0.24);
+      float orientation=mix(mix(0.72,0.82,refinement.x),1.0,smoothstep(-0.95,0.2,n.y));
+      vec3 geometryTransfer=skyTransferFactor(p,n);
+      result.environmentDiffuse *= mix(vec3(1.0),vec3(1.02,1.01,0.97)*fill*orientation*architecturalContact,route);
+      result.environmentDiffuse *= mix(vec3(1.0),geometryTransfer,route*daylight.x);
     #endif
   }
 }%
@@ -158,6 +319,8 @@ CCProgram entrance-fs %{
   #include <surfaces/includes/common-fs>
   #include <entrance-parameters>
   #include <entrance-surface>
+  #include <campus-sky-transfer>
+  #include <campus-local-reflection>
   #include <entrance-daylight>
   #include <lighting-models/includes/standard>
   #include <surfaces/includes/standard-fs>
