@@ -31,10 +31,18 @@ export const DESKTOP_CINEMATIC_PRESET: CinematicPostProcessPreset = {
   bloomIterations: 2,
 };
 
+export const BALANCED_CINEMATIC_PRESET: CinematicPostProcessPreset = {
+  ...DESKTOP_CINEMATIC_PRESET,
+  label: "流畅校园",
+  shadingScale: 0.8,
+  bloomIterations: 1,
+};
+
 export function installCinematicPostProcess(
   camera: Camera,
 ): CinematicPostProcessPreset {
-  const preset = DESKTOP_CINEMATIC_PRESET;
+  const balanced=typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("quality")==="balanced";
+  const preset = balanced?BALANCED_CINEMATIC_PRESET:DESKTOP_CINEMATIC_PRESET;
   const root = new Node("CinematicPostProcess");
   camera.node.scene?.addChild(root);
 
@@ -47,6 +55,9 @@ export function installCinematicPostProcess(
   ambientOcclusion.aoSaturation = preset.aoSaturation;
   ambientOcclusion.needBlur = true;
   ambientOcclusion.blurSharpness = preset.aoBlurSharpness;
+  // Baked furniture contacts remain available; skip the extra screen-space AO
+  // passes only in the explicit balanced preset.
+  ambientOcclusion.enabled = !balanced;
 
   // Spatial AA smooths thin court lines and wire edges without retaining
   // previous frames, so the third-person camera does not leave motion trails.

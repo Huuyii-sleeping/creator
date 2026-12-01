@@ -57,6 +57,7 @@ export class WeatherSystem extends Component {
     // welcoming while retaining clear forms and soft contact shadows.
     scene.globals.ambient.skyLightingColor = new Color(217, 236, 250, 255);
     const baseline=typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("art")==="baseline";
+    const balanced=typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("quality")==="balanced";
     scene.globals.ambient.skyIllum = baseline?18_000:9_000;
     scene.globals.ambient.groundLightingColor = new Color(218, 213, 196, 255);
     scene.globals.postSettings.toneMappingType =
@@ -73,6 +74,7 @@ export class WeatherSystem extends Component {
     scene.globals.shadows.enabled = true;
     scene.globals.shadows.shadowColor = new Color(132, 146, 154, 48);
     scene.globals.shadows.shadowMapSize = 2048;
+    if(balanced)scene.globals.shadows.shadowMapSize = 1024;
     scene.globals.shadows.maxReceived = 4;
 
     if (sun) {
@@ -90,6 +92,7 @@ export class WeatherSystem extends Component {
       sun.shadowNormalBias = 0.02;
       sun.shadowDistance = 90;
       sun.csmLevel = 3;
+      if(balanced){sun.shadowPcf=1;sun.shadowDistance=60;sun.csmLevel=2;}
       // Keep casters in adjacent cascades so moving across a split does not abruptly drop their shadows.
       sun.csmOptimizationMode = renderer.scene.CSMOptimizationMode.NONE;
       sun.csmLayersTransition = true;

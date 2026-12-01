@@ -1,3 +1,5 @@
+import {runBoundedLoads} from "./BoundedLoadQueue";
+import {PLAYER_COLLISION_RADIUS_M} from "../player/PlayerCollisionGeometry";
 import {CampusTableTennisBuilder} from "../world/CampusTableTennisBuilder";
 import {CampusTableTennisDiagnostics} from "../world/CampusTableTennisDiagnostics";
 import {CampusNorthEastPlantingBuilder} from "../world/CampusNorthEastPlantingBuilder";
@@ -102,7 +104,8 @@ export class GameBootstrap extends Component {
       if (!error && anchor.validate()) {
         setRuntimeStandardMaterial(anchor);
       }
-      this.loadCourtVisual();
+      if(typeof window!=="undefined"&&new URLSearchParams(window.location.search).get("load")==="serial")this.loadCourtVisual();
+      else void this.loadCampusResources();
     });
   }
 
@@ -147,6 +150,22 @@ export class GameBootstrap extends Component {
       }
       done(null,physics);
     });
+  }
+
+  private async loadCampusResources():Promise<void>{
+    const names=["Court","Playground","Entrance","RoundPlanter","PoolGarden","MainAvenue","Dormitory","Canteen","CanteenEast","TeachingA","TeachingB","TeachingC","OfficeD"];
+    const jobs=names.map(name=>()=>new Promise<Prefab|null>(resolve=>resources.load(`models/Campus${name}Visual/Campus${name}Visual`,Prefab,(error,asset)=>{
+      if(error||!asset?.validate()){warn(`Campus${name}Visual unavailable; retaining its existing fallback.`,error);resolve(null);}else resolve(asset);
+    })));
+    const physicsNames=["TeachingB","TeachingC","OfficeD"];
+    // Three resource jobs in flight; mesh/texture decode can overlap network
+    // without submitting the whole campus to the importer at once.
+    const all=await runBoundedLoads<Prefab|TeachingBPhysics|null>([
+      ...jobs,...physicsNames.map(name=>()=>new Promise<TeachingBPhysics|null>(resolve=>this.loadBuildingPhysics(name,(error,data)=>{if(error)warn(`${name} physics unavailable.`,error);resolve(data);}))),
+    ],3);
+    if(!this.isValid)return;
+    const v=all.slice(0,13) as Array<Prefab|null>,p=all.slice(13) as Array<TeachingBPhysics|null>;
+    this.initializeGame(v[0],v[1],v[2],v[3],v[4],v[5],v[6],v[7],v[8],v[9],v[10],p[0],v[11],p[1],v[12],p[2]);
   }
 
   private loadCourtVisual(): void {
@@ -394,7 +413,7 @@ export class GameBootstrap extends Component {
     const characterController = playerNode.addComponent(
       CapsuleCharacterController,
     );
-    characterController.radius = 0.45;
+    characterController.radius = PLAYER_COLLISION_RADIUS_M;
     characterController.height = PHYSICAL_DIMENSIONS.playerHeightM - 2 * characterController.radius;
     characterController.stepOffset = 0.35;
     characterController.slopeLimit = 50;

@@ -230,6 +230,14 @@ export class GameSession extends Component {
     hud.innerHTML = `<div style="display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:5px"><strong style="font-size:15px;letter-spacing:.08em">CAMPUS COURTS</strong><span style="color:#9c681c;font-size:12px">${this.environmentLabel}</span></div><div style="color:#576f71;font-size:12px;margin-bottom:2px">WASD 移动　Shift 跑步　鼠标环视　M 地图　P 标注　R 返回入口</div>`;
     const status = document.createElement("span");
     hud.appendChild(status);
+    const balanced=new URLSearchParams(window.location.search).get("quality")==="balanced";
+    const quality=document.createElement("button");
+    quality.type="button";
+    quality.textContent=balanced?"画质：流畅 · 切换标准":"画质：标准 · 切换流畅";
+    quality.title="切换后重新载入；流畅模式降低阴影和渲染分辨率";
+    Object.assign(quality.style,{pointerEvents:"auto",marginTop:"8px",padding:"5px 9px",border:"1px solid #a8b8ab",borderRadius:"6px",background:"#f7f7ed",color:"#294f53",cursor:"pointer",font:"12px system-ui"});
+    quality.onclick=()=>{const url=new URL(window.location.href);if(balanced)url.searchParams.delete("quality");else url.searchParams.set("quality","balanced");window.location.assign(url.toString());};
+    hud.appendChild(quality);
     parent.appendChild(hud);
     this.hud = hud;
     this.status = status;
