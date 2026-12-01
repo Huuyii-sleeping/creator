@@ -56,3 +56,17 @@ C 楼入口写实样板新增 `game/assets/resources/art/TeachingCEntrance/Facad
 ## 2026-11-24：人物运行衍生版与碰撞档案
 
 `game/assets/resources/models/UserCharacterRuntime.glb` 从既有 `UserCharacter.glb` 本地减面并缩小贴图生成，原始资源不覆盖。22 骨骼、绑定矩阵与 Idle/Walk/Run 轨道保留；来源、工具版本、哈希、预算见同目录 manifest 与 `docs/campus-startup-optimization.md`。三份 `*PhysicsPacked.json` 为既有导出 JSON 的无损 gzip/base64 衍生档案，可通过工具重新生成，不改变碰撞。未使用付费出图或新增外部素材。
+
+## 2026-11-27：C 楼 1S08 第四版家具
+
+`game/assets/resources/art/TeachingCClassroom/` 是用户已批准的本地 Blender v4 工程衍生运行资源：13 个合并材质批次、无板书黑板、弯曲靠背椅及原创木纹颜色贴图，无付费服务或外部素材。导出脚本 `game/tools/blender/export_teaching_c_classroom.py`，来源哈希与碰撞尺寸见 manifest。原 C 楼 GLB 保留；实现与限制见 `docs/campus-teaching-c-classroom-sample.md`。
+
+## 2026-11-30：首层室内细节与接触遮蔽
+
+`TeachingCEntrance/InteriorSurfaceMasks.png` 为本机原创四通道程序纹理（抹灰高度、漆面斑驳、水磨石、磨损），生成器 `game/tools/blender/generate_interior_surface.py`、固定种子与 SHA256 见同目录 `InteriorSurfaceMasks.manifest.json`。无光照、外部图片或付费生成。`game/tools/blender/bake_classroom_contact.py` 为第四版运行家具追加线性 `COLOR_0` 接触遮蔽，包含邻近原建筑墙地遮挡，不改变几何、UV 与索引，不含太阳方向；更新后的模型与原几何指纹见家具 manifest。重新导出家具后需重新执行遮蔽脚本。
+
+同日整栋推广新增 `TeachingCClassroom/FurnitureKit.json`：从上述已批准运行家具提取单套桌椅和黑板/讲桌，复用原贴图、法线与接触颜色，来源 SHA256 内嵌。生成器 `game/tools/blender/export_teaching_c_furniture_kit.py`，不新增第三方素材、付费服务或 104 份模型副本；全栋按房间原有座位和朝向合批生成，详见 `docs/campus-teaching-c-whole-building-realism.md`。
+
+## 2026-12-01：C 楼天空传输与局部反射场
+
+`TeachingCEntrance/DaylightTransfer.png`、`LocalReflectionPigment.png`、`LocalReflectionNormal.png` 为本地 BVH 从已有 C/B 楼建筑衍生的原创数据纹理，合计 280,635 字节。分别保存天空能量/方向矩、局部反射命中的建筑颜色/法线；无固定太阳光照或新外部图片。脚本 `game/tools/blender/bake_teaching_c_daylight.py`，C/B 源模型及图片哈希、采样中心与限制见 `DaylightTransfer.manifest.json`。源 GLB 不覆盖；需要随建筑及摆放变化重新生成。

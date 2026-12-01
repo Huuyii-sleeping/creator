@@ -27,7 +27,13 @@
 
 ## 使用
 
+本机已有 Web 构建时，可双击项目根目录的 `启动校园预览.command`，或运行 `python3 tools/serve_campus_preview.py --background --open`。预览服务独立于聊天命令运行；重复启动会复用同一服务。电脑重启后需再次启动。该入口直接进入 C 楼 1S08 样板教室，当前写实接入范围与离线效果图差距见下面的教室样板说明。
+
 C 楼西侧入口已接入第一轮写实材质、叶片植物与上午光影。调试构建可用 `?qa=teaching-c-art&view=detail` 从 C 楼门前开始漫游；追加 `&mode=still` 固定观察、`&art=baseline` 对比原效果；主图、关门与室内机位见 [样板说明](../docs/campus-teaching-c-realism-sample.md)。
+
+C 楼一层 1S08 已接入第四版弯曲靠背椅、课桌与空白黑板，以及桌椅接触遮蔽、门厅/连接走廊的旧墙裙和水磨石地面。`?qa=teaching-c-art&view=classroom` 可从教室直接漫游，`view=lobby` / `view=corridor` 可从门厅/走廊开始；实现与验证见 [教室样板说明](../docs/campus-teaching-c-classroom-sample.md)。
+
+用户认可风格后，C 楼已扩展到四层建筑表面及 104 间教室：近处使用共享套件的弯曲靠背桌椅和空白黑板，远处保留统一配色的简化家具，按当前楼层与距离切换、缓存。`?qa=teaching-c-art&room=4R03` 可直接漫游四层弧形教室；`view=building&mode=still` 看整栋外观。范围、资源预算与边界见 [整栋接入说明](../docs/campus-teaching-c-whole-building-realism.md)。
 
 默认人物已改用保留原骨骼与动作的精简运行版本，三栋楼碰撞采用可回退的无损压缩存储。生成方式、同构建对照与性能边界见 [启动优化说明](../docs/campus-startup-optimization.md)。
 
@@ -96,3 +102,7 @@ B楼北侧偏西新增约6.4×3.2米、长宽比2:1的圆润椭圆假山水潭�
 假山水潭向东已接入连续低绿植池，与北围墙、东围墙及 C 楼北侧小空地接齐，配置三棵约 17 米的高松树和 12 厘米矮台沿。详见 [北侧绿植池说明](../docs/campus-north-east-planting.md)。
 
 C 楼东侧已接入三张蓝色乒乓球桌：保留已确认方案的南侧三张，沿东墙南北排列，金属桌腿与球网，楼旁保留通道，沿用原地面。打开地图，在“C楼周边”选择“C楼东侧 · 乒乓球区”跳转。详见 [乒乓球区说明](../docs/campus-table-tennis.md)。
+
+C 楼后续精修已调整人物身体通行宽度，修复 4R03 前门卡住；玻璃反射与顶面补光细化，远处家具关闭自身投影以降低绘制开销。`?qa=teaching-c-art&room=4R03` 可直接检查该教室，`?qa=teaching-c&subset=oblique-doors` 运行门口专项诊断。该轮范围与性能对照见整栋接入说明。
+
+2026-12-01：C 楼增加基于实际窗洞的一次天空反弹传输场，以及墙地颜色/法线构成的局部近似反射；默认采用最多三项并发资源加载。左上角“画质”按钮可在标准/流畅间切换（会重载，鼠标锁定时先按 Esc）。同链接 `quality=balanced` 直达流畅画质，`load=serial` 对照旧顺序加载。测量、资源重建与局限见 [采光及加载说明](../docs/campus-teaching-c-daylight-loading.md)。
